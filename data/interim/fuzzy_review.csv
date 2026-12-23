@@ -1,0 +1,307 @@
+﻿stage,record_a,name_a,record_b,name_b,score,method,distance_m,reason,decision,decided_by
+osm_geonames,osm:node/411895460,مستشفي القاهرة التخصصى,geonames:7911464,Mustashfá al Qāhirah at Takhaşşuşī,100.0,same_script,39,name_and_distance,accept,rule
+osm_geonames,osm:node/6795952385,مستش,geonames:7911464,Mustashfá al Qāhirah at Takhaşşuşī,82.8,same_script,1397,two_candidates_too_close,pending,rule
+osm_geonames,osm:way/620531300,مستشفى التأمين الصحى,geonames:7911493,Mustashfá at Ta’mīn aş Şiḩḩī,100.0,same_script,12,name_and_distance,accept,rule
+osm_geonames,osm:way/769939477,المركز الطبى المقاولون العرب,geonames:7911598,Mustashfá al Muqāwilūn al ‘Arab,81.1,same_script,44,name_and_distance,pending,rule
+osm_geonames,osm:way/29990924,المستشفى الإيطالي,geonames:7911618,Mustashfá al Ḩummayāt,87.5,arabic_vs_latin,1023,arabic_to_latin_far,pending,rule
+osm_geonames,osm:way/29990917,المستشفى اليوناني,geonames:7911618,Mustashfá al Ḩummayāt,80.0,arabic_vs_latin,1187,two_candidates_too_close,pending,rule
+osm_geonames,osm:way/28828990,مستشفى العباسية للصحة النفسية,geonames:7911619,Mustashfá al ‘Abbāsīyah lil Amrāḑ an Nafsīyah,82.6,same_script,72,name_and_distance,pending,rule
+osm_geonames,osm:node/665450260,مستشفى كوبري القبة العسكري,geonames:7911628,Mustashfá Kūbrī al Qubbah al ‘Askarī,100.0,same_script,228,name_and_distance,accept,rule
+osm_geonames,osm:node/4302150189,مستشفى منشية البكرى العام,geonames:7911638,Mustashfá Manshīyat al Bakrī al ‘Āmm,100.0,same_script,23,name_and_distance,accept,rule
+osm_geonames,osm:way/97716314,مُستشفى وادي النيل,geonames:7911792,Mustashfá Wādī an Nīl,100.0,same_script,130,name_and_distance,accept,rule
+osm_geonames,osm:relation/21888387,مستشفى الدمرداش,geonames:7912258,Mustashfá ad Dimirdāsh,100.0,same_script,285,name_and_distance,accept,rule
+osm_geonames,osm:way/952642438,مستشفي دار الشفا,geonames:7912259,Mustashfá Dār ash Shifā’,100.0,same_script,28,name_and_distance,accept,rule
+osm_geonames,osm:way/29990924,المستشفى الإيطالي,geonames:7912266,Al Mustashfá al Īţālī,100.0,same_script,20,name_and_distance,accept,rule
+osm_geonames,osm:way/29990917,المستشفى اليوناني,geonames:7912266,Al Mustashfá al Īţālī,80.0,arabic_vs_latin,158,two_candidates_too_close,pending,rule
+osm_geonames,osm:way/29990917,المستشفى اليوناني,geonames:7912267,Al Mustashfá al Yūnānī,100.0,same_script,59,name_and_distance,accept,rule
+osm_geonames,osm:way/29990924,المستشفى الإيطالي,geonames:7912267,Al Mustashfá al Yūnānī,82.4,arabic_vs_latin,150,two_candidates_too_close,pending,rule
+osm_geonames,osm:node/411676470,مستشفى القوات الجوية,geonames:7912448,Mustashfá al Quwwāt al Jawwīyah,100.0,same_script,66,name_and_distance,accept,rule
+osm_geonames,osm:node/662158924,مستشفى طلبة البؤث,geonames:7914145,Mustashfá Ţalabat al Bu‘ūth,95.2,same_script,30,name_and_distance,accept,rule
+osm_geonames,osm:way/29990924,المستشفى الإيطالي,geonames:7914145,Mustashfá Ţalabat al Bu‘ūth,76.2,arabic_vs_latin,1073,two_candidates_too_close,pending,rule
+osm_geonames,osm:way/28848108,مستشفي غمرة العسكري ( الاسرائيلي سابقا) بالشرابية,geonames:7914705,Mustashfá Ghamrah al ‘Askarī,100.0,arabic_vs_latin,115,name_and_distance,accept,rule
+osm_geonames,osm:way/1596148112,مستشفى بهتيم المركزي,geonames:7916100,Mustashfá Bahtīm al ‘Āmm,85.7,same_script,35,qualifier_words_differ,pending,rule
+osm_geonames,osm:way/169326443,معهد ناصر,geonames:7921138,Mustashfá Ma‘had Nāşir,100.0,same_script,23,name_and_distance,accept,rule
+osm_geonames,osm:way/29419802,مستشفى شبرة العام,geonames:7921909,Mustashfá Shubrā al ‘Āmm,100.0,arabic_vs_latin,24,name_and_distance,accept,rule
+osm_geonames,osm:way/774871347,المستشفى القبطي,geonames:7921909,Mustashfá Shubrā al ‘Āmm,80.0,arabic_vs_latin,1093,two_candidates_too_close,pending,rule
+osm_geonames,osm:way/774871347,المستشفى القبطي,geonames:7921922,Al Mustashfá al Qibţī,100.0,same_script,17,name_and_distance,accept,rule
+osm_geonames,osm:way/97199911,الهلال الاحمر المصرى,geonames:7922219,Mustashfá al Hilāl al Aḩmar,100.0,same_script,107,name_and_distance,accept,rule
+osm_geonames,osm:node/8343379230,مستشفى هيئة النقل العام,geonames:7922221,Mustashfá Hay’at an Naql,76.9,same_script,718,qualifier_words_differ,pending,rule
+osm_geonames,osm:way/97937701,مستشفي بولاق ابو العلا,geonames:7922610,Mustashfá Būlāq al ‘Āmm,76.9,same_script,6,qualifier_words_differ,pending,rule
+osm_geonames,osm:way/28827053,مستشفي ابو الريش الجامعي للاطفال بالمنيرة,geonames:7922732,Mustashfá al Aţfāl al Jāmi‘ī,80.9,same_script,10,name_and_distance,pending,rule
+osm_geonames,osm:relation/16740885,مستشفيات جامعة القاهرة,geonames:7922732,Mustashfá al Aţfāl al Jāmi‘ī,80.0,same_script,656,qualifier_words_differ,pending,rule
+osm_geonames,osm:way/952653162,مستشفي اطفال مصر,geonames:7922735,Mustashfá Abū ar Rīsh,78.3,same_script,265,name_and_distance,pending,rule
+osm_geonames,osm:way/1134882634,National Cancer Institute,geonames:7922736,Ma‘had as Saraţān,78.0,same_script,8,name_and_distance,pending,rule
+osm_geonames,osm:way/28865204,مؤسسة مستشفى سرطان الأطفال,geonames:7922753,Mustashfá Saraţān al Aţfāl,85.7,arabic_vs_latin,25,name_and_distance,pending,rule
+osm_geonames,osm:node/663080305,مستشفى المقطم,geonames:7922798,Mustashfá al Muqaţţam,100.0,same_script,65,name_and_distance,accept,rule
+osm_geonames,osm:way/48980479,مستشفى العجوزة,geonames:7923151,Mustashfá al Anjlaw,77.4,same_script,1098,name_and_distance,pending,rule
+osm_geonames,osm:way/200440153,مستشفى أم المصريين العام,geonames:7924310,Mustashfá Umm al Mişrīyīn,100.0,arabic_vs_latin,13,name_and_distance,accept,rule
+osm_geonames,osm:way/30065029,مستشفى الهميات,geonames:7927187,Mustashfá Ḩummayāt Imbābah,100.0,same_script,70,name_and_distance,accept,rule
+osm_geonames,osm:way/986694825,مستشفى بولاق الدكرور العام,geonames:7927845,Mustashfá Būlāq ad Dukrūr,81.2,same_script,10,qualifier_words_differ,pending,rule
+osm_geonames,osm:node/903481454,مستشفى الرماد,geonames:7928994,Mustashfá ar Ramad,90.9,same_script,109,name_and_distance,accept,rule
+osm_geonames,osm:node/3214300154,مستشفى 6 اكتوبر,geonames:7929023,Mustashfá Sittat Uktūbar,100.0,same_script,36,name_and_distance,accept,rule
+osm_geonames,osm:way/1121913268,الشبراويشى,geonames:7929030,Mustashfá ash Shabrāwīshī,100.0,same_script,115,name_and_distance,accept,rule
+osm_geonames,osm:way/769990230,مستشفي مصر الدولي,geonames:7929033,Mustashfá Mişr ad Dawlī,100.0,same_script,19,name_and_distance,accept,rule
+osm_geonames,osm:node/4829303623,المصل واللقاح,geonames:7929038,Mustashfá al Quwwāt al Musallaḩah,83.3,arabic_vs_latin,293,arabic_to_latin_far,pending,rule
+osm_geonames,osm:way/48980479,مستشفى العجوزة,geonames:7929040,Mustashfá al ‘Ajūzah,100.0,same_script,20,name_and_distance,accept,rule
+osm_geonames,osm:way/414001473,مستشفى الشرطة,geonames:7929041,Mustashfá ash Shurţah,100.0,same_script,127,name_and_distance,accept,rule
+osm_geonames,osm:way/769927141,مستشفى الشروق,geonames:7929129,Mustashfá ash Sharq,90.9,same_script,512,name_and_distance,accept,rule
+osm_geonames,osm:way/48980479,مستشفى العجوزة,geonames:7929131,Mustashfá Imbābah,75.0,same_script,1429,name_and_distance,pending,rule
+osm_geonames,osm:node/366500797,معهد القلب,geonames:7929135,Ma‘had al Qalb,100.0,same_script,20,name_and_distance,accept,rule
+osm_geonames,osm:node/8492017117,مركز الدقي للأشعة,geonames:7929264,Mustashfá ad Duqqī,75.0,arabic_vs_latin,1119,arabic_to_latin_far,pending,rule
+osm_geonames,osm:way/47975460,مستشفى أحمد جلال العسكرى,geonames:8018152,Mustashfá Aḩmad Jalāl al ‘Askarī,100.0,same_script,37,name_and_distance,accept,rule
+osm_geonames,osm:way/776123200,مستشفى النزهة الدولي,geonames:8018946,Mustashfá an Nuzhah ad Dawlīyah,100.0,same_script,83,two_candidates_too_close,pending,rule
+osm_geonames,osm:node/452376256,النزهة الدولي,geonames:8018946,Mustashfá an Nuzhah ad Dawlīyah,100.0,same_script,945,two_candidates_too_close,pending,rule
+osm_geonames,osm:node/9100036719,مستشفى الكهرباء بألماظة,geonames:8019189,Mustashfá Hay’at Kahrabā’ Mişr,84.2,same_script,13,name_and_distance,pending,rule
+osm_geonames,osm:node/4561090493,مستشفي جمال ابو العزايم,geonames:8020275,Mustashfá Abū al ‘Azāyim,81.5,same_script,100,name_and_distance,pending,rule
+osm_geonames,osm:node/6795952385,مستش,geonames:8025048,Mustashfá al Ḩurrīyah,92.3,arabic_vs_latin,1487,arabic_to_latin_far,pending,rule
+osm_geonames,osm:way/773724802,مستشفى فلسطين,geonames:8025049,Mustashfá Filasţīn,100.0,same_script,28,name_and_distance,accept,rule
+osm_geonames,osm:way/769970922,مستشفى كيلوباترا,geonames:8025193,Mustashfá Kliyūbātrā,100.0,arabic_vs_latin,31,name_and_distance,accept,rule
+osm_geonames,osm:node/741702670,مستشفى مصر للطيران,geonames:8025201,Mustashfá Mişr liţ Ţayarān,100.0,same_script,34,name_and_distance,accept,rule
+osm_geonames,osm:way/28661710,مستشفى هليوبولس,geonames:8026212,Mustashfá Hiliyūbūlīs,100.0,same_script,24,name_and_distance,accept,rule
+map_wikipedia,geonames:7922753,Mustashfá Saraţān al Aţfāl,wikipedia:001,57357,84.2,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:node/12895489801,مستشفى عبدالقادر فهمي,wikipedia:002,Abdel Kader Fahmy Hospital,93.8,same_script,,name_only,accept,rule
+map_wikipedia,geonames:7911489,Mustashfá al ‘Arabī ad Dawlī,wikipedia:003,Adam International Hospital,86.5,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/37789099,حسبو الدولي,wikipedia:003,Adam International Hospital,84.2,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/97252486,المركز الطبى العالمى,wikipedia:003,Adam International Hospital,83.9,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7912242,Mustashfá ‘Ayn Shams at Takhaşşuşī,wikipedia:004,Ain Shams Specialized Hospital,100.0,arabic_vs_latin,,district_differs,pending,rule
+map_wikipedia,geonames:7915434,Mustashfá ‘Īd Sālim at Takhaşşuşī,wikipedia:004,Ain Shams Specialized Hospital,82.9,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/14134429614,عيادات بيت الحكمة التخصصية تحاليل طبية و اشعة,wikipedia:004,Ain Shams Specialized Hospital,79.1,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/769928693,مستشفى السلام,wikipedia:007,Al Salam Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:node/6743975794,Elsalam Hospital مستشفى السلام,wikipedia:007,Al Salam Hospital,83.3,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/51799433,الزهراء,wikipedia:009,Alzahra Hospital,76.9,same_script,,name_only,pending,rule
+map_wikipedia,osm:way/28829872,مستشفى الانجلو امريكان,wikipedia:012,Anglo-American Hospital,100.0,same_script,,district_differs,pending,rule
+map_wikipedia,osm:way/769939477,المركز الطبى المقاولون العرب,wikipedia:013,Arab Contractors Medical Center,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:node/4682221091,دكتور بدران,wikipedia:015,Badran,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:node/14164757055,مركز عباد الرحمن الحديث لجراحات النساء والتوليد,wikipedia:015,Badran,80.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/900302929,مستشفى بهمان,wikipedia:016,Behman Hospital,100.0,same_script,,district_differs,pending,rule
+map_wikipedia,osm:node/14350396448,عيادة الايمان,wikipedia:016,Behman Hospital,80.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/443368255,مركز الإيمان الطبي,wikipedia:016,Behman Hospital,80.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/1230107731,مستشفى القاهرة الجديدة,wikipedia:019,Cairo Kidney Center,76.2,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:node/411895460,مستشفي القاهرة التخصصى,wikipedia:020,Cairo Medical Center,100.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/247887880,مركز القاهرة الطبى,wikipedia:020,Cairo Medical Center,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/741702670,مستشفى مصر للطيران,wikipedia:020,Cairo Medical Center,75.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/769964777,مستشفى النيل بدراوى,wikipedia:021,Cleopatra Hospital,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/769970922,مستشفى كيلوباترا,wikipedia:021,Cleopatra Hospital,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/774871347,المستشفى القبطي,wikipedia:022,Coptic Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/59622137,مستشفي دار الحكمة,wikipedia:024,Dar el Hekma Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/952642438,مستشفي دار الشفا,wikipedia:024,Dar el Hekma Hospital,77.8,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/12959320901,Dar El Oyun Hospitals,wikipedia:026,Dar el Oyoun Hospital,94.1,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:way/952642438,مستشفي دار الشفا,wikipedia:029,Dar El Shefa Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/59622137,مستشفي دار الحكمة,wikipedia:029,Dar El Shefa Hospital,77.8,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:relation/21888387,مستشفى الدمرداش,wikipedia:030,Demerdash Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,geonames:8019217,Mustashfá az Zahrā’ at Takhaşşuşī,wikipedia:036,El Ganzouri Specialized Hospital,87.5,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,geonames:7916112,Mustashfá al Ḩurrīyah at Takhaşşuşī,wikipedia:036,El Ganzouri Specialized Hospital,80.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7922203,Mustashfá al Ḩurrīyah at Takhaşşuşī,wikipedia:036,El Ganzouri Specialized Hospital,80.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/14203248936,دكتورة الاء اسنان,wikipedia:037,El Galaa Hospital,88.9,same_script,,name_only,pending,rule
+map_wikipedia,geonames:7929155,Mustashfá al Madīnah,wikipedia:042,El Madina Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:node/678457937,مستشفى الميرغنى,wikipedia:043,El Merghany Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/136435260,مبرة المعادي,wikipedia:044,El Mobarra Maadi Hospital,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,geonames:7922870,Mustashfá Mabbarat Muḩammad ‘Alī,wikipedia:044,El Mobarra Maadi Hospital,85.7,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/2549916507,د.محمد البراغى,wikipedia:044,El Mobarra Maadi Hospital,83.3,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/169999191,المنيرة العام,wikipedia:045,El Monera General Hospital,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/29419802,مستشفى شبرة العام,wikipedia:045,El Monera General Hospital,78.6,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/29222662,مستشفى حلوان العام,wikipedia:045,El Monera General Hospital,76.9,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/8405405096,Rofayda Maternity Hospital,wikipedia:046,El Nada Maternity Hospital,83.9,same_script,,name_only,pending,rule
+map_wikipedia,osm:node/452376256,النزهة الدولي,wikipedia:047,El Nozha International Hospital,100.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/776123200,مستشفى النزهة الدولي,wikipedia:047,El Nozha International Hospital,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:8018946,Mustashfá an Nuzhah ad Dawlīyah,wikipedia:047,El Nozha International Hospital,100.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7921377,Mustashfá ar Rā‘ī aş Şāliḩ,wikipedia:048,El Salam Hospital El Haram,80.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/14136943754,مستشفى جمعية المحافظة على القرآن الكريم,wikipedia:048,El Salam Hospital El Haram,76.9,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7919219,Mustashfá Fajr al Islām,wikipedia:048,El Salam Hospital El Haram,76.9,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/769986409,مستشفى الصفا,wikipedia:049,El Safa Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/248171292,مستشفى الصفوة,wikipedia:049,El Safa Hospital,88.9,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/13337095902,Shorouk Hospital,wikipedia:050,El Shoruk Hospital,92.3,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/769927141,مستشفى الشروق,wikipedia:050,El Shoruk Hospital,92.3,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/37789099,حسبو الدولي,wikipedia:055,Hassabo International Hospital,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,geonames:7911489,Mustashfá al ‘Arabī ad Dawlī,wikipedia:055,Hassabo International Hospital,85.7,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/769964776,مستشفى السلام الدولى,wikipedia:055,Hassabo International Hospital,80.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/14134716823,دكتورة اية اسنان,wikipedia:056,Hayat Medical Center,75.0,same_script,,district_differs,pending,rule
+map_wikipedia,osm:way/248141728,مركز د.عصام بليغ للقلب والأوعية,wikipedia:057,Heliopolis Cardiac Center,75.0,arabic_vs_latin,,district_differs,pending,rule
+map_wikipedia,osm:way/188172618,مستشفى جامعة حلوان,wikipedia:058,Hussein University Hospital,85.7,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/244349665,مستشفى جامعة مصر,wikipedia:058,Hussein University Hospital,80.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7922732,Mustashfá al Aţfāl al Jāmi‘ī,wikipedia:058,Hussein University Hospital,75.7,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:node/570069182,مستشفى ابن سينا,wikipedia:059,Ibn Sina Hospital (Egypt),100.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7927443,Markaz Ibn Sīnā aţ Ţibbī,wikipedia:059,Ibn Sina Hospital (Egypt),100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7923133,Mustashfá al Qaşr al ‘Aynī,wikipedia:063,Kasralainy Hospital,80.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/100168113,معمل الانصارى,wikipedia:064,Misr El Amal Hospital,83.3,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/200440153,مستشفى أم المصريين العام,wikipedia:064,Misr El Amal Hospital,83.3,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/97199911,الهلال الاحمر المصرى,wikipedia:064,Misr El Amal Hospital,80.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/769990230,مستشفي مصر الدولي,wikipedia:065,Misr International,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7921081,Mustashfá Mişr ad Dawlī,wikipedia:065,Misr International,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/97252486,المركز الطبى العالمى,wikipedia:065,Misr International,83.9,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/1134882634,National Cancer Institute,wikipedia:066,MISR Cancer Center,80.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/169999191,المنيرة العام,wikipedia:067,Nasser General Hospital,85.7,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/29222662,مستشفى حلوان العام,wikipedia:067,Nasser General Hospital,76.9,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/1134882634,National Cancer Institute,wikipedia:068,National Cancer Institute Egypt,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/1456875687,المعهد القومى للأورام,wikipedia:068,National Cancer Institute Egypt,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7922736,Ma‘had as Saraţān,wikipedia:068,National Cancer Institute Egypt,78.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7922730,Al Qaşr al ‘Āynī al Jadīd,wikipedia:069,New Kasr El Aini Hospital,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/1230107731,مستشفى القاهرة الجديدة,wikipedia:070,New Cairo Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/769964777,مستشفى النيل بدراوى,wikipedia:071,Nile Badrawi Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/97716314,مُستشفى وادي النيل,wikipedia:071,Nile Badrawi Hospital,85.7,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/1225193484,مستشفى جامعة ٦ أكتوبر,wikipedia:072,October 6 University (O6U) Hospital,91.7,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/97199911,الهلال الاحمر المصرى,wikipedia:073,Red Crescent,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/771243782,مستشفى الشيخ زايد التخصصي,wikipedia:078,Sheikh Zayed specialized Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,geonames:7927107,Mustashfá al Ḩikmah at Takhaşşuşī,wikipedia:078,Sheikh Zayed specialized Hospital,76.2,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/28661710,مستشفى هليوبولس,wikipedia:079,Heliopolis Neuro-Center,76.9,same_script,,district_differs,pending,rule
+map_wikipedia,osm:way/772368672,المستشفي الوطني للعيون,wikipedia:080,Watany Eye Hospitals,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:node/3966621670,مركز عناية العيون,wikipedia:080,Watany Eye Hospitals,90.9,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7912268,Mustashfá az Zahrā’ al Jāmi‘ī,wikipedia:081,Zahraa University Hospital,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/244349665,مستشفى جامعة مصر,wikipedia:081,Zahraa University Hospital,80.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/53330987,مستشفى الزهيرى,wikipedia:082,Zohairy Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/769942974,Al Salam International Hospital,wikipedia:194,As Salam International Hospital,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/769964776,مستشفى السلام الدولى,wikipedia:194,As Salam International Hospital,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7929079,Mustashfá as Salām ad Dawlī,wikipedia:194,As Salam International Hospital,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/768007963,العيون الدولي,wikipedia:197,International Eye Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/97252486,المركز الطبى العالمى,wikipedia:197,International Eye Hospital,86.7,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,geonames:7911489,Mustashfá al ‘Arabī ad Dawlī,wikipedia:197,International Eye Hospital,77.8,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:node/5032097923,clean vision laser centre,wikipedia:199,Clear Vision Laser Center,94.4,same_script,,name_only,accept,rule
+map_wikipedia,osm:node/10280525304,مركز الدرة التخصصي للعيون,wikipedia:202,Dar el Oyoun Eye Hospital,76.2,arabic_vs_latin,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:node/12959320901,Dar El Oyun Hospitals,wikipedia:202,Dar el Oyoun Eye Hospital,76.2,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:node/5475557322,مغربي للعيون,wikipedia:204,Maghrabi Eye Hospital,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:node/5314820424,المشرق للعيون,wikipedia:204,Maghrabi Eye Hospital,75.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,geonames:7912257,Mustashfá ‘Ayn Shams al Jāmi‘ī,wikipedia:211,Ain Shams University Hospital,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/773724802,مستشفى فلسطين,wikipedia:213,Palestine Hospital,100.0,same_script,,name_only,accept,rule
+map_wikipedia,geonames:7927845,Mustashfá Būlāq ad Dukrūr,wikipedia:215,Boulaq Al-Dakror Hospital,100.0,arabic_vs_latin,,district_differs,pending,rule
+map_wikipedia,osm:way/986694825,مستشفى بولاق الدكرور العام,wikipedia:215,Boulaq Al-Dakror Hospital,77.8,arabic_vs_latin,,qualifier_words_differ,pending,rule
+map_wikipedia,geonames:7912223,Mustashfá al Maţarīyah,wikipedia:216,Al-Mataryia Hospital,82.4,same_script,,name_only,pending,rule
+map_wikipedia,osm:way/455452669,مستشفى دار الفؤاد,wikipedia:218,Dar Al Fouad Hospital,100.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/94592273,مستشفى دار الفؤاد,wikipedia:218,Dar Al Fouad Hospital,100.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/1134882634,National Cancer Institute,wikipedia:221,National Heart Institute (Egypt),85.7,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:way/1456875687,المعهد القومى للأورام,wikipedia:221,National Heart Institute (Egypt),85.7,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:node/366500797,معهد القلب,wikipedia:221,National Heart Institute (Egypt),76.9,same_script,,district_differs,pending,rule
+map_wikipedia,geonames:7911489,Mustashfá al ‘Arabī ad Dawlī,wikipedia:222,"International Medical Center (Cairo, Egypt)",84.2,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/37789099,حسبو الدولي,wikipedia:222,"International Medical Center (Cairo, Egypt)",82.1,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/97252486,المركز الطبى العالمى,wikipedia:222,"International Medical Center (Cairo, Egypt)",81.2,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/366500797,معهد القلب,wikipedia:223,Mehalla Cardiac Center,87.5,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/28661710,مستشفى هليوبولس,wikipedia:226,Heliopolis Heart Center,76.9,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:way/248141728,مركز د.عصام بليغ للقلب والأوعية,wikipedia:226,Heliopolis Heart Center,75.0,arabic_vs_latin,,district_differs,pending,rule
+map_wikipedia,osm:way/769964776,مستشفى السلام الدولى,wikipedia:236,El Salam Hospital (kidney center),75.0,arabic_vs_latin,,qualifier_words_differ,pending,rule
+map_wikipedia,geonames:7929079,Mustashfá as Salām ad Dawlī,wikipedia:236,El Salam Hospital (kidney center),75.0,arabic_vs_latin,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:way/28828990,مستشفى العباسية للصحة النفسية,wikipedia:247,Heliopolis Psychiatric Hospital,75.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/29222704,مستشفي حلوان للصحة النفسية,wikipedia:247,Heliopolis Psychiatric Hospital,75.0,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/5314820045,عيادة هليوبوليس للعيون,wikipedia:247,Heliopolis Psychiatric Hospital,75.0,arabic_vs_latin,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:way/29222704,مستشفي حلوان للصحة النفسية,wikipedia:249,Behman Psychiatric Hospital,83.3,same_script,,name_only,pending,rule
+map_wikipedia,osm:node/663080305,مستشفى المقطم,wikipedia:259,Al Mokkatum Hospital,100.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,geonames:7911619,Mustashfá al ‘Abbāsīyah lil Amrāḑ an Nafsīyah,wikipedia:260,Abu el-Azayem Psychiatric Hospital,77.8,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/28828990,مستشفى العباسية للصحة النفسية,wikipedia:260,Abu el-Azayem Psychiatric Hospital,75.0,arabic_vs_latin,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:node/4615939994,Medical Center Al-Rehab,wikipedia:261,Rehab,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:node/4561090493,مستشفي جمال ابو العزايم,wikipedia:262,Dr. Gamal Aboul Azayem Psychiatric Hospitals,76.2,arabic_vs_latin,,qualifier_words_differ,pending,rule
+map_wikipedia,geonames:7921377,Mustashfá ar Rā‘ī aş Şāliḩ,wikipedia:263,Sleep Care Clinic,80.0,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,geonames:7911536,Mustashfá Dār al Muqaţţam liş Siḩḩah an Nafsīyah,wikipedia:271,Al Mokkatum Psychiatric Hospital,76.2,arabic_vs_latin,,arabic_to_latin_without_distance,pending,rule
+map_wikipedia,osm:way/97252486,المركز الطبى العالمى,wikipedia:279,Egypt International Center,100.0,same_script,,name_only,accept,rule
+map_wikipedia,osm:way/768007963,العيون الدولي,wikipedia:279,Egypt International Center,86.7,same_script,,qualifier_words_differ,pending,rule
+map_wikipedia,osm:way/769990230,مستشفي مصر الدولي,wikipedia:279,Egypt International Center,83.9,same_script,,two_candidates_too_close,pending,rule
+map_wikipedia,osm:way/28865204,مؤسسة مستشفى سرطان الأطفال,wikipedia:281,57357 Children's Cancer Hospital Foundation,90.0,same_script,,qualifier_words_differ,pending,rule
+within_osm,osm:node/14129219908,عيادات الهدى التخصصية جراحة عامة,osm:node/14134429614,عيادات بيت الحكمة التخصصية تحاليل طبية و اشعة,85.7,same_script,142,similar_name_nearby,pending,rule
+within_osm,osm:node/14134444068,DentaLight,osm:node/14134882566,دكتور احمد عبده الازهري جراحة اطفال,80.0,arabic_vs_latin,16,similar_name_nearby,pending,rule
+within_osm,osm:node/14134444068,DentaLight,osm:node/14134945439,دكتور عز الدين الورواري نساء وتوليد,76.9,arabic_vs_latin,22,similar_name_nearby,pending,rule
+within_osm,osm:node/14134444068,DentaLight,osm:node/14203248936,دكتورة الاء اسنان,78.3,same_script,6,similar_name_nearby,pending,rule
+within_osm,osm:node/14134696142,Natural Beauty,osm:node/14165082895,مستشفى ناصر التخصصي للولادة والجراحة,80.0,same_script,186,similar_name_nearby,pending,rule
+within_osm,osm:node/14134716823,دكتورة اية اسنان,osm:node/14203248936,دكتورة الاء اسنان,87.5,same_script,4,similar_name_nearby,pending,rule
+within_osm,osm:node/14164721092,مركز الرحمن الطبي الخيري,osm:node/14164737552,مركز الرحمن اشعة,71.4,arabic_vs_latin,16,duplicate_same_phone,accept,rule
+within_osm,osm:node/14170886724,دكتور محمود سعد الروبي تركيبات اسنان,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,79.2,same_script,110,similar_name_nearby,pending,rule
+within_osm,osm:node/14203043845,دكتور عمر عبد العزيز تقويم اسنان,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,49.0,same_script,4,duplicate_same_phone,accept,rule
+within_osm,osm:node/14203043845,دكتور عمر عبد العزيز تقويم اسنان,osm:node/14203094711,دكتورة شيماء صلاح اسنان,46.2,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,osm:node/14203094711,دكتورة شيماء صلاح اسنان,52.6,same_script,4,duplicate_same_phone,accept,rule
+within_osm,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,osm:node/14205699030,مركز المروة تركيبات اسنان,79.2,same_script,112,similar_name_nearby,pending,rule
+within_osm,osm:node/14203094711,دكتورة شيماء صلاح اسنان,osm:node/14203248936,دكتورة الاء اسنان,75.0,same_script,9,similar_name_nearby,pending,rule
+within_osm,osm:node/14205609173,Mr. Tooth,osm:node/14205699030,مركز المروة تركيبات اسنان,85.7,same_script,22,similar_name_nearby,pending,rule
+within_osm,osm:node/14213763299,دكتور محمد عطا اسنان,osm:node/14324451828,دكتور محمد حاتم بيطري,83.3,same_script,92,similar_name_nearby,pending,rule
+within_osm,osm:node/14213763299,دكتور محمد عطا اسنان,osm:node/14324476410,All Pets,88.9,arabic_vs_latin,87,duplicate_similar_name_nearby,accept,rule
+within_osm,osm:node/14213785422,Shiny Smile,osm:node/14324451828,دكتور محمد حاتم بيطري,83.3,same_script,96,similar_name_nearby,pending,rule
+within_osm,osm:node/14213785422,Shiny Smile,osm:node/14324476410,All Pets,88.9,arabic_vs_latin,91,duplicate_similar_name_nearby,accept,rule
+within_osm,osm:node/14213789449,دكتور وليد مريود اسنان,osm:node/14322122233,دكتور والي اسنان,85.7,same_script,64,similar_name_nearby,pending,rule
+within_osm,osm:node/14230993689,دكتور محمود علام باطنة,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,82.4,arabic_vs_latin,88,similar_name_nearby,pending,rule
+within_osm,osm:node/14230993689,دكتور محمود علام باطنة,osm:node/14324476410,All Pets,82.4,arabic_vs_latin,86,similar_name_nearby,pending,rule
+within_osm,osm:node/14297884409,دكتور اسامة محمد اسنان,osm:node/14324476410,All Pets,80.0,arabic_vs_latin,181,similar_name_nearby,pending,rule
+within_osm,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,osm:node/14324451828,دكتور محمد حاتم بيطري,47.1,arabic_vs_latin,3,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,osm:node/14324468161,دكتورة ندى بيطري,46.7,same_script,3,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,osm:node/14324476563,دكتورة نسمة اكرم بيطري,52.6,arabic_vs_latin,5,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324451828,دكتور محمد حاتم بيطري,osm:node/14324468161,دكتورة ندى بيطري,58.3,same_script,4,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324451828,دكتور محمد حاتم بيطري,osm:node/14324476563,دكتورة نسمة اكرم بيطري,46.7,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324468161,دكتورة ندى بيطري,osm:node/14324476563,دكتورة نسمة اكرم بيطري,73.7,same_script,4,duplicate_same_phone,accept,rule
+within_osm,osm:way/769964776,مستشفى السلام الدولى,osm:relation/19513748,مستشفى السلام;مستشفى السلام الدولى,86.4,same_script,31,similar_name_nearby,pending,rule
+within_osm,osm:node/3208430197,Finy hospital,osm:way/315327020,مستشفي فيني وحدة الغسيل الكلوي,88.9,same_script,7,duplicate_similar_name_nearby,accept,rule
+within_osm,osm:node/4548173996,مستشفي اطفال مصر- التأمين الصحي,osm:way/952653162,مستشفي اطفال مصر,80.0,same_script,158,similar_name_nearby,pending,rule
+within_osm,osm:node/12952190989,عيادة العلاج الطبيغى,osm:node/12952409493,عيادة العلاج الطبيعى,92.9,same_script,100,duplicate_similar_name_nearby,accept,rule
+within_osm,osm:node/14145126050,دكتور ابراهيم عبد العزيز ملش اورام,osm:node/14145145402,دكتور خالد عبد الحليم حفني جراحة اطفال,44.4,same_script,3,duplicate_same_phone,accept,rule
+within_osm,osm:node/14145175421,Marble Smile,osm:node/14145244653,All Smile,76.2,same_script,12,similar_name_nearby,pending,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,73.9,same_script,13,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,69.8,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,65.1,same_script,11,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,62.2,same_script,6,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,68.3,same_script,14,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,68.2,same_script,6,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,68.1,same_script,6,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,68.1,same_script,11,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,69.4,same_script,10,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,62.2,same_script,8,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,70.8,same_script,10,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,68.2,same_script,11,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,69.6,same_script,5,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,85.7,same_script,10,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,75.6,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,65.2,same_script,14,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,66.7,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,71.1,same_script,5,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,68.2,same_script,15,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,89.4,same_script,10,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,74.4,same_script,9,duplicate_same_phone,accept,rule
+within_osm,osm:way/28827053,مستشفي ابو الريش الجامعي للاطفال بالمنيرة,osm:way/52294846,أبو الريش للأطفال - الياباني,76.9,arabic_vs_latin,174,qualifier_words_differ,pending,rule
+within_osm,osm:node/5314820047,مجمع جمال الدين الافغاني,osm:node/9764636806,مستشفي جمال الدين الافغاني,88.4,same_script,31,duplicate_similar_name_nearby,accept,rule
+within_geonames,geonames:7912266,Al Mustashfá al Īţālī,geonames:7912267,Al Mustashfá al Yūnānī,82.4,arabic_vs_latin,138,similar_name_nearby,pending,rule
+within_geonames,geonames:7915434,Mustashfá ‘Īd Sālim at Takhaşşuşī,geonames:7916096,Mustashfá Muḩarram Şādiq at Takhaşşuşī,80.0,same_script,117,similar_name_nearby,pending,rule
+within_geonames,geonames:8020278,Mustashfá Aḩmad ad Durrah at Takhaşşuşī,geonames:8020279,Mustashfá Aḩmad al Kurdī at Takhaşşuşī,90.9,same_script,76,duplicate_similar_name_nearby,accept,rule
+within_wikipedia,wikipedia:001,57357,wikipedia:281,57357 Children's Cancer Hospital Foundation,83.3,arabic_vs_latin,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:055,Hassabo International Hospital,82.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:060,International Medical Center Cairo,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:197,International Eye Hospital,80.0,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:205,International Eye Center,80.0,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:222,"International Medical Center (Cairo, Egypt)",81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:279,Egypt International Center,83.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:010,As Salam International Hospital,wikipedia:047,El Nozha International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:010,As Salam International Hospital,wikipedia:065,Misr International,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:010,As Salam International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:019,Cairo Kidney Center,wikipedia:070,New Cairo Hospital,76.2,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:024,Dar el Hekma Hospital,wikipedia:029,Dar El Shefa Hospital,77.8,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:026,Dar el Oyoun Hospital,wikipedia:202,Dar el Oyoun Eye Hospital,81.8,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:034,El Borg Hospital,wikipedia:230,Elborg Hospital,80.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:045,El Monera General Hospital,wikipedia:067,Nasser General Hospital,78.6,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:065,Misr International,75.7,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:194,As Salam International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:219,As Salam International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:232,Al Salam International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:280,As Salam International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:055,Hassabo International Hospital,wikipedia:060,International Medical Center Cairo,80.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:055,Hassabo International Hospital,wikipedia:222,"International Medical Center (Cairo, Egypt)",80.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:055,Hassabo International Hospital,wikipedia:279,Egypt International Center,76.5,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:057,Heliopolis Cardiac Center,wikipedia:226,Heliopolis Heart Center,76.5,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:060,International Medical Center Cairo,wikipedia:197,International Eye Hospital,77.8,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:060,International Medical Center Cairo,wikipedia:205,International Eye Center,77.8,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:060,International Medical Center Cairo,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:194,As Salam International Hospital,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:219,As Salam International Hospital,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:232,Al Salam International Hospital,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:279,Egypt International Center,83.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:280,As Salam International Hospital,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:068,National Cancer Institute Egypt,wikipedia:221,National Heart Institute (Egypt),85.7,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:194,As Salam International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:197,International Eye Hospital,wikipedia:222,"International Medical Center (Cairo, Egypt)",77.8,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:197,International Eye Hospital,wikipedia:279,Egypt International Center,86.7,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:205,International Eye Center,wikipedia:222,"International Medical Center (Cairo, Egypt)",77.8,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:205,International Eye Center,wikipedia:279,Egypt International Center,86.7,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:219,As Salam International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:221,National Heart Institute (Egypt),wikipedia:277,National Cancer Institute (Egypt),85.7,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:222,"International Medical Center (Cairo, Egypt)",wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:232,Al Salam International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:248,"Abbassia Psychiatric Hospital, Ministry of Health",wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",76.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:248,"Abbassia Psychiatric Hospital, Ministry of Health",wikipedia:253,"Helwan Psychiatric Hospital, Ministry of Health",77.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:249,Behman Psychiatric Hospital,wikipedia:260,Abu el-Azayem Psychiatric Hospital,75.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",wikipedia:252,"Khanka Psychiatric Hospital, Ministry of Health",87.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",wikipedia:253,"Helwan Psychiatric Hospital, Ministry of Health",84.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",wikipedia:266,"Abbassia Psychiatric Hospital, Ministry of Health",76.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:253,"Helwan Psychiatric Hospital, Ministry of Health",wikipedia:266,"Abbassia Psychiatric Hospital, Ministry of Health",77.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:260,Abu el-Azayem Psychiatric Hospital,wikipedia:262,Dr. Gamal Aboul Azayem Psychiatric Hospitals,84.6,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:279,Egypt International Center,wikipedia:280,As Salam International Hospital,81.2,same_script,,similar_name_nearby,pending,rule
