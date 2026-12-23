@@ -1,0 +1,274 @@
+﻿source,record_id,name,reject_reason,detail
+osm,osm:node/5219636024,,no_name,no name in any language
+osm,osm:node/11589018926,,no_name,no name in any language
+osm,osm:node/6691724883,,no_name,no name in any language
+osm,osm:node/6810153717,,no_name,no name in any language
+osm,osm:node/13294691865,,no_name,no name in any language
+osm,osm:way/51218980,,no_name,no name in any language
+osm,osm:node/687745925,,no_name,no name in any language
+osm,osm:node/4548163608,,no_name,no name in any language
+osm,osm:node/6582032777,,no_name,no name in any language
+osm,osm:way/772537746,,no_name,no name in any language
+osm,osm:way/1003961952,,no_name,no name in any language
+osm,osm:way/1231051375,,no_name,no name in any language
+osm,osm:way/1284235463,,no_name,no name in any language
+osm,osm:way/1583261940,,no_name,no name in any language
+osm,osm:node/523254716,,no_name,no name in any language
+osm,osm:node/2524330848,,no_name,no name in any language
+osm,osm:node/4473286389,,no_name,no name in any language
+osm,osm:node/9612404216,,no_name,no name in any language
+osm,osm:way/497855286,,no_name,no name in any language
+osm,osm:way/1127997657,,no_name,no name in any language
+osm,osm:relation/10719660,,no_name,no name in any language
+osm,osm:relation/11767275,,no_name,no name in any language
+osm,osm:way/952622771,مستشفي الصف المركزي,outside_greater_cairo,"29.5834, 31.2842"
+osm,osm:node/5572455024,مستشفى الغندور بلبيس,outside_greater_cairo,"30.4222, 31.5720"
+osm,osm:node/6644423452,Sekem Medical Centre,outside_greater_cairo,"30.4176, 31.6355"
+osm,osm:node/7070042735,د / احمد شلبي,outside_greater_cairo,"30.4238, 31.5649"
+osm,osm:node/14203043845,دكتور عمر عبد العزيز تقويم اسنان,duplicate_same_phone,merged into osm:node/14134444068 (DentaLight)
+osm,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,duplicate_same_phone,merged into osm:node/14134444068 (DentaLight)
+osm,osm:node/14203094711,دكتورة شيماء صلاح اسنان,duplicate_same_phone,merged into osm:node/14134444068 (DentaLight)
+osm,osm:node/14205601088,دكتور محمد عباس حلمي اسنان,duplicate_same_phone,merged into osm:node/14134845045 (Easy Plus Dental Care)
+osm,osm:node/14205653332,Blue Waves,duplicate_same_phone,merged into osm:node/14134870474 (دكتورة ايمان محمود الدغيدي اسنان)
+osm,osm:node/14205650700,دكتورة بسمة عاطف شهاب تجميل,duplicate_same_phone,merged into osm:node/14148081003 (عيادة الفريدة تجميل)
+osm,osm:node/14164721092,مركز الرحمن الطبي الخيري,duplicate_same_phone,merged into osm:node/14164737552 (مركز الرحمن اشعة)
+osm,osm:node/14205699030,مركز المروة تركيبات اسنان,duplicate_same_phone,merged into osm:node/14170886724 (دكتور محمود سعد الروبي تركيبات اسنان)
+osm,osm:node/14205609173,Mr. Tooth,duplicate_same_phone,merged into osm:node/14170906342 (دكتور عبد الله شعبان السيد اسنان)
+osm,osm:node/14213785422,Shiny Smile,duplicate_same_phone,merged into osm:node/14213763299 (دكتور محمد عطا اسنان)
+osm,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,duplicate_same_phone,merged into osm:node/14213763299 (دكتور محمد عطا اسنان)
+osm,osm:node/14324451828,دكتور محمد حاتم بيطري,duplicate_same_phone,merged into osm:node/14213763299 (دكتور محمد عطا اسنان)
+osm,osm:node/14324468161,دكتورة ندى بيطري,duplicate_same_phone,merged into osm:node/14213763299 (دكتور محمد عطا اسنان)
+osm,osm:node/14324476410,All Pets,duplicate_similar_name_nearby,merged into osm:node/14213763299 (دكتور محمد عطا اسنان)
+osm,osm:node/14324476563,دكتورة نسمة اكرم بيطري,duplicate_same_phone,merged into osm:node/14213763299 (دكتور محمد عطا اسنان)
+osm,osm:way/309088055,El Ahly Bank Hospital,duplicate_similar_name_nearby,merged into osm:node/5350940121 (مستشفى البنك الاهلي)
+osm,osm:node/3208430197,Finy hospital,duplicate_similar_name_nearby,merged into osm:way/315327020 (مستشفي فيني وحدة الغسيل الكلوي)
+osm,osm:way/692459632,One Day Surgeries Hospital,duplicate_similar_name_nearby,merged into osm:node/6500318660 (One Day Surgeries Hospital)
+osm,osm:node/12952409493,عيادة العلاج الطبيعى,duplicate_similar_name_nearby,merged into osm:node/12952190989 (عيادة العلاج الطبيغى)
+osm,osm:node/12952212933,عيادة الجراحة,duplicate_similar_name_nearby,merged into osm:node/12952212932 (عيادة الجراحة)
+osm,osm:node/14145126050,دكتور ابراهيم عبد العزيز ملش اورام,duplicate_same_phone,merged into osm:node/14145145402 (دكتور خالد عبد الحليم حفني جراحة اطفال)
+osm,osm:node/14207343803,دكتور محمد صافي اسنان,duplicate_same_phone,merged into osm:node/14145175421 (Marble Smile)
+osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,duplicate_same_phone,merged into osm:node/14164743376 (مركز نور الرحمن للولادة)
+osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,duplicate_same_phone,merged into osm:node/14164743376 (مركز نور الرحمن للولادة)
+osm,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,duplicate_same_phone,merged into osm:node/14164743376 (مركز نور الرحمن للولادة)
+osm,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,duplicate_same_phone,merged into osm:node/14164743376 (مركز نور الرحمن للولادة)
+osm,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,duplicate_same_phone,merged into osm:node/14164743376 (مركز نور الرحمن للولادة)
+osm,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,duplicate_same_phone,merged into osm:node/14164743376 (مركز نور الرحمن للولادة)
+osm,osm:way/53329696,مستشفى يسرى جوهر,duplicate_similar_name_nearby,merged into osm:way/53330987 (مستشفى الزهيرى)
+osm,osm:way/984675353,مركز صحه زنين الحضري,duplicate_similar_name_nearby,merged into osm:way/984675352 (مركز صحه زنين الحضري)
+osm,osm:way/984675354,مركز صحه زنين الحضري,duplicate_similar_name_nearby,merged into osm:way/984675352 (مركز صحه زنين الحضري)
+osm,osm:way/32694180,مستشفى العاملين بقطاع البترول,duplicate_similar_name_nearby,merged into osm:node/4362086147 (مستشفى العاملين بقطاع البترول)
+osm,osm:node/9974961422,مستشفى الحلميه العسكرى,duplicate_similar_name_nearby,merged into osm:node/4643156891 (مستشفي الحلمية العسكري)
+osm,osm:node/5134666532,مركز طبي الحى الثامن,duplicate_similar_name_nearby,merged into osm:node/5134665947 (مركز طبي الحى الثامن)
+osm,osm:node/5314820047,مجمع جمال الدين الافغاني,duplicate_similar_name_nearby,merged into osm:node/9764636806 (مستشفي جمال الدين الافغاني)
+osm,osm:node/5383244422,Golf Memorial Hospital,duplicate_similar_name_nearby,merged into osm:node/5383243322 (الجولف ميموريال)
+osm,osm:node/10033391518,عيادة جراحة اورام العظام اد/ محمد عبدالرحمن مصطفى الننى,duplicate_similar_name_nearby,merged into osm:node/10033391517 (عيادة جراحة اورام العظام اد/ محمد عبدالرحمن مصطفى الننى)
+osm,osm:node/10033391519,المركز الطبى العالمى,duplicate_similar_name_nearby,merged into osm:way/97252486 (المركز الطبى العالمى)
+osm,osm:way/1217194799,9th Street Clinics,duplicate_similar_name_nearby,merged into osm:node/11278273768 (9th Street Clinic)
+geonames,geonames:8199812,Mustashfá al Ramad,outside_greater_cairo,"30.5621, 31.0105"
+geonames,geonames:8199972,Mustashfá Şahārīj,outside_greater_cairo,"30.7300, 31.1261"
+geonames,geonames:8622492,Mustashfá Munīr Māḑī al Khaşşah,outside_greater_cairo,"31.1328, 33.8049"
+geonames,geonames:8622990,Mustashfá al Ḩummayāt,outside_greater_cairo,"31.0836, 33.8386"
+geonames,geonames:8623039,Mustashfá ash Shaykh Zuwayd al ‘Āmm,outside_greater_cairo,"31.2229, 34.1236"
+geonames,geonames:8623041,Mustashfá al Jūrah,outside_greater_cairo,"31.1182, 34.1623"
+geonames,geonames:8623288,Mustashfá Bi’r al ‘Abd,outside_greater_cairo,"31.0108, 32.9947"
+geonames,geonames:8623522,Al Markaz aş Şiḩḩī biş Şafā,outside_greater_cairo,"31.1141, 33.8021"
+geonames,geonames:8623645,Markaz az Zahrā’ aţ Ţibbī,outside_greater_cairo,"31.0159, 33.0080"
+geonames,geonames:8623687,Al Waḩdah aş Şiḩḩīyah biz̧ Z̧uhayr,outside_greater_cairo,"31.1584, 34.1703"
+geonames,geonames:8623694,Waḩdat al Maţallah aş Şiḩḩīyah,outside_greater_cairo,"31.2281, 34.1636"
+geonames,geonames:8715183,Mustashfá an Naşr,outside_greater_cairo,"31.2678, 32.2777"
+geonames,geonames:8715189,Mustashfá al Muwāsāh,outside_greater_cairo,"30.7881, 30.9885"
+geonames,geonames:8715190,Mustashfá al Hilāl,outside_greater_cairo,"30.7869, 30.9921"
+geonames,geonames:8715191,Mustashfá al Ḩummayāt,outside_greater_cairo,"30.7852, 30.9943"
+geonames,geonames:8715192,Mustashfá Mubārak al ‘Askarī,outside_greater_cairo,"30.7806, 30.9925"
+geonames,geonames:8715193,Mustashfá al Mabarrah,outside_greater_cairo,"30.7873, 30.9993"
+geonames,geonames:8715194,Mustashfá al Manshāwī,outside_greater_cairo,"30.7895, 31.0011"
+geonames,geonames:8715195,Mustashfá al Faḑḑālī,outside_greater_cairo,"30.7935, 30.9996"
+geonames,geonames:8715196,Mustashfá ad Diltā,outside_greater_cairo,"30.7918, 31.0021"
+geonames,geonames:8715197,Mustashfá as Salām al Khāşşah,outside_greater_cairo,"30.7955, 31.0011"
+geonames,geonames:8715325,Markaz Raslān aţ Ţibbī,outside_greater_cairo,"30.7950, 30.9853"
+geonames,geonames:8715326,Ţanţā Sūkkān lil Ashi‘‘ah,outside_greater_cairo,"30.7951, 30.9850"
+geonames,geonames:8715327,Mustashfá al Amal at Takhaşşuşī,outside_greater_cairo,"30.7915, 30.9766"
+geonames,geonames:8715336,Mustashfá aş Şadr,outside_greater_cairo,"31.2705, 32.2909"
+geonames,geonames:8715337,Mustashfá Āl Sulaymān,outside_greater_cairo,"31.2696, 32.2925"
+geonames,geonames:8715338,Mustashfá ar Ramad,outside_greater_cairo,"31.2696, 32.2955"
+geonames,geonames:8715400,Al Mustashfá al ‘Āmm,outside_greater_cairo,"31.2632, 32.3072"
+geonames,geonames:8715412,Mustashfá Abū Farḩah at Takhaşşuşī,outside_greater_cairo,"30.8093, 30.9950"
+geonames,geonames:8715413,Mustashfá as Salām,outside_greater_cairo,"30.8088, 30.9959"
+geonames,geonames:8715425,Mustashfá Jāmi‘at Ţanţā,outside_greater_cairo,"30.7997, 30.9944"
+geonames,geonames:8715432,Mustashfá Ramad Ţanţā,outside_greater_cairo,"30.7943, 30.9947"
+geonames,geonames:8715440,Mustashfá ash Shurūq,outside_greater_cairo,"30.7964, 31.0037"
+geonames,geonames:8715441,Mustashfá Ţībah,outside_greater_cairo,"30.7945, 31.0025"
+geonames,geonames:8715467,‘Iyādāt Abī Ţālib,outside_greater_cairo,"30.7942, 30.9979"
+geonames,geonames:8715468,Mustashfá ar Ramad,outside_greater_cairo,"30.7940, 30.9979"
+geonames,geonames:8715542,Is‘āf Ţanţā,outside_greater_cairo,"30.7842, 30.9941"
+geonames,geonames:8721992,Al Mustashfá al Amīrī,outside_greater_cairo,"31.2648, 32.3045"
+geonames,geonames:9073645,Mustashfá Būr Fu’ād al ‘Āmm,outside_greater_cairo,"31.2440, 32.3188"
+geonames,geonames:9074070,Mustashfá Hay’at Qanāt as Suways,outside_greater_cairo,"31.2616, 32.3026"
+geonames,geonames:9083551,Mustashfá Abū Qīr al Markazī,outside_greater_cairo,"31.3134, 30.0672"
+geonames,geonames:9092037,Mostafa Kamel Hospital for Armed Forces,outside_greater_cairo,"31.2259, 29.9407"
+geonames,geonames:9095960,Mustashfá ash Shāţibī al Jāmi‘ī,outside_greater_cairo,"31.2092, 29.9114"
+geonames,geonames:9098574,Al Mustashfá al Baḩrī al ‘Āmm,outside_greater_cairo,"31.2008, 29.8732"
+geonames,geonames:9101195,Mustashfá al Jumhūrīyah al ‘Āmm,outside_greater_cairo,"31.1819, 29.9048"
+geonames,geonames:9101250,Mustashfá al Aţfāl bil Anfūshī,outside_greater_cairo,"31.2055, 29.8840"
+geonames,geonames:9101579,Mustashfá al Qabbārī al ‘Āmm,outside_greater_cairo,"31.1706, 29.8812"
+geonames,geonames:9104006,Mustawşaf Şadr al Qabbārī,outside_greater_cairo,"31.1715, 29.8735"
+geonames,geonames:9104008,Mustashfá aş Şadr bi Kawm ash Shuqāfah,outside_greater_cairo,"31.1768, 29.8931"
+geonames,geonames:9112034,Al Mustashfá al Amīrī,outside_greater_cairo,"31.2015, 29.9064"
+geonames,geonames:9112585,Mustashfá ar Ramad al ‘Āmm,outside_greater_cairo,"31.1977, 29.9163"
+geonames,geonames:9112661,Mustashfá al Īţālī,outside_greater_cairo,"31.1987, 29.9247"
+geonames,geonames:9112673,Mustashfá al Ḩaḑrah al Jāmi‘ī,outside_greater_cairo,"31.1979, 29.9233"
+geonames,geonames:9495576,Mustashfá aş Şadr wa al Ḩummayāt,outside_greater_cairo,"31.1956, 29.9241"
+geonames,geonames:9495718,Mustashfá al Muwāsāh,outside_greater_cairo,"31.2031, 29.9276"
+geonames,geonames:9496074,Mustashfá Karmūz al ‘Āmm,outside_greater_cairo,"31.1865, 29.8934"
+geonames,geonames:11073563,Alexandria Regional Center for Women’s Health and Development,outside_greater_cairo,"31.2038, 29.9036"
+geonames,geonames:7927399,Maktab Şiḩḩat Būlāq ad Dakrūr,duplicate_similar_name_nearby,merged into geonames:7927398 (Mustashfá Būlāq al Islāmī)
+geonames,geonames:8020279,Mustashfá Aḩmad al Kurdī at Takhaşşuşī,duplicate_similar_name_nearby,merged into geonames:8020278 (Mustashfá Aḩmad ad Durrah at Takhaşşuşī)
+wikipedia,wikipedia:008,Alexandria Psychiatric Centre,name_says_other_city,listed under Cairo but mentions alexandria
+wikipedia,wikipedia:014,Asyout University Hospital,name_says_other_city,listed under Cairo but mentions asyout
+wikipedia,wikipedia:032,Egyptian Medical Services Co. (EMS) - Sharm El Sheikh Dialysis Center,name_says_other_city,listed under Cairo but mentions sharm el sheikh
+wikipedia,wikipedia:033,Egyptian Medical Services Co. (EMS) - Hurghada Dialysis Center,name_says_other_city,listed under Cairo but mentions hurghada
+wikipedia,wikipedia:083,Agial Hospital (Assisted Reproduction),city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:084,Alexandria University Hospitals,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:085,Borg El Arab University Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:086,Alexandria Main University hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:087,El Shatby Pediatric,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:088,El Shatby Gynaecology and Obstetrics,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:089,El Hadara,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:090,Al Salama Al jadeeda Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:091,Alex Radiology Center,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:092,Alex Sidney Kiel,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:093,Agial Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:094,Alexandria Pediatric Center,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:095,Alexandria Medical Center,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:096,Armed Forces,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:097,Badrawy Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:098,Coptic Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:099,Dermatological,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:100,Dar el Shefa',city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:101,Dar Ismail (Obstetrics),city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:102,Dar ELAraby Maternity Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:103,Dr. Mahmoud Ghanem (Psychiatry),city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:104,Dr. Hassab Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:105,Dr. Ibrahim Obeid,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:106,Dr. Mohamed Milad,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:107,Dr. Mohamed Nabawi El Mohandes,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:108,El-Yousser Medical Center,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:109,Dr. Shalaby,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:110,Al Helal Al Ahmar Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:111,El Ahram,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:112,El Amin El Kheireya,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:113,El Anba Takla,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:114,El Kabbari,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:115,El Ma'moora Psychiatry Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:116,El Madina El Tebbeya,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:117,El Maleka Nazly Paediatric Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:118,El Mowassah,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:119,El Seguini (El Sammak Hospital),city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:120,El Sherook,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:121,El Thaghr Specialized,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:122,Fevers,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:123,Farook Ophthalmology Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:124,German Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:125,Gamal Abdel Nasser Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:126,Horus Vision Correction Center,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:127,Mabarret El Asafra,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:128,Maternity,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:129,Miami Private,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:130,Mohamed Ragab El Kheiry,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:131,Mostashfa el Ozon,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:132,Sayedaty for Gynaecology and Obstetrics,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:133,Sharq el Madina,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:134,Saudi German Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:135,Sidi Bishr,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:136,Specialized Universal Network of Oncology,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:137,Victoria Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:138,Alex Specialized Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:139,Hassab Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:140,Victorya Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:141,Siklam Hospital,city_outside_greater_cairo,Alexandria
+wikipedia,wikipedia:142,Alkawther Hospital,city_outside_greater_cairo,Red Sea
+wikipedia,wikipedia:143,The Egyptian Hospital,city_outside_greater_cairo,Red Sea
+wikipedia,wikipedia:144,Red Sea Hospital,city_outside_greater_cairo,Red Sea
+wikipedia,wikipedia:145,Port Ghalib Hospital,city_outside_greater_cairo,Red Sea
+wikipedia,wikipedia:146,Al-Hekma Neurology,city_outside_greater_cairo,Mansoura
+wikipedia,wikipedia:147,Mansoura Medical Center,city_outside_greater_cairo,Mansoura
+wikipedia,wikipedia:148,Mansoura University Hospitals,city_outside_greater_cairo,Mansoura
+wikipedia,wikipedia:149,Sharm International Hospital,city_outside_greater_cairo,South Sinai Governorate
+wikipedia,wikipedia:150,Zagazig General Hospital - El Hokamaa,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:151,Zagazig General Hospital - El Ahrar,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:152,El Kenayate District Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:153,El Mabarah-Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:154,Chest Hospital (Egypt),city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:155,Fever Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:156,Ophthalmic Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:157,Al Salam Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:158,Fatih MediPlex Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:159,Al Haramain Specialized Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:160,Anwar Al Haramain Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:161,Al Taisseir Specialized Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:162,Al Nasr Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:163,Gawish Medical Center,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:164,Al Goumhoria Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:165,Aldar Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:166,El Sharkia Eye Center,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:167,El Delta Abdel Latif Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:168,Alzakazik International Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:169,Al Obour Specialized Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:170,Al Fatah Specialized Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:171,Al Fredaws Specialized Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:172,Al Forkan Specialized Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:173,Al Montazah Specialized Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:174,Al Nil Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:175,Dr. Hamdy El Sayed Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:176,Khater Specialized Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:177,Saad Soliman Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:178,Hemida Medical Center Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:179,Makka Al Mokarrama Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:180,Nour Al Eslam Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:181,Waly For Surgery Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:182,South Sinai Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:183,Kepala Butuh,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:184,Emergency – Istekbal - Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:185,Pediatrics Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:186,General Medicine Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:187,Specialized Medicine Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:188,Mubarak Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:189,New Surgery Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:190,Socialized Surgery-Assalam-Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:191,Tumor & Oncology Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:192,Accidents & Trauma Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:193,Economic Treatment – Iktessady-Hospital,city_outside_greater_cairo,Zagazig
+wikipedia,wikipedia:208,Mostafa Kamel Military Hospital,name_says_other_city,listed under Specialized hospitals but mentions alexandria
+wikipedia,wikipedia:209,German Hospital,name_says_other_city,listed under Specialized hospitals but mentions alexandria
+wikipedia,wikipedia:212,The International Medical Center,name_says_other_city,listed under Specialized hospitals but mentions ismailia
+wikipedia,wikipedia:224,Port-Said Cardiac Center,name_says_other_city,listed under Specialized hospitals but mentions port said
+wikipedia,wikipedia:228,Alexandria Center for Heart Catheter,name_says_other_city,listed under Specialized hospitals but mentions alexandria
+wikipedia,wikipedia:229,International Heart Center,name_says_other_city,listed under Specialized hospitals but mentions alexandria
+wikipedia,wikipedia:231,Ismailia Cardiac Center,name_says_other_city,listed under Specialized hospitals but mentions ismailia
+wikipedia,wikipedia:234,Egyptian Medical Services Co. (EMS) - Sharm El Sheikh Dialysis Center,name_says_other_city,listed under Specialized hospitals but mentions sharm el sheikh
+wikipedia,wikipedia:235,Egyptian Medical Services Co. (EMS) - Hurghada Dialysis Center,name_says_other_city,listed under Specialized hospitals but mentions hurghada
+wikipedia,wikipedia:246,"Children Hospital, Assiut University",name_says_other_city,listed under Specialized hospitals but mentions assiut
+wikipedia,wikipedia:250,Aldar Hospital,name_says_other_city,listed under Specialized hospitals but mentions zagazig
+wikipedia,wikipedia:254,"Port Said Psychiatric Hospital, Ministry of Health",name_says_other_city,listed under Specialized hospitals but mentions port said
+wikipedia,wikipedia:255,"Asiut Psychiatric Hospital, Ministry of Health",name_says_other_city,listed under Specialized hospitals but mentions asiut
+wikipedia,wikipedia:005,Ain Shams University Hospital,duplicate_similar_name_nearby,merged into wikipedia:211 (Ain Shams University Hospital)
+wikipedia,wikipedia:219,As Salam International Hospital,duplicate_similar_name_nearby,merged into wikipedia:194 (As Salam International Hospital)
+wikipedia,wikipedia:232,Al Salam International Hospital,duplicate_similar_name_nearby,merged into wikipedia:194 (As Salam International Hospital)
+wikipedia,wikipedia:010,As Salam International Hospital,duplicate_similar_name_nearby,merged into wikipedia:194 (As Salam International Hospital)
+wikipedia,wikipedia:280,As Salam International Hospital,duplicate_similar_name_nearby,merged into wikipedia:194 (As Salam International Hospital)
+wikipedia,wikipedia:023,Dar Al Fouad Hospital,duplicate_similar_name_nearby,merged into wikipedia:218 (Dar Al Fouad Hospital)
+wikipedia,wikipedia:233,Egyptian Medical Services Co. (EMS) - Cairo Dialysis Center,duplicate_similar_name_nearby,merged into wikipedia:031 (Egyptian Medical Services Co. (EMS) - Cairo Dialysis Center)
+wikipedia,wikipedia:243,Gohar Hospital & Women's Health Clinic,duplicate_similar_name_nearby,merged into wikipedia:053 (Gohar Hospital & Women's Health Clinic)
+wikipedia,wikipedia:060,International Medical Center Cairo,duplicate_similar_name_nearby,"merged into wikipedia:222 (International Medical Center (Cairo, Egypt))"
+wikipedia,wikipedia:277,National Cancer Institute (Egypt),duplicate_similar_name_nearby,merged into wikipedia:068 (National Cancer Institute Egypt)
+wikipedia,wikipedia:077,Theodor Bilharz Research Institute,duplicate_similar_name_nearby,merged into wikipedia:241 (Theodor Bilharz Research Institute)
+wikipedia,wikipedia:244,Theodor Bilharz Research Institute,duplicate_similar_name_nearby,merged into wikipedia:241 (Theodor Bilharz Research Institute)
+wikipedia,wikipedia:198,Watany Eye Hospitals,duplicate_similar_name_nearby,merged into wikipedia:080 (Watany Eye Hospitals)
+wikipedia,wikipedia:205,International Eye Center,duplicate_similar_name_nearby,merged into wikipedia:197 (International Eye Hospital)
+wikipedia,wikipedia:275,Elixir Gastro,duplicate_similar_name_nearby,merged into wikipedia:242 (Elixir Gastro)
+wikipedia,wikipedia:266,"Abbassia Psychiatric Hospital, Ministry of Health",duplicate_similar_name_nearby,"merged into wikipedia:248 (Abbassia Psychiatric Hospital, Ministry of Health)"
+wikipedia,wikipedia:267,Psychological Medicine Hospital - Dr. Adel Sadek,duplicate_similar_name_nearby,merged into wikipedia:256 (Psychological Medicine Hospital - Dr. Adel Sadek)
+wikipedia,wikipedia:269,Dr. Omar Shaheen Psychiatric Hospital,duplicate_similar_name_nearby,merged into wikipedia:257 (Dr.Omar Shaheen Psychiatric Hospital)
+wikipedia,wikipedia:270,Maadi Palace for Psychometrics,duplicate_similar_name_nearby,merged into wikipedia:258 (Maadi Palace for Psychometrics)
+wikipedia,wikipedia:272,Rehab,duplicate_similar_name_nearby,merged into wikipedia:261 (Rehab)
+wikipedia,wikipedia:274,Sleep Care Clinic,duplicate_similar_name_nearby,merged into wikipedia:263 (Sleep Care Clinic)
