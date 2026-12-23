@@ -1,0 +1,118 @@
+2026-12-23T17:51:18Z WARNING https://overpass-api.de/api/interpreter: HTTP 502, attempt 1, waiting 5 s
+2026-12-23T17:52:26Z WARNING https://overpass-api.de/api/interpreter: HTTP 502, attempt 1, waiting 5 s
+2026-12-23T17:52:31Z WARNING https://overpass-api.de/api/interpreter: HTTP 502, attempt 2, waiting 10 s
+2026-12-23T17:52:42Z WARNING https://overpass-api.de/api/interpreter: HTTP 502, attempt 3, waiting 20 s
+2026-12-23T17:53:03Z WARNING Overpass endpoint failed, trying the next one: https://overpass-api.de/api/interpreter failed: HTTP 502
+2026-12-23T17:53:04Z WARNING https://overpass.private.coffee/api/interpreter: HTTP 504, attempt 1, waiting 5 s
+2026-12-23T17:53:28Z WARNING https://overpass-api.de/api/interpreter: HTTP 502, attempt 1, waiting 5 s
+2026-12-23T17:53:34Z WARNING https://overpass-api.de/api/interpreter: HTTP 502, attempt 2, waiting 10 s
+2026-12-23T17:54:45Z WARNING https://overpass-api.de/api/interpreter: HTTP 502, attempt 1, waiting 5 s
+2026-12-23T17:55:34Z INFO saved raw/osm_tile1_20261223T175118Z.json (119 rows)
+2026-12-23T17:55:34Z INFO saved raw/osm_tile2_20261223T175118Z.json (24 rows)
+2026-12-23T17:55:34Z INFO saved raw/osm_tile3_20261223T175118Z.json (202 rows)
+2026-12-23T17:55:34Z INFO saved raw/osm_tile4_20261223T175118Z.json (167 rows)
+2026-12-23T17:55:44Z INFO saved raw/geonames_EG_20261223T175534Z.zip (35031 rows)
+2026-12-23T17:55:44Z INFO saved raw/geonames_readme_20261223T175534Z.txt (141 rows)
+2026-12-23T17:55:44Z INFO robots.txt allows the page; waiting 2.0 s before the request
+2026-12-23T17:55:47Z INFO saved raw/wikipedia_hospitals_20261223T175546Z.html (555 rows)
+2026-12-23T17:55:47Z INFO raw files match the manifest
+2026-12-23T17:55:47Z INFO ---- stage: ingest ----
+2026-12-23T17:55:49Z INFO ingest: osm raw=512 kept=511
+2026-12-23T17:55:49Z INFO ingest: geonames raw=35031 kept=214
+2026-12-23T17:55:49Z INFO ingest: wikipedia raw=282 kept=282
+2026-12-23T17:55:49Z INFO ingest: rejected 34817 geonames rows, reason=not_a_hospital_code
+2026-12-23T17:55:49Z INFO ingest: rejected 1 osm rows, reason=same_osm_object_in_two_tiles
+2026-12-23T17:55:49Z INFO ---- stage: clean ----
+2026-12-23T17:55:58Z WARNING large duplicate group (7 records) around دكتور محمد عطا اسنان: check it
+2026-12-23T17:55:58Z WARNING large duplicate group (7 records) around مركز نور الرحمن للولادة: check it
+2026-12-23T17:55:58Z INFO clean: osm 511 -> 446 rows
+2026-12-23T17:55:59Z INFO clean: geonames 214 -> 155 rows
+2026-12-23T17:56:00Z WARNING large duplicate group (5 records) around As Salam International Hospital: check it
+2026-12-23T17:56:00Z INFO clean: wikipedia 282 -> 133 rows
+2026-12-23T17:56:00Z INFO clean: rejected 2 geonames rows, reason=duplicate_similar_name_nearby
+2026-12-23T17:56:00Z INFO clean: rejected 57 geonames rows, reason=outside_greater_cairo
+2026-12-23T17:56:00Z INFO clean: rejected 22 osm rows, reason=duplicate_same_phone
+2026-12-23T17:56:00Z INFO clean: rejected 17 osm rows, reason=duplicate_similar_name_nearby
+2026-12-23T17:56:00Z INFO clean: rejected 22 osm rows, reason=no_name
+2026-12-23T17:56:00Z INFO clean: rejected 4 osm rows, reason=outside_greater_cairo
+2026-12-23T17:56:00Z INFO clean: rejected 111 wikipedia rows, reason=city_outside_greater_cairo
+2026-12-23T17:56:00Z INFO clean: rejected 21 wikipedia rows, reason=duplicate_similar_name_nearby
+2026-12-23T17:56:00Z INFO clean: rejected 17 wikipedia rows, reason=name_says_other_city
+2026-12-23T17:56:00Z INFO ---- stage: integrate ----
+2026-12-23T17:56:01Z INFO integrate: {'merge': 'OSM + GeoNames', 'cardinality': 'one-to-one (validated by pandas)', 'left_rows': 446, 'right_rows': 155, 'matched': 32, 'left_only': 414, 'right_only': 123, 'rows_after': 569}
+2026-12-23T17:56:15Z INFO integrate: {'merge': 'Map data + Wikipedia', 'cardinality': 'one-to-one (validated by pandas)', 'left_rows': 569, 'right_rows': 133, 'matched': 21, 'left_only': 548, 'right_only': 112, 'rows_after': 681}
+2026-12-23T17:56:15Z INFO integrate: rejected 32 geonames rows, reason=merged_with_other_source
+2026-12-23T17:56:15Z INFO integrate: rejected 33 wikipedia rows, reason=city_unknown_and_unmatched
+2026-12-23T17:56:15Z INFO integrate: rejected 21 wikipedia rows, reason=merged_with_other_source
+2026-12-23T17:56:15Z INFO ---- stage: transform ----
+2026-12-23T17:56:15Z INFO transform: 648 facilities, 362 facility-specialty pairs, 55 districts
+2026-12-23T17:56:15Z INFO ---- stage: validate ----
+2026-12-23T17:56:16Z INFO check PASS: raw files match the manifest hashes (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: raw rows = rejected + merged + final, per source (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: facility_id is present and unique (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: every facility has a name (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: every phone is a valid +20 number (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: no phone is shared by two facilities (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: coordinates are inside Greater Cairo (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: every facility from a map source has coordinates (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: district is in the reference list (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: each source record belongs to one facility (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: every link points to a facility (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: every specialty is in the vocabulary (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: facility-specialty pairs are unique (0 failing)
+2026-12-23T17:56:16Z INFO check PASS: dates are valid UTC and not after the download (0 failing)
+2026-12-23T17:56:16Z INFO ---- stage: publish ----
+2026-12-23T17:56:21Z INFO published 648 facilities (25 columns), 362 links, 6 figures
+2026-12-23T17:56:21Z INFO done
+2026-12-23T17:57:07Z INFO osm: already saved, using the cached copy
+2026-12-23T17:57:07Z INFO geonames: already saved, using the cached copy
+2026-12-23T17:57:07Z INFO wikipedia: already saved, using the cached copy
+2026-12-23T17:57:07Z INFO raw files match the manifest
+2026-12-23T17:57:07Z INFO ---- stage: ingest ----
+2026-12-23T17:57:09Z INFO ingest: osm raw=512 kept=511
+2026-12-23T17:57:09Z INFO ingest: geonames raw=35031 kept=214
+2026-12-23T17:57:09Z INFO ingest: wikipedia raw=282 kept=282
+2026-12-23T17:57:09Z INFO ingest: rejected 34817 geonames rows, reason=not_a_hospital_code
+2026-12-23T17:57:09Z INFO ingest: rejected 1 osm rows, reason=same_osm_object_in_two_tiles
+2026-12-23T17:57:09Z INFO ---- stage: clean ----
+2026-12-23T17:57:13Z WARNING large duplicate group (7 records) around دكتور محمد عطا اسنان: check it
+2026-12-23T17:57:13Z WARNING large duplicate group (7 records) around مركز نور الرحمن للولادة: check it
+2026-12-23T17:57:13Z INFO clean: osm 511 -> 446 rows
+2026-12-23T17:57:15Z INFO clean: geonames 214 -> 155 rows
+2026-12-23T17:57:16Z WARNING large duplicate group (5 records) around As Salam International Hospital: check it
+2026-12-23T17:57:16Z INFO clean: wikipedia 282 -> 133 rows
+2026-12-23T17:57:16Z INFO clean: rejected 2 geonames rows, reason=duplicate_similar_name_nearby
+2026-12-23T17:57:16Z INFO clean: rejected 57 geonames rows, reason=outside_greater_cairo
+2026-12-23T17:57:16Z INFO clean: rejected 22 osm rows, reason=duplicate_same_phone
+2026-12-23T17:57:16Z INFO clean: rejected 17 osm rows, reason=duplicate_similar_name_nearby
+2026-12-23T17:57:16Z INFO clean: rejected 22 osm rows, reason=no_name
+2026-12-23T17:57:16Z INFO clean: rejected 4 osm rows, reason=outside_greater_cairo
+2026-12-23T17:57:16Z INFO clean: rejected 111 wikipedia rows, reason=city_outside_greater_cairo
+2026-12-23T17:57:16Z INFO clean: rejected 21 wikipedia rows, reason=duplicate_similar_name_nearby
+2026-12-23T17:57:16Z INFO clean: rejected 17 wikipedia rows, reason=name_says_other_city
+2026-12-23T17:57:16Z INFO ---- stage: integrate ----
+2026-12-23T17:57:18Z INFO integrate: {'merge': 'OSM + GeoNames', 'cardinality': 'one-to-one (validated by pandas)', 'left_rows': 446, 'right_rows': 155, 'matched': 32, 'left_only': 414, 'right_only': 123, 'rows_after': 569}
+2026-12-23T17:57:32Z INFO integrate: {'merge': 'Map data + Wikipedia', 'cardinality': 'one-to-one (validated by pandas)', 'left_rows': 569, 'right_rows': 133, 'matched': 21, 'left_only': 548, 'right_only': 112, 'rows_after': 681}
+2026-12-23T17:57:32Z INFO integrate: rejected 32 geonames rows, reason=merged_with_other_source
+2026-12-23T17:57:32Z INFO integrate: rejected 33 wikipedia rows, reason=city_unknown_and_unmatched
+2026-12-23T17:57:32Z INFO integrate: rejected 21 wikipedia rows, reason=merged_with_other_source
+2026-12-23T17:57:32Z INFO ---- stage: transform ----
+2026-12-23T17:57:32Z INFO transform: 648 facilities, 362 facility-specialty pairs, 55 districts
+2026-12-23T17:57:32Z INFO ---- stage: validate ----
+2026-12-23T17:57:33Z INFO check PASS: raw files match the manifest hashes (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: raw rows = rejected + merged + final, per source (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: facility_id is present and unique (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: every facility has a name (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: every phone is a valid +20 number (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: no phone is shared by two facilities (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: coordinates are inside Greater Cairo (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: every facility from a map source has coordinates (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: district is in the reference list (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: each source record belongs to one facility (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: every link points to a facility (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: every specialty is in the vocabulary (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: facility-specialty pairs are unique (0 failing)
+2026-12-23T17:57:33Z INFO check PASS: dates are valid UTC and not after the download (0 failing)
+2026-12-23T17:57:33Z INFO ---- stage: publish ----
+2026-12-23T17:57:38Z INFO published 648 facilities (25 columns), 362 links, 6 figures
+2026-12-23T17:57:38Z INFO done
