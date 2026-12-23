@@ -1,0 +1,601 @@
+﻿sources,facility_id,name,district,source_records
+geonames,F-F2F89201,Al Hay’at al ‘Āmmah lit Ta’mīn aş Şiḩḩī,Heliopolis,geonames:7911471
+geonames,F-77FFBC51,Al Mustashfá al ‘Askarī,Matariya,geonames:7911435
+geonames,F-153CDC41,Al Mustashfá ar Riyāḑī,Heliopolis,geonames:7911482
+geonames,F-655DB32B,Al Qaşr al ‘Āynī al Jadīd,Garden City,geonames:7922730
+geonames,F-EF61A2BB,Al Waḩdat aş Şiḩḩīyah ar Rīfīyah,Shubra El Kheima,geonames:7924205
+geonames,F-5161D8D5,Al ‘Iyādah al Khārijīyah lil ‘Ā’ilāt,Nasr City,geonames:8018635
+geonames,F-7916A63A,An Nassājūn ash Sharqīyūn,Giza District,geonames:7928368
+geonames,F-2BF8C783,First Aid Association (A.I.P.A.),Downtown,geonames:12070522
+geonames,F-26C68B50,Hospital of al-Mu’ayyad Shaykh,El Darb El Ahmar,geonames:8629827
+geonames,F-47B01267,Huckstep Hospital,El Salam City,geonames:408691
+geonames,F-668E215B,Is‘āf Shubrā al Khaymah,Shubra El Kheima,geonames:7916184
+geonames,F-BE7862DE,Markaz Abū as Su‘ūd,Old Cairo,geonames:7923040
+geonames,F-A91D6EC7,Markaz Ibn Sīnā aţ Ţibbī,Boulaq El Dakrour,geonames:7927443
+geonames,F-84FA247F,Markaz Makkah aţ Ţibbī,Boulaq El Dakrour,geonames:7927400
+geonames,F-DBDB0CD6,Ma‘had as Saraţān,Manial,geonames:7922736
+geonames,F-E7F5E327,Ma‘had ash Shalal,Rod El Farag,geonames:7927225
+geonames,F-675EF95D,Mustashfá Abū al ‘Azāyim,Nasr City,geonames:8020275
+geonames,F-5A8AAC70,Mustashfá Abū ar Rīsh,Garden City,geonames:7922735
+geonames,F-F5971F7F,Mustashfá Almāz̧ah,Heliopolis,geonames:8025052
+geonames,F-2F53EE9C,Mustashfá Almāz̧ah al ‘Askarī,Nasr City,geonames:8022436
+geonames,F-D079F943,Mustashfá Aḩmad Māhir,El Darb El Ahmar,geonames:7922108
+geonames,F-6F91C03A,Mustashfá Aḩmad ad Durrah at Takhaşşuşī,Nasr City,geonames:8020278;geonames:8020279
+geonames,F-A3180E54,Mustashfá Bahtīm al ‘Āmm,Shubra El Kheima,geonames:7916100
+geonames,F-D88A4E59,Mustashfá Būlāq ad Dukrūr,Boulaq El Dakrour,geonames:7927845
+geonames,F-45B9A72F,Mustashfá Būlāq al Islāmī,Boulaq El Dakrour,geonames:7927398;geonames:7927399
+geonames,F-D7E4C6C3,Mustashfá Būlāq al ‘Āmm,Bulaq,geonames:7922610
+geonames,F-D5F82553,Mustashfá Dār al Muqaţţam liş Siḩḩah an Nafsīyah,Mokattam,geonames:7911536
+geonames,F-94A18CC3,Mustashfá Fajr al Islām,El Sahel,geonames:7919219
+geonames,F-15E34633,Mustashfá Hay’at Kahrabā’ Mişr,Nasr City,geonames:8019189
+geonames,F-483082B4,Mustashfá Hay’at an Naql,Bulaq,geonames:7922221
+geonames,F-97573DFA,Mustashfá Imbābah,Imbaba,geonames:7929131
+geonames,F-4F47E995,Mustashfá Julītāz,Zeitoun,geonames:7911799
+geonames,F-1043FC96,Mustashfá Khāmis al Khulafā’ ar Rāshidīn,Zawya El Hamra,geonames:7915222
+geonames,F-E6E823FF,Mustashfá Mabbarat Muḩammad ‘Alī,Manial,geonames:7922870
+geonames,F-51C72F0A,Mustashfá Mişr ad Dawlī,Sharabiya,geonames:7921081
+geonames,F-86B95D32,Mustashfá Mubārak lish Shurţah,Nasr City,geonames:8019374
+geonames,F-9838F3D5,Mustashfá Muşţafá Maḩmūd,Mohandessin,geonames:7929165
+geonames,F-51BAC4EF,Mustashfá Muḩarram Şādiq at Takhaşşuşī,Shubra El Kheima,geonames:7916096
+geonames,F-75975627,Mustashfá Naşr al Islām,Shubra,geonames:7921075
+geonames,F-E1B2B194,Mustashfá Nāsir,Shubra El Kheima,geonames:7916121
+geonames,F-906E9698,Mustashfá Ramad Imbābah,Rod El Farag,geonames:7927188
+geonames,F-D73A8DC8,Mustashfá Ramad Rawḑ al Faraj,Rod El Farag,geonames:7921360
+geonames,F-A922FF69,Mustashfá Saraţān al Aţfāl,Sayeda Zeinab,geonames:7922753
+geonames,F-5236EB78,Mustashfá Sayyid Jalāl,Bab El Sharia,geonames:7914363
+geonames,F-A25BB958,Mustashfá Sayyidī Şālaḩ al Ja‘farī,El Gamaliya,geonames:7913996
+geonames,F-CD2E582B,Mustashfá Shubrā al Khaymah al Markazī,Shubra El Kheima,geonames:7916182
+geonames,F-DF1F8ACE,Mustashfá Tabārak,Hadayek El Kobba,geonames:7911790
+geonames,F-670B6639,Mustashfá ad Duqqī,Dokki,geonames:7929264
+geonames,F-31CE1397,Mustashfá al Amrāḑ al Mustawţinah,El Sahel,geonames:7916148
+geonames,F-CF11E47E,Mustashfá al Anjlaw,Agouza,geonames:7923151
+geonames,F-45FB52FC,Mustashfá al Aţfāl al Jāmi‘ī,Sayeda Zeinab,geonames:7922732
+geonames,F-779B9148,Mustashfá al Fatḩ,El Sahel,geonames:7921024
+geonames,F-34145CAC,Mustashfá al Ghazl wa an Nasīj,El Sahel,geonames:7919221
+geonames,F-4F2C7FA7,Mustashfá al Intişār,Shubra El Kheima,geonames:7916144
+geonames,F-03141209,Mustashfá al Işlāḩ al Islāmī,Bulaq,geonames:7922663
+geonames,F-1A99E790,Mustashfá al Jalā’ lil Wilādah,Bulaq,geonames:7922372
+geonames,F-620FB7DD,Mustashfá al Jalā’ lil ‘Ā’ilāt,El Nozha,geonames:8025395
+geonames,F-11A54EEF,Mustashfá al Jazīrah lil Jirāhah,Hadayek El Kobba,geonames:7911634
+geonames,F-D852B46F,Mustashfá al Jumhūrīyah,El Darb El Ahmar,geonames:7922139
+geonames,F-64DBDDB1,Mustashfá al Jāmi‘ah,Giza District,geonames:7928371
+geonames,F-0B3261DB,Mustashfá al Kāmil aţ Ţibbī,Shubra El Kheima,geonames:7916115
+geonames,F-4040B5F4,Mustashfá al Mayrīlānd at Takhaşşuşī,Zeitoun,geonames:7911462
+geonames,F-ECC4A1E7,Mustashfá al Maţarīyah,Matariya,geonames:7912223
+geonames,F-0CAB8620,Mustashfá al Munīrah,Sayeda Zeinab,geonames:7922723
+geonames,F-4CA06B94,Mustashfá al Muqāwilūn al ‘Arab,Gabal Akhdar,geonames:7911598
+geonames,F-0FE973BB,Mustashfá al Qaşr al ‘Aynī,Garden City,geonames:7923133
+geonames,F-C5C19285,Mustashfá al Quwwāt al Musallaḩah,Agouza,geonames:7929038
+geonames,F-9D9211D6,Mustashfá al Qāhirah al Jildīyah wa at Tanāsulīyah,Sayeda Zeinab,geonames:7922812
+geonames,F-3EACC75C,Mustashfá al Wafā’ wa al Amal,Nasr City,geonames:8019338
+geonames,F-B8A44559,Mustashfá al Yawm al Wāḩid,Rod El Farag,geonames:7921370
+geonames,F-46EEEBC7,Mustashfá al Ḩijāz,El Nozha,geonames:8026317
+geonames,F-DE287BD5,Mustashfá al Ḩikmah at Takhaşşuşī,Warraq,geonames:7927107
+geonames,F-990FF8F6,Mustashfá al Ḩummayāt,Abbasia,geonames:7911618
+geonames,F-6F247D00,Mustashfá al Ḩurrīyah,Heliopolis,geonames:8025048
+geonames,F-7C6304E2,Mustashfá al Ḩurrīyah at Takhaşşuşī,Shubra El Kheima,geonames:7916112
+geonames,F-FBBFA1AA,Mustashfá al Ḩurrīyah at Takhaşşuşī,Bab El Sharia,geonames:7922203
+geonames,F-7475BB1C,Mustashfá al Ḩusayn,El Gamaliya,geonames:7913963
+geonames,F-8845CA1A,Mustashfá al ‘Abbāsīyah lil Amrāḑ an Nafsīyah,Abbasia,geonames:7911619
+geonames,F-547D595B,Mustashfá al ‘Arabī ad Dawlī,Gabal Akhdar,geonames:7911489
+geonames,F-BB077D20,Mustashfá al ‘Āmilīn bil Quwwāt al Musallaḩah,Old Cairo,geonames:7922948
+geonames,F-3EB46CD4,Mustashfá an Naşr,Nasr City,geonames:8020282
+geonames,F-9224FC55,Mustashfá an Nuzhah ad Dawlīyah,El Nozha,geonames:8018946
+geonames,F-7265A101,Mustashfá an Nīl al Jāmi‘ī,Garden City,geonames:7923135
+geonames,F-D5986D9B,Mustashfá an Nīl at Takhaşşuşī,Shubra El Kheima,geonames:7916129
+geonames,F-48DCE0D1,Mustashfá ar Rā‘ī aş Şāliḩ,Shubra,geonames:7921377
+geonames,F-D47C5FF0,Mustashfá as Salām ad Dawlī,Mohandessin,geonames:7929079
+geonames,F-2454EFBE,Mustashfá as Sanābil,Hadayek El Kobba,geonames:7914764
+geonames,F-0CA12AF8,Mustashfá as Sikkat al Ḩadīd,Bulaq,geonames:7922220
+geonames,F-7419C502,Mustashfá as Sāhil at Ta‘līmī,Shubra,geonames:7921322
+geonames,F-987F4AE3,Mustashfá at Tawfīq,Heliopolis,geonames:7911483
+geonames,F-702E6754,Mustashfá at Tawḩīd,Shubra El Kheima,geonames:7919216
+geonames,F-567FC92B,Mustashfá at Ta’mīn aş Şiḩḩī bil Haram,Giza District,geonames:7928134
+geonames,F-38C433D2,Mustashfá az Zahrā’ al Jāmi‘ī,Abbasia,geonames:7912268
+geonames,F-1EFB009C,Mustashfá az Zahrā’ at Takhaşşuşī,Nasr City,geonames:8019217
+geonames,F-F0D920C8,Mustashfá az Zirā‘īyīn,Dokki,geonames:7929060
+geonames,F-7246AA91,Mustashfá az Zāwiyah al ‘Āmm,Zawya El Hamra,geonames:7915366
+geonames,F-8B35A1A2,Mustashfá aş Şadr lil Quwwāt al Musallaḩah,Ain Shams,geonames:8026315
+geonames,F-38FBFEC2,Mustashfá aţ Ţibb al Islāmī,Bab El Sharia,geonames:7921912
+geonames,F-DEE6133F,Mustashfá aţ Ţibb ar Riyāḑī,Garden City,geonames:7923148
+geonames,F-B0DDDF09,Mustashfá Şadr al ‘Abbāsīyah,Gabal Akhdar,geonames:7911611
+geonames,F-55808378,Mustashfá Ţanāsh,Warraq,geonames:7926612
+geonames,F-CAA5095E,Mustashfá Ḩummayāt Bahtīm,Shubra El Kheima,geonames:7916099
+geonames,F-93F9FD2A,Mustashfá Ḩāfiz̧ ‘Abd al Bar,Imbaba,geonames:7929151
+geonames,F-4CF1F75C,Mustashfá ‘Abd al ‘Azīz Fahmī at Takhaşşuşī,El Nozha,geonames:8026327
+geonames,F-A70984F9,Mustashfá ‘Amr Ḩusayn,Sayeda Zeinab,geonames:7922140
+geonames,F-929871E7,Mustashfá ‘Ayn Shams al Jāmi‘ī,Abbasia,geonames:7912257
+geonames,F-AC494A5A,Mustashfá ‘Ayn Shams at Takhaşşuşī,Hadayek El Kobba,geonames:7912242
+geonames,F-15B00AA9,Mustashfá ‘Ayn aş Şīrah,El Khalifa,geonames:7922918
+geonames,F-E9469762,Mustashfá ‘Īd Sālim at Takhaşşuşī,Shubra El Kheima,geonames:7915434
+geonames,F-EDDC2B2D,Mustawşaf Makkah at Takhaşşuşī,Dokki,geonames:7927908
+geonames,F-EE1E5C96,Mustawşaf Marjān aţ Ţibbī,Imbaba,geonames:7927340
+geonames,F-951D0131,Mustawşaf ar Raḩmah,Sharabiya,geonames:7921085
+geonames,F-CDEEBADE,Sain Theresa Hospital,Imbaba,geonames:8556362
+geonames,F-BC008AE7,Waḩdat Bashtīl aş Şiḩḩīyah,Imbaba,geonames:7927365
+geonames,F-C428C4AE,‘Iyādat Alf Maskan,El Nozha,geonames:8026347
+geonames,F-2397AB9B,‘Iyādat Muşţafá aş Şaghīr,Bab El Sharia,geonames:7922200
+geonames,F-465DB3B4,‘Iyādat al Awrām,Hadayek El Kobba,geonames:7914769
+geonames,F-57168D7C,‘Iyādat al Khalāyifah,Warraq,geonames:7927353
+geonames,F-14A0EC1B,‘Iyādat al Khūlī,Warraq,geonames:7927131
+geonames,F-3E53AB56,‘Iyādat al Maţār ash Shāmilah,El Nozha,geonames:8018701
+geonames,F-CC180F1A,‘Iyādat al Qāḑī Barakāt,Bab El Sharia,geonames:7921947
+geonames,F-0D17F8AC,‘Iyādat ar Rasūl,Nasr City,geonames:8019233
+osm,F-34E1FD73,101 Clinics,New Cairo,osm:node/12543690310
+osm,F-14014A4A,205 عيادة الدكتور أحمد عبدالعزيز أبو زيد/استاذ الجراحة/ جامعة عين شمس,Bab El Sharia,osm:node/7147303485
+osm,F-73A68E79,9th Street Clinic,Mokattam,osm:node/11278273768;osm:way/1217194799
+osm,F-FE79F268,Al Ahram Scan,6th of October City,osm:node/2624645240
+osm,F-2C628CBA,Al Salam International Hospital,New Cairo,osm:way/769942974
+osm,F-58377F44,AlTabib Medical Center,New Cairo,osm:node/3395906136
+osm,F-BE826415,Alaa Ezzat Hospital,Maadi,osm:way/1422257968
+osm,F-7B601C64,All Smile,Giza District,osm:node/14145244653
+osm,F-8487C093,Alnesr Medical Hospital,Hawamdeya,osm:node/13334724503
+osm,F-597C3799,American Hospotal,El Nozha,osm:node/6176570230
+osm,F-0ABDC445,Bella Clinic,El Rehab,osm:node/14302547706
+osm,F-250DAB48,Bio Lab,Unassigned,osm:node/5292045044
+osm,F-8F805F3B,Bright dental center,Ain Shams,osm:node/6970489318
+osm,F-E176D5E6,Cairo Medical Tower,Agouza,osm:way/555921931
+osm,F-702878BA,Capital Hospital,Heliopolis,osm:way/376827235
+osm,F-3E5F4F48,Clinic 9,Haram,osm:node/14205640749
+osm,F-7B7A948E,Cutis clinic,Heliopolis,osm:node/4760434421
+osm,F-CC4D701C,DFC مركز القدم السكري,Abbasia,osm:node/5535757821
+osm,F-A1AA052F,Dar El Oyun Hospitals,Dokki,osm:node/12959320901
+osm,F-A7B71693,DentaLight,Haram,osm:node/14134444068;osm:node/14203043845;osm:node/14203059478;osm:node/14203094711
+osm,F-3EEBEAAB,Dr Ahmed Abdelsalam Obesity Clinic,Mohandessin,osm:node/10017881219
+osm,F-D3F2B003,Dr. Hamed Kadry Plastic Surgery Clinic عيادة أ.د حامد قدري لجراحات التجميل,Mohandessin,osm:node/10008144006
+osm,F-3B458332,Dr. Hani Allawy Clinic,El Shorouk,osm:node/9750285595
+osm,F-88D88130,Easy Plus Dental Care,Haram,osm:node/14134845045;osm:node/14205601088
+osm,F-5F41068A,Egyptair Hospital,El Salam City,osm:way/94507198
+osm,F-C8542A00,Egyptian IVF Center,Maadi,osm:node/4292420889
+osm,F-035951EA,El Nakhel Hospital,Basatin,osm:node/6595817693
+osm,F-15F7D5DB,Elsalam Hospital مستشفى السلام,Ain Shams,osm:node/6743975794
+osm,F-70E3D73F,Eterna Medical Park,New Cairo,osm:relation/18411652
+osm,F-A4408BEB,Future Specialist Hospital,El Nozha,osm:node/5147555621
+osm,F-979AF1A0,GERMAN VETERINARY HOSPITAL EGYPT,Sheikh Zayed City,osm:node/5503724260
+osm,F-07BD2399,Giza Clinic,Faisal,osm:node/14420367601
+osm,F-EF7A164A,Gohar Hospital,El Salam City,osm:node/2621106542
+osm,F-1AC80712,Heart Center,Unassigned,osm:node/5292044311
+osm,F-CF0EF809,Honesta Clinic,Nasr City,osm:node/11216238083
+osm,F-97026F4B,Hospital,Unassigned,osm:node/570069286
+osm,F-7E9D5BCA,IOM Clinic,Dokki,osm:node/5219621327
+osm,F-0D6DA9E9,IRIS radiology clinic,Mohandessin,osm:node/4796815721
+osm,F-EFF89C57,Jamalek Skin Center Arabella west,New Cairo,osm:node/6438108169
+osm,F-CD2B1081,Maadi Maternity Hospital (Hossam Shalaby),Maadi,osm:node/11257108018
+osm,F-61A4DC2D,Mahmoud Eye Surgery Centre,Zamalek,osm:node/5186532750
+osm,F-9E6082B8,Marble Smile,Giza District,osm:node/14145175421;osm:node/14207343803
+osm,F-90466BCF,Medical Park Elite,El Rehab,osm:node/14302543296
+osm,F-1044457A,NEUROMED - Centre de neurochirurgie intégré,Heliopolis,osm:node/5643087934
+osm,F-C8A96BF5,Nasaaem Medical,El Rehab,osm:node/14303484767
+osm,F-69865904,Nasr el Islam Hosiptal,Shubra,osm:node/3949929966
+osm,F-E7A42E9D,National Cancer Institute,Manial,osm:way/1134882634
+osm,F-808B2BB2,Natural Beauty,Haram,osm:node/14134696142
+osm,F-E4D8DB89,Oasis Clinics,Sheikh Zayed City,osm:node/4116078289
+osm,F-C8417F60,One Day Surgeries Hospital,Sharabiya,osm:node/6500318660;osm:way/692459632
+osm,F-52B0CCC2,Pearl Hospitals,Mokattam,osm:node/11366207025
+osm,F-7C87543D,Pharmancy,Basatin,osm:node/7635900880
+osm,F-DA24AEED,Pukka Medical Center,El Rehab,osm:way/1582467881
+osm,F-9078FE8A,Rofayda Maternity Hospital,Sheikh Zayed City,osm:node/8405405096
+osm,F-48368C0D,Royal,Basatin,osm:way/167427173
+osm,F-94C103BA,Seniors Dental Clinic,Sheikh Zayed City,osm:node/5769888882
+osm,F-8F0AFA3B,Shorouk Hospital,Haram,osm:node/13337095902
+osm,F-D03FA002,Tabarak,Haram,osm:node/5292045097
+osm,F-1B7FF2A5,Tabarak Hospital,New Cairo,osm:node/5817986010
+osm,F-DB470C42,Touches Clinic,Heliopolis,osm:node/6575069741
+osm,F-4317DED9,Town Hospital,New Cairo,osm:node/14409080079
+osm,F-D1AB6838,University Hospital,Unassigned,osm:node/11210315591
+osm,F-4C27117C,family park,El Rehab,osm:node/5359156224
+osm,F-105447BD,fit life - Dr Sameh Mohsen,Nasr City,osm:node/4558229689
+osm,F-41F5D4AC,أبو الريش للأطفال - الياباني,Garden City,osm:way/52294846
+osm,F-254B1054,ابوزهرة,Mohandessin,osm:node/4433384090
+osm,F-366284FF,استشاري جراحة الأطفال - دكتور/ خالد صلاح - Dr/ Khaled Salah,Giza District,osm:node/6790594488
+osm,F-B32A6068,الانتاج الحربي,Helwan,osm:way/774515756
+osm,F-CD3FAE2C,الجولف ميموريال,Heliopolis,osm:node/5383243322;osm:node/5383244422
+osm,F-C72BA6A7,الدكتور وائل نجار,Basatin,osm:node/10974556796
+osm,F-FF5745AB,الزهراء,Nasr City,osm:way/51799433
+osm,F-12250654,العيادات الطبية,Unassigned,osm:node/13952571989
+osm,F-7BF16A78,المركز الطبى,Unassigned,osm:node/8676620117
+osm,F-9BE07E50,المركز الطبى حدائق العاصمة,Unassigned,osm:node/13952524688
+osm,F-6D2A39AD,المستشفى التخصصى,Abbasia,osm:way/29991131
+osm,F-A0B215F6,المستشفى الجوى التخصصى,New Cairo,osm:way/773024488
+osm,F-27694BBC,المستشفى الدولية للمسالك البولية,6th of October City,osm:node/10784198107
+osm,F-6FB6A7BA,المستشفى السعودي الألماني,El Nozha,osm:way/769992225
+osm,F-77F8F890,المستشفى الوطنى للعيون,El Nozha,osm:node/5314820040
+osm,F-E59DD62C,المشرق للعيون,Heliopolis,osm:node/5314820424
+osm,F-DFFF6A34,المصل واللقاح,Agouza,osm:node/4829303623
+osm,F-11A22A74,المعهد القومى للأورام,Sheikh Zayed City,osm:way/1456875687
+osm,F-28C533A7,المنتجع الصحى للطب النفسى أ.د أحمد عكاشة,New Cairo,osm:way/355428539
+osm,F-0052F991,المنيرة العام,Sayeda Zeinab,osm:way/169999191
+osm,F-D0E61D5E,النزهة الدولي,El Nozha,osm:node/452376256
+osm,F-BBF0D20F,النيل,Shubra El Kheima,osm:way/169325232
+osm,F-D0AFD6B2,الهلال الاخضر,Unassigned,osm:way/1004010472
+osm,F-C159DFFE,الهيئه العامه للتامين الصحي بالجيزه و شمال الصعيده,Giza District,osm:node/13177651405
+osm,F-531E3991,الوحدة الصحية بطناش,Warraq,osm:node/7968247693
+osm,F-794987FA,الوحده الصحيه بأبو صير,Hawamdeya,osm:node/11687442021
+osm,F-A92A610F,ام النور,Heliopolis,osm:way/81564563
+osm,F-28E7A901,ايجيكير,Nasr City,osm:node/5134666024
+osm,F-11B84C4B,برج الأطباء,Heliopolis,osm:node/5628663421
+osm,F-6B68F424,برج معمل الفا لاب الطبى,Nasr City,osm:way/397057595
+osm,F-B9349373,برج مينا الطبى,Heliopolis,osm:way/923552420
+osm,F-61839A0C,تكنو سكان,Heliopolis,osm:node/8435463580
+osm,F-BE725274,جريفولز ايجيبت ( المشروع القومي لمشتقات البلازما ),6th of October City,osm:way/1102478857
+osm,F-BA958A73,حسبو الدولي,Nasr City,osm:way/37789099
+osm,F-893A7E23,د. أحمد وجيه,Sheikh Zayed City,osm:node/8790034817
+osm,F-51A3E08E,د. إيهاب عامر (المنيل),Manial,osm:node/4364876094
+osm,F-3B207DB7,د. حنان نعيم,El Marg,osm:node/13463043998
+osm,F-D6263324,د. عمرو عنتر أخصائي التخاطب,Manial,osm:node/9822436734
+osm,F-8DFA17C6,د. فتحي فوزي,El Nozha,osm:node/3966622220
+osm,F-59CB2626,د. لؤي الشرقاوي,Manial,osm:node/13923050516
+osm,F-F23F878C,د. ملك نادر,Nasr City,osm:node/9165743652
+osm,F-1EA0D15C,د. ممدوح لبيب,Heliopolis,osm:node/4469632892
+osm,F-016CE2E6,د. يس غبد الغقار لأمراض الكبد,Nasr City,osm:way/32694193
+osm,F-4C8ACBAA,د.محمد البراغى,6th of October City,osm:node/2549916507
+osm,F-69014955,دار السلام للأورام (هرمل),Old Cairo,osm:node/9509648007
+osm,F-6B31872A,دار المقطم,Mokattam,osm:node/414554419
+osm,F-1705F680,دكتور ابراهيم الغنام انف واذن وحنجرة,Giza District,osm:node/14145047778
+osm,F-AD3F4B2E,دكتور احمد جوده الحملاوي عظام,Giza District,osm:node/14145043439
+osm,F-05D382AB,دكتور احمد سمير بشندي عظام,Giza District,osm:node/14145034375
+osm,F-8FF1F25E,دكتور احمد عبده الازهري جراحة اطفال,Haram,osm:node/14134882566
+osm,F-2C8FEC40,دكتور احمد عيد رفاعي مسالك بولية,Haram,osm:node/14321382518
+osm,F-CBE9F322,دكتور اسامة محمد اسنان,Haram,osm:node/14297884409
+osm,F-0C93BFDE,دكتور اسلام وصفي زاهر قلب,Haram,osm:node/14134782220
+osm,F-02695E8E,دكتور اسنان,Haram,osm:node/14309180116
+osm,F-2AD5D227,دكتور ايمن سليم اسنان,Haram,osm:node/14304639952
+osm,F-D0C5A232,دكتور ايمن عبد الحميد بدوية جراحة تجميل,Haram,osm:node/14134747509
+osm,F-2638B77E,دكتور ايمن ماهر لبيب عظام,Haram,osm:node/14301379979
+osm,F-76CA4CAB,دكتور بدران,Agouza,osm:node/4682221091
+osm,F-8CB15AF6,دكتور جمال محمود البطران اطفال,Haram,osm:node/14161616273
+osm,F-66F42CFE,دكتور حسام قنديل,Downtown,osm:node/9258323118
+osm,F-8090A166,دكتور خالد عبد الحليم حافظ عظام,Haram,osm:node/14134731616
+osm,F-7740FD83,دكتور خالد عبد الحليم حفني جراحة اطفال,Giza District,osm:node/14145145402;osm:node/14145126050
+osm,F-83C6539E,دكتور شريف حمدي اسنان,Haram,osm:node/14297778287
+osm,F-2C585888,دكتور شعبان الازهري جهاز هضمي,Giza District,osm:node/14145168492
+osm,F-1BD46AFE,دكتور صالح البقري عظام,Giza District,osm:node/14145254856
+osm,F-B0BB71E3,دكتور صلاح زيدان مسالك بولية,Giza District,osm:node/14145183738
+osm,F-419857B4,دكتور طارق البشلاوي كلى,Giza District,osm:node/14145182097
+osm,F-0BFCA585,دكتور طه عبد الناصر الفار مسالك بولية,Giza District,osm:node/14145069146
+osm,F-721DFCF4,دكتور عبد الله شعبان السيد اسنان,Haram,osm:node/14170906342;osm:node/14205609173
+osm,F-42D2DD85,دكتور عز الدين الورواري نساء وتوليد,Haram,osm:node/14134945439
+osm,F-247B997D,دكتور كريم محمد زكي قلب,Giza District,osm:node/14145236828
+osm,F-75B25DCC,دكتور كمال الدين حسين باطنة,Haram,osm:node/14287748550
+osm,F-09F099FE,دكتور محمد جلال الشيخ مسالك بولية,Haram,osm:node/4507306689
+osm,F-6C635000,دكتور محمد عبد الوهاب,Haram,osm:node/14231031003
+osm,F-971FCA40,دكتور محمد عطا اسنان,Haram,osm:node/14213763299;osm:node/14213785422;osm:node/14324423881;osm:node/14324451828;osm:node/14324468161;osm:node/14324476410;osm:node/14324476563
+osm,F-415F056F,دكتور محمد عيد عبد السلام عيون,Haram,osm:node/14296865624
+osm,F-F7B3F0C8,دكتور محمد محمود نبيل كبد,Giza District,osm:node/14145251521
+osm,F-FDD03B38,دكتور محمد معتز مراد المرزوقي عيون,Haram,osm:node/14301392024
+osm,F-DEFAA990,دكتور محمد يونس نساء وتوليد,Haram,osm:node/14134911239
+osm,F-AB8683BD,دكتور محمود حامد,Haram,osm:node/14134696152
+osm,F-AC7F1602,دكتور محمود سعد الروبي تركيبات اسنان,Haram,osm:node/14170886724;osm:node/14205699030
+osm,F-4E715DF6,دكتور محمود علام باطنة,Haram,osm:node/14230993689
+osm,F-55BF061E,دكتور محمود ناجي استشاري جراحة العظام و المفاصل,Zeitoun,osm:node/6341456685
+osm,F-624AD9C0,دكتور محمود ناجي استشاري جراحة العظام و المفاصل,Hadayek El Kobba,osm:node/6341456985
+osm,F-3EA431E6,دكتور مصطفى عزازي اطفال,Giza District,osm:node/14145105521
+osm,F-F93DCD01,دكتور مصطفى محسن ابو الليل مخ واعصاب وعمود فقري,Giza District,osm:node/14145002966
+osm,F-49E86F6B,دكتور والي اسنان,Haram,osm:node/14322122233
+osm,F-B8571E28,دكتور وليد مريود اسنان,Haram,osm:node/14213789449
+osm,F-E25B1FB2,دكتورة الاء اسنان,Haram,osm:node/14203248936
+osm,F-21CD8012,دكتورة الهام شطا نساء وتوليد,Haram,osm:node/14134761384
+osm,F-15240DA4,دكتورة انتصار متولي النبراوي نساء وتوليد,Haram,osm:node/14350380595
+osm,F-5283A77C,دكتورة اية اسنان,Haram,osm:node/14134716823
+osm,F-E2273270,دكتورة ايمان محمود الدغيدي اسنان,Haram,osm:node/14134870474;osm:node/14205653332
+osm,F-63AD4928,دكتورة جميلة محمد نصر، القلب و الأوعية الدموية,Heliopolis,osm:node/7266633050
+osm,F-A327DC27,دكتورة داليا محمد نبيه الجوهري عيون,Haram,osm:node/14306552212
+osm,F-AF9C5D0A,دكتورة ريم ابراهيم اسماعيل اطفال,Giza District,osm:node/14145254841
+osm,F-2A185078,دكتورة سمية علاء اسنان,Haram,osm:node/14230785923
+osm,F-22229641,رواد تصحيح الإبصار,Mohandessin,osm:node/4535673596
+osm,F-2999A496,سجن المرج العمومي,El Marg,osm:node/3966621289
+osm,F-80C17773,شركة تطبيق حكيمة لخدمات التمريض المنزلي,Nasr City,osm:way/984855104
+osm,F-8CE7832A,صيدلية دكتور عبد اللطيف,Matariya,osm:node/5105686233
+osm,F-8A4CB72F,صيدليه الفتح,Omraniya,osm:node/4510147392
+osm,F-B93315AE,صيدليه ضحي,Helwan,osm:node/11498990369
+osm,F-D0A9499F,ض,Giza District,osm:node/8525210717
+osm,F-5604728B,عيادات الرحاب,El Rehab,osm:node/14277904933
+osm,F-93E18FAE,عيادات الشفاء التخصصية,Dar El Salam,osm:node/6669794949
+osm,F-D55BB5DD,عيادات الهدى التخصصية جراحة عامة,Haram,osm:node/14129219908
+osm,F-4702E65E,عيادات ايجيبت ميديكال التخصصية,Heliopolis,osm:node/5314820046
+osm,F-694BA66C,عيادات بيت الحكمة التخصصية تحاليل طبية و اشعة,Haram,osm:node/14134429614
+osm,F-F08C069E,عيادات داوي,Dokki,osm:node/14213435936
+osm,F-9B68BD7E,عيادات سيمويا الايطالية للتجميل SIMOE Italian Beauty Clinics,Nasr City,osm:node/7973148688
+osm,F-DFA76E06,عيادات طيبه النصر التخصصيه,Nasr City,osm:node/14427537385
+osm,F-EE5149C5,عيادات كيميت,Heliopolis,osm:node/12403250301
+osm,F-1DECBDAC,عيادة أمراض الدم,Garden City,osm:node/12952409495
+osm,F-BC7EA827,عيادة اد عبد العظيم الحفني,Sharabiya,osm:node/5111904824
+osm,F-4D5C10A4,عيادة الايمان,Haram,osm:node/14350396448
+osm,F-1615A7E6,عيادة الباطنة و القلب و المتوطنة,Garden City,osm:node/12952409490
+osm,F-158DD53F,عيادة الباطنة و عيادة جراحة مخ و اعصاب,Garden City,osm:node/12952212934
+osm,F-C4B8E83F,عيادة التامين الصحي بالعبور (القليوبية),El Obour,osm:node/3966622817
+osm,F-D0C6DE3B,عيادة الجراحة,Garden City,osm:node/12952212932;osm:node/12952212933
+osm,F-CE006875,عيادة الجلدية,Garden City,osm:node/12952190990
+osm,F-A135615C,"عيادة الدكتور ""الأيمن فتحي حسين""",Dokki,osm:node/4599426889
+osm,F-266F038C,عيادة الدكتور احمد محمود عبدالحفيظ إستشاري صدر,Giza District,osm:node/8525210719
+osm,F-56FF3468,عيادة الدكتور سامح السيد سالم,Zeitoun,osm:node/4684958289
+osm,F-264F004F,عيادة الدكتور طارق مأمون استشاري العيون والرمد,Heliopolis,osm:node/11886593370
+osm,F-1B8F6CE3,عيادة الدكتور عمرو سويدان,New Cairo,osm:node/8501558934
+osm,F-D5185A40,عيادة الدكتور كيرلس كمال رزق,Ain Shams,osm:node/8842480762
+osm,F-B561A8A1,عيادة الذكورة,Garden City,osm:node/12952190988
+osm,F-A2ECBE36,عيادة الرمد,Garden City,osm:node/12952190992
+osm,F-92D0C485,عيادة الروماتزم,Garden City,osm:node/12952409491
+osm,F-DF173F03,عيادة السكر و عيادة الغدد و عيادة السمنة و التغذية,Garden City,osm:node/12952190991
+osm,F-21789C65,عيادة السمعيات,Garden City,osm:node/12952409494
+osm,F-51D4213E,عيادة العظام,Garden City,osm:node/12952409489
+osm,F-B8ADA5B7,عيادة العلاج الطبيغى,Garden City,osm:node/12952190989;osm:node/12952409493
+osm,F-7797099F,عيادة الفريدة تجميل,Haram,osm:node/14148081003;osm:node/14205650700
+osm,F-87097F71,عيادة جراحة اورام العظام اد/ محمد عبدالرحمن مصطفى الننى,Hadayek El Kobba,osm:node/10033391517;osm:node/10033391518
+osm,F-FEDDB60B,عيادة د ابراهيم زهران,El Shorouk,osm:node/4385997189
+osm,F-49428C50,عيادة د. احمد العساف,Nasr City,osm:node/3966612431
+osm,F-71829021,عيادة د.أشرف سيد كامل لطب الأطفال,Basatin,osm:node/7367385103
+osm,F-051B00E6,عيادة دكتور رفيق سليمان,Heliopolis,osm:node/411891407
+osm,F-7517553C,عيادة دكتور محمد مغازى,El Nozha,osm:node/5314820371
+osm,F-5C9CEDEE,عيادة كريم سعيد,Garden City,osm:node/9741078672
+osm,F-8774682D,عيادة مخ وأعصاب والصدر,Garden City,osm:node/12952409492
+osm,F-8F2B9F09,عيادة مصر,Haram,osm:node/14345648259
+osm,F-C4DE5F9E,عيادة مصر,Haram,osm:node/14345648260
+osm,F-83602C48,عيادة هليوبوليس للعيون,El Nozha,osm:node/5314820045
+osm,F-BE58F7B8,عياده بيرفيكت دينتال,El Nozha,osm:node/4567262789
+osm,F-66F3E853,عياده لبنان لعلاج و تجميل الاسنان,6th of October City,osm:node/14395143401
+osm,F-23139737,كيوتس عيادة الجلدية,Mohandessin,osm:node/10788501071
+osm,F-DBFDA1F8,ليزر الجلدية,Garden City,osm:node/12952409496
+osm,F-090B99F3,ليزر الرمد,Garden City,osm:node/12952435106
+osm,F-EF1C8B15,ليزك مصر,Mohandessin,osm:node/3966622154
+osm,F-CEFEF1D2,مؤسسة مستشفى سرطان الأطفال,Sayeda Zeinab,osm:way/28865204
+osm,F-444D9912,مبرة المعادي,Maadi,osm:way/136435260
+osm,F-17AE4707,مبنى بنك الدم و عيادة طب الأسرة,Garden City,osm:node/12952440615
+osm,F-099253CD,مجلس طبي وزارة الطيران المدنى,El Nozha,osm:node/3966621673
+osm,F-53CB557E,مجمع اطباء,Giza District,osm:node/14145317269
+osm,F-ABA520E0,مجمع اطباء,Haram,osm:node/14134856823
+osm,F-31B75924,مجمع اطباء 2,Heliopolis,osm:node/5314820374
+osm,F-3C1D8685,مجمع اطباء بطرس غالى,Heliopolis,osm:node/5314820042
+osm,F-EB9126CE,محمد حسن الفقي,Helwan,osm:node/7345679685
+osm,F-4E5B1322,مركز 73 متر,El Shorouk,osm:node/5417944724
+osm,F-5EB27D19,مركز : علاج إدمان و طب نفسي,El Rehab,osm:way/1458329371
+osm,F-E9C8E6B5,مركز ألفا كيور,Mohandessin,osm:way/1123846019
+osm,F-DAE2DFA4,مركز الإيمان الطبي,Nasr City,osm:node/443368255
+osm,F-D00E3BA3,مركز الحصرى الصحى,6th of October City,osm:node/2550066152
+osm,F-3911C374,مركز الدرة التخصصي للعيون,Heliopolis,osm:node/10280525304
+osm,F-3D4D497D,مركز الدقي للأشعة,Dokki,osm:node/8492017117
+osm,F-7CCEFAF3,مركز الدكتور محمد حامد للعيون,Heliopolis,osm:node/5314820724
+osm,F-1918A644,مركز الربيع لعلاج آلام العمود الفقري و الغضروف,Imbaba,osm:node/9555718717
+osm,F-63494407,مركز الرحمن اشعة,Haram,osm:node/14164737552;osm:node/14164721092
+osm,F-5FA3AEEC,مركز الفحص الطبى لادارة الطيران الأمريكية FAA,El Nozha,osm:node/3841179277
+osm,F-BB74F4E2,مركز الفحص الطبى للطيران المدنى ICAO,El Nozha,osm:node/3841179278
+osm,F-B5619D57,مركز القاهرة الطبى,6th of October City,osm:way/247887880
+osm,F-C50F2CED,مركز القلب والشرائين للرعاية الطبية,Dokki,osm:node/8525210817
+osm,F-242B44F3,مركز النسور لذوي الهمم ( زايد الطبي),El Nozha,osm:way/1563238673
+osm,F-E2815245,مركز بدر الطبي,Badr City,osm:node/13732205305
+osm,F-EB600FE6,مركز جزيرة العرب للعيون والليزك,Mohandessin,osm:node/11637502470
+osm,F-CA32BEF1,مركز حبيبة التخصصي,6th of October City,osm:node/10278941209
+osm,F-6FD52D87,مركز د.عصام بليغ للقلب والأوعية,6th of October City,osm:way/248141728
+osm,F-140E3D7C,مركز دكتورة منى العقاد,Manial,osm:node/5518514125
+osm,F-8C632109,مركز سفنكس,Mohandessin,osm:node/6455945788
+osm,F-5F10D53D,مركز صحه زنين الحضري,Boulaq El Dakrour,osm:way/984675352;osm:way/984675353;osm:way/984675354
+osm,F-C462105B,مركز طبى منشأة ناصر,El Gamaliya,osm:way/29850585
+osm,F-3834C339,مركز طبي الحى الثامن,Nasr City,osm:node/5134665947;osm:node/5134666532
+osm,F-07C7A84E,مركز طبي النزهة الجديدة,El Nozha,osm:node/12887250139
+osm,F-259EE994,مركز طبي عابدين (ابو طبل),Downtown,osm:node/8611347646
+osm,F-DA321B5E,مركز طبي مساكن شيراتون,El Nozha,osm:node/4733980424
+osm,F-BB2F16CC,مركز طبي مسجد خاتم النبيين,Matariya,osm:node/5108363022
+osm,F-6F605651,مركز عباد الرحمن الحديث لجراحات النساء والتوليد,Faisal,osm:node/14164757055
+osm,F-807068E4,مركز عدن الطبى,Mohandessin,osm:node/1920589480
+osm,F-C1645830,مركز عناية العيون,Maadi,osm:node/3966621670
+osm,F-C9171A32,مركز عيون د. حسين شاكر المرقبي,El Nozha,osm:node/4391293992
+osm,F-C5394703,مركز مصر للأشعة,Hadayek El Kobba,osm:node/6968250185
+osm,F-CA0333FB,مركز مصر للقلب والقسطرة و الرعاية المركزة,Dokki,osm:node/13673218385
+osm,F-0397EA96,مركز نور الرحمن للولادة,Haram,osm:node/14164743376;osm:node/14197819294;osm:node/14197848965;osm:node/14197854692;osm:node/14197876365;osm:node/14197908625;osm:node/14197914500
+osm,F-5FBEA3AD,مركز نيروكير,Nasr City,osm:node/6548637385
+osm,F-9E0DDB2F,مستسفى المطار للصحة النفسية وعلاج الإدمان,El Nozha,osm:node/13907321984
+osm,F-C837A548,مستش,Heliopolis,osm:node/6795952385
+osm,F-CF077626,مستشفى 6 أكتوبر العام,6th of October City,osm:way/169992070
+osm,F-D5489A78,مستشفى أحمد ماهر التعليمى,El Darb El Ahmar,osm:way/1000726106
+osm,F-7B63DF7F,مستشفى أكتوبر كلينيك,6th of October City,osm:node/10784198106
+osm,F-87BC77ED,مستشفى أمان,Helwan,osm:node/13135892861
+osm,F-62128876,مستشفى ابن سينا,Unassigned,osm:node/570069182
+osm,F-9CED527A,مستشفى الأمراض الباطنة,Garden City,osm:way/1225911996
+osm,F-121B8F71,مستشفى الأمل,Mohandessin,osm:node/4362762999
+osm,F-7598D294,مستشفى الاقباط,Zeitoun,osm:way/922977537
+osm,F-0BBB2D23,مستشفى الامراض الصدرية بالعباسية,Gabal Akhdar,osm:way/1470229524
+osm,F-EFA07A46,مستشفى الانجلو امريكان,Agouza,osm:way/28829872
+osm,F-10E97D0F,مستشفى البتول,El Sahel,osm:node/6586989894
+osm,F-1BD29078,مستشفى البنك الاهلي,Mokattam,osm:node/5350940121;osm:way/309088055
+osm,F-1CA4B9D6,مستشفى التقوى,Helwan,osm:node/4328094091
+osm,F-0D7FB25C,مستشفى الجابري,Haram,osm:node/9568706448
+osm,F-746EAAAD,مستشفى الجابري,Omraniya,osm:node/11959610699
+osm,F-E8416755,مستشفى الجارم,Maadi,osm:node/13327722417
+osm,F-50F03065,مستشفى الجزيرة,Omraniya,osm:node/11959624386
+osm,F-7B0DEF96,مستشفى الجلاء التعليمى,Bulaq,osm:way/97145192
+osm,F-FC53D57B,مستشفى الحبيب التخصصي,Haram,osm:node/9651950237
+osm,F-FEECF858,مستشفى الحق,Matariya,osm:node/2268006756
+osm,F-F70C1972,مستشفى الحياة التخصصى,Zeitoun,osm:node/8411329877
+osm,F-CEDF1382,مستشفى الخانكة,El Khanka,osm:node/13907229826
+osm,F-0B3B1D11,مستشفى الخليفة العام,El Darb El Ahmar,osm:way/679277036
+osm,F-39257903,مستشفى الرحاب التخصصي,Haram,osm:node/9762746673
+osm,F-D8E5C1A8,مستشفى الريان,Maadi,osm:node/5140221524
+osm,F-5C7EABEF,مستشفى الزاوية الحمراء,Zawya El Hamra,osm:way/411466462
+osm,F-155B1743,مستشفى السلام الدولى,Dar El Salam,osm:way/769964776
+osm,F-01B1B9AE,مستشفى السلام;مستشفى السلام الدولى,Dar El Salam,osm:relation/19513748
+osm,F-5AD310CE,مستشفى الشرطة,6th of October City,osm:way/247887765
+osm,F-B5BC76AE,مستشفى الشرطة,Nasr City,osm:way/230770945
+osm,F-CD09965F,مستشفى الشيخ زايد آل نهيان بمنشأة ناصر,Gabal Akhdar,osm:way/1568911126
+osm,F-20E4C295,مستشفى الشيخ زايد المركزي العام,Sheikh Zayed City,osm:way/44349347
+osm,F-B27F7B15,مستشفى الصفوة,6th of October City,osm:way/248171292
+osm,F-C052FFF2,مستشفى الصفوة,El Sahel,osm:node/9697106717
+osm,F-D46AA858,مستشفى الطلبة,Giza District,osm:way/1222266172
+osm,F-B9C4372B,مستشفى العاملين بقطاع البترول,Nasr City,osm:node/4362086147;osm:way/32694180
+osm,F-2274174B,مستشفى العباسية للصحة النفسية,Abbasia,osm:way/28828990
+osm,F-740793A8,مستشفى العذراء الخيرى,Zeitoun,osm:way/699081142
+osm,F-FCAD90F6,مستشفى الغندور,Unassigned,osm:way/772332951
+osm,F-D609E494,مستشفى الفتح الإسلامي,Maadi,osm:node/475367904
+osm,F-FC0F0834,مستشفى القوات المسلحة,Maadi,osm:way/28829672
+osm,F-2130A376,مستشفى الكبد د يس عبد الغفار الخيرية,Nasr City,osm:node/5122232721
+osm,F-D5DEDB04,مستشفى الكهرباء بألماظة,Nasr City,osm:node/9100036719
+osm,F-034B81AC,مستشفى المحور,Sheikh Zayed City,osm:node/13333741524
+osm,F-3EE3FA5B,مستشفى المروة,Boulaq El Dakrour,osm:node/10783904205
+osm,F-EABA360F,مستشفى المشفى,Unassigned,osm:node/13901950594
+osm,F-0ED2F977,مستشفى المعادى ق.م,Maadi,osm:node/4587257690
+osm,F-AD2570B3,مستشفى المعلمين,Zamalek,osm:way/97941694
+osm,F-7842CC5E,مستشفى الندى,Manial,osm:way/775160247
+osm,F-70190EF2,مستشفى النزهة الدولي,El Nozha,osm:way/776123200
+osm,F-EE69A2BA,مستشفى النور المحمدى,Matariya,osm:node/2268006755
+osm,F-BEF2D111,مستشفى الهرم,Haram,osm:node/4693001189
+osm,F-E47F86C7,مستشفى الوادى,6th of October City,osm:way/248170353
+osm,F-2ADD8EFD,مستشفى الياسمين العسكري,Unassigned,osm:way/1039006171
+osm,F-E5AC6706,مستشفى بدايات,Nasr City,osm:way/40580630
+osm,F-3D3074ED,مستشفى بهتيم المركزي,Shubra El Kheima,osm:way/1596148112
+osm,F-84AC78A3,مستشفى بهمان,Helwan,osm:way/900302929
+osm,F-25B47E32,مستشفى بهية,Sheikh Zayed City,osm:way/1427682320
+osm,F-B9D11252,مستشفى بهيه لعلاج سرطان الثدي,Omraniya,osm:node/9809753775
+osm,F-9DE90818,مستشفى بولاق الدكرور العام,Boulaq El Dakrour,osm:way/986694825
+osm,F-9A8326E8,مستشفى تبارك للاطفال,Matariya,osm:node/5105686232
+osm,F-723B2684,مستشفى تبارك للاطفال فرع المقطم,Mokattam,osm:node/13967918401
+osm,F-948108BE,مستشفى تبارك للولادة والأطفال,Nasr City,osm:way/31820663
+osm,F-2DBD1F13,مستشفى جامعة الأزهر التخصصى,Gabal Akhdar,osm:way/108126059
+osm,F-010DF792,مستشفى جامعة حلوان,Helwan,osm:way/188172618
+osm,F-D6B4D613,مستشفى جامعة مصر,Sheikh Zayed City,osm:way/244349665
+osm,F-E50C7524,مستشفى جامعة ٦ أكتوبر,6th of October City,osm:way/1225193484
+osm,F-37E086B3,مستشفى جامكا,Agouza,osm:node/4338866103
+osm,F-23C0D0A0,مستشفى جراحات اليوم الواحد,El Marg,osm:way/1559340217
+osm,F-9A69DC01,مستشفى جراحات اليوم الواحد بالمعادي الجديدة,Basatin,osm:node/6092176485
+osm,F-A007DCF2,مستشفى جمعية المحافظة على القرآن الكريم,Giza District,osm:node/14136943754
+osm,F-8B5F382E,مستشفى حلوان العام,Helwan,osm:way/29222662
+osm,F-FF7CA30C,مستشفى خميس التخصصي,Unassigned,osm:node/2524331007
+osm,F-6AE1359D,مستشفى دار الفؤاد,Sheikh Zayed City,osm:way/94592273
+osm,F-C9BB7FFF,مستشفى دار الفؤاد,Nasr City,osm:way/455452669
+osm,F-E0D190A4,مستشفى دريم,Unassigned,osm:way/772341435
+osm,F-AF8D2284,مستشفى دكتور عادل صادق لعلاج الامراض النفسية و الإدمان,El Nozha,osm:node/8496848667
+osm,F-81B27F6F,مستشفى دمشق التخصصي,Mohandessin,osm:way/269472090
+osm,F-A8C8F74C,مستشفى ستار,Dokki,osm:node/6364912887
+osm,F-0D3C377B,مستشفى شاكر,Heliopolis,osm:node/4557847093
+osm,F-54D04EAF,مستشفى شبرامنت المركزي,Omraniya,osm:node/9568725004
+osm,F-6C112F32,مستشفى صفوة الجولف,Heliopolis,osm:way/81564324
+osm,F-1EE6D4E4,مستشفى عين الحياة,El Nozha,osm:node/11027293553
+osm,F-EDE83C57,مستشفى عين شمس العام,El Nozha,osm:way/1563588275
+osm,F-97643556,مستشفى فريد حبيب,El Obour,osm:node/10207020117
+osm,F-2D0D2558,مستشفى فوقية,6th of October City,osm:node/13169325310
+osm,F-8993D8FA,مستشفى قليوب الجديدة,Qalyub,osm:way/169324338
+osm,F-28CC26C3,مستشفى كابيتال كير,6th of October City,osm:node/13167384000
+osm,F-BC4649E4,مستشفى مدينة نصر التخصصى,Nasr City,osm:way/38071251
+osm,F-D51BF855,مستشفى مصر الجديدة العسكرى,El Nozha,osm:way/240709776
+osm,F-06427B6D,مستشفى ناصر التخصصي للولادة والجراحة,Haram,osm:node/14165082895
+osm,F-8259A0DA,مستشفى نيوراسبتاليا,6th of October City,osm:node/13167398939
+osm,F-789FABC9,مستشفى هيئة النقل العام,Downtown,osm:node/8343379230
+osm,F-F8DC5F46,مستشفى هيئة سكك حديد,Bulaq,osm:way/97199915
+osm,F-DE0DCBD7,مستشفي أوسيم المركزي,Ausim,osm:way/952640649
+osm,F-A9186837,مستشفي ابو الريش الجامعي للاطفال بالمنيرة,Sayeda Zeinab,osm:way/28827053
+osm,F-A487B597,مستشفي اطفال مصر,Sayeda Zeinab,osm:way/952653162
+osm,F-1F75A7A0,مستشفي اطفال مصر- التأمين الصحي,Sayeda Zeinab,osm:node/4548173996
+osm,F-1A574305,مستشفي الحلمية العسكري,Matariya,osm:node/4643156891;osm:node/9974961422
+osm,F-F1859448,مستشفي الدعاة,El Nozha,osm:node/3157884695
+osm,F-A4D93CD0,مستشفي الشاملة الجديدة,Unassigned,osm:node/13651155552
+osm,F-04A69B4F,مستشفي الشاملة شبين القناطر,Unassigned,osm:node/7271343185
+osm,F-C7FCED80,مستشفي الفتح الخلفاوي,El Sahel,osm:node/4914746727
+osm,F-BD4109AF,مستشفي الكاتب,Dokki,osm:node/4456253990
+osm,F-8E4C3CDE,مستشفي الماسة,Nasr City,osm:way/1428551185
+osm,F-AEFADA77,مستشفي النصر,Helwan,osm:node/653596105
+osm,F-02C2EA71,مستشفي الهلال الأحمر المصري,Helwan,osm:node/3966621667
+osm,F-136ED775,مستشفي الواحة,Mohandessin,osm:node/3966621290
+osm,F-E7D1F8F3,مستشفي الياسمين بالمعادي,Basatin,osm:node/9227183317
+osm,F-7433C39A,مستشفي بتروجاس,Heliopolis,osm:node/4924166623
+osm,F-224DD848,مستشفي بتروجاس - قطاع البترول,Heliopolis,osm:node/4927950621
+osm,F-6F4D5726,مستشفي بدر الجامعي - جامعة حلوان,Badr City,osm:node/10310788409
+osm,F-E77CE07C,مستشفي بولاق ابو العلا,Bulaq,osm:way/97937701
+osm,F-33B1359B,مستشفي جمال ابو العزايم,Nasr City,osm:node/4561090493
+osm,F-2753CA5A,مستشفي جمال الدين الافغاني,Heliopolis,osm:node/9764636806;osm:node/5314820047
+osm,F-7D9CC4B0,مستشفي حلوان للصحة النفسية,Helwan,osm:way/29222704
+osm,F-19BBD5A4,مستشفي سانت ريتا,Heliopolis,osm:node/9850700146
+osm,F-0FF1B21A,مستشفي فيني وحدة الغسيل الكلوي,Dokki,osm:way/315327020;osm:node/3208430197
+osm,F-BD11CA40,مستشفي ميلينيوم,Dokki,osm:way/1492030036
+osm,F-082FF205,مستشفيات جامعة القاهرة,Garden City,osm:relation/16740885
+osm,F-4A851B89,مستشفی الجلاء العسكري,El Nozha,osm:node/8893396233
+osm,F-67D3A586,مسجد كلية الطب,Garden City,osm:node/12952212926
+osm,F-469EEBE8,مسشتفى الجمهورية التعليمى,El Darb El Ahmar,osm:way/1375417802
+osm,F-B438D82E,معمل الانصارى,6th of October City,osm:way/100168113
+osm,F-C2AC1D2C,معمل د.إيليا أنيس إسحق,Bab El Sharia,osm:node/6946430685
+osm,F-4A7D87C2,معهد الرمد التذكاري للابحاث,Giza District,osm:node/3966622857
+osm,F-3DA7AA3D,معهد بحوث امراض الرمد,Manial,osm:node/3966622156
+osm,F-075DF1AD,مغربي للعيون,El Khalifa,osm:node/5475557322
+osm,F-A596ED5B,مكتب شئون العضوية النقابة العامة للبناء والأخشاب,Giza District,osm:node/1939482580
+osm,F-B03EF8B1,مكتب صحة - الدرب الاحمر,El Darb El Ahmar,osm:node/13119302916
+osm,F-5A16AAB3,مكتب صحة - المنيل,Old Cairo,osm:node/13119302915
+osm,F-C1B60F98,مكتب صحة - عابدين,Downtown,osm:node/8611347645
+osm,F-53BFF895,منزل الدكتور احمد اسماعيل غنية,Unassigned,osm:node/5938245285
+osm,F-5851E3E7,ميتشفى شرف,Unassigned,osm:node/570069186
+osm,F-FD67155A,وان هيلث,Maadi,osm:node/14138794932
+osm,F-8015BCB5,وحدة الملك فهد,Garden City,osm:node/4507135890
+wikipedia,F-E68C9FC5,57357,Unassigned,wikipedia:001
+wikipedia,F-4C63FEB3,"Abbassia Psychiatric Hospital, Ministry of Health",Abbasia,wikipedia:248;wikipedia:266
+wikipedia,F-A74C6EF9,Adam International Hospital,Unassigned,wikipedia:003
+wikipedia,F-941D5380,Ain Shams Specialized Hospital,Abbasia,wikipedia:004
+wikipedia,F-0D597929,Ain Shams University Hospital,Unassigned,wikipedia:211;wikipedia:005
+wikipedia,F-6401C095,Al-Agouza Hospital,Agouza,wikipedia:006
+wikipedia,F-7EC97657,Alzahra Hospital,Unassigned,wikipedia:009
+wikipedia,F-8894B5FE,Amoun Hospital,Unassigned,wikipedia:011
+wikipedia,F-5AF0D50B,Anglo-American Hospital,Zamalek,wikipedia:012
+wikipedia,F-18F5EBFC,As Salam International Hospital,Maadi,wikipedia:194;wikipedia:219;wikipedia:232;wikipedia:010;wikipedia:280
+wikipedia,F-85406242,Badran,Unassigned,wikipedia:015
+wikipedia,F-1AC4238E,Bedaya Hospitals for IVF,Unassigned,wikipedia:017
+wikipedia,F-D31A5D4E,Behman Hospital,Maadi,wikipedia:016
+wikipedia,F-15507DBB,Boulaq Al-Dakror Hospital,Bulaq,wikipedia:215
+wikipedia,F-75CE9340,Cairo Center for Heart Catheter,Unassigned,wikipedia:225
+wikipedia,F-08A70BA6,Cairo Center for Sleep Disorders,Unassigned,wikipedia:273
+wikipedia,F-6FB01C62,Cairo Institute of Radiology,Unassigned,wikipedia:018
+wikipedia,F-0AF7001A,Cairo Kidney Center,Unassigned,wikipedia:019
+wikipedia,F-A04AD990,Cairo Medical Center,Heliopolis,wikipedia:020
+wikipedia,F-3FC0A72A,Center of Elderly Care,Helwan,wikipedia:214
+wikipedia,F-56BB9557,Cleopatra Hospital,Heliopolis,wikipedia:021
+wikipedia,F-89096E05,Dar El Teb Diagnostic Center,Unassigned,wikipedia:027
+wikipedia,F-8E9D492F,Dar El Teb IVF Center,Unassigned,wikipedia:028
+wikipedia,F-6B7FF84F,Dar el Oyoun Hospital,Unassigned,wikipedia:026
+wikipedia,F-053ADEA4,Dar el Salam General Hospital,Dar El Salam,wikipedia:025
+wikipedia,F-530A1886,Dr Khalil Eye Clinic,Unassigned,wikipedia:200
+wikipedia,F-D36DF918,Ebtihag Shafik Hospital,Unassigned,wikipedia:052
+wikipedia,F-17DD9F87,Egyptian Medical Services Co. (EMS) - Cairo Dialysis Center,Unassigned,wikipedia:031;wikipedia:233
+wikipedia,F-64A1E097,El Borg Hospital,Unassigned,wikipedia:034
+wikipedia,F-058300DF,El Fayrouz Hospital,Unassigned,wikipedia:035
+wikipedia,F-EDAE6D48,El Galaa Hospital,Unassigned,wikipedia:037
+wikipedia,F-217429B7,El Ganzouri Specialized Hospital,Unassigned,wikipedia:036
+wikipedia,F-5BFF0557,El Gomhoureyaa Hospital,Unassigned,wikipedia:038
+wikipedia,F-63E5294F,El Kablat Hospital,Unassigned,wikipedia:039
+wikipedia,F-26D2A844,El Kateb - Cairo Hospital,Unassigned,wikipedia:040
+wikipedia,F-677E8766,El Mobarra Maadi Hospital,Maadi,wikipedia:044
+wikipedia,F-A59877E6,El Monera General Hospital,Sayeda Zeinab,wikipedia:045
+wikipedia,F-F12985BA,El Nada Maternity Hospital,Unassigned,wikipedia:046
+wikipedia,F-877070FB,El Nozha International Hospital,Heliopolis,wikipedia:047
+wikipedia,F-3B98D419,El Salam Hospital El Haram,Haram,wikipedia:048
+wikipedia,F-E0F97B83,El Shoruk Hospital,Unassigned,wikipedia:050
+wikipedia,F-586B76A0,El Tawfiaiia Hospital,Unassigned,wikipedia:051
+wikipedia,F-7E7E209B,El-Sahel Hospital,El Sahel,wikipedia:217
+wikipedia,F-B4664F47,Elixir Gastro,Unassigned,wikipedia:242;wikipedia:275
+wikipedia,F-015D2987,Elixir Gastro-hepatic care center,Mohandessin,wikipedia:041
+wikipedia,F-84C73717,Elixir Gastro-hepatic care center,Unassigned,wikipedia:282
+wikipedia,F-20F208FA,Garden City Hospital,Garden City,wikipedia:054
+wikipedia,F-D47A167D,Gohar Hospital & Women's Health Clinic,Unassigned,wikipedia:053;wikipedia:243
+wikipedia,F-35081F04,Greek Hospital Cairo,Unassigned,wikipedia:062
+wikipedia,F-6CE75FCE,Hassabo International Hospital,Unassigned,wikipedia:055
+wikipedia,F-F34A4DAA,Hayat Medical Center,Heliopolis,wikipedia:056
+wikipedia,F-11CDA685,Heliopolis Cardiac Center,Heliopolis,wikipedia:057
+wikipedia,F-E123CA08,Heliopolis Heart Center,Heliopolis,wikipedia:226
+wikipedia,F-9E81A173,Heliopolis Neuro-Center,Heliopolis,wikipedia:079
+wikipedia,F-D6FABD7C,Heliopolis Psychiatric Hospital,Heliopolis,wikipedia:247
+wikipedia,F-917A4C11,"Helwan Psychiatric Hospital, Ministry of Health",Helwan,wikipedia:253
+wikipedia,F-72C275E5,Hussein University Hospital,Unassigned,wikipedia:058
+wikipedia,F-0E1C33FE,Ibn Sina Hospital (Egypt),Dokki,wikipedia:059
+wikipedia,F-DAD6EE84,"International Medical Center (Cairo, Egypt)",Unassigned,wikipedia:222;wikipedia:060
+wikipedia,F-98ECD624,Italian Hospital Cairo,Unassigned,wikipedia:061
+wikipedia,F-C12FEDD6,Kasralainy Hospital,Unassigned,wikipedia:063
+wikipedia,F-14B06621,"Khanka Psychiatric Hospital, Ministry of Health",El Khanka,wikipedia:252
+wikipedia,F-1710FF1A,MISR Cancer Center,Unassigned,wikipedia:066
+wikipedia,F-1A2D2918,Maadi Palace for Psychometrics,Maadi,wikipedia:258;wikipedia:270
+wikipedia,F-AFD43804,Misr El Amal Hospital,Unassigned,wikipedia:064
+wikipedia,F-90F17764,Misr International,Unassigned,wikipedia:065
+wikipedia,F-FD00A48B,Nasser General Hospital,Unassigned,wikipedia:067
+wikipedia,F-73F1B9C4,Nasser Institute for Search and Treatment,Unassigned,wikipedia:220
+wikipedia,F-683EF68B,National Cancer Institute Egypt,Unassigned,wikipedia:068;wikipedia:277
+wikipedia,F-C5858273,National Heart Institute (Egypt),Imbaba,wikipedia:221
+wikipedia,F-6F0CA803,National institute for neuromotor system Imbaba,Imbaba,wikipedia:195
+wikipedia,F-3BFAB28C,New Kasr El Aini Hospital,Unassigned,wikipedia:069
+wikipedia,F-AADCDDF2,October 6 University (O6U) Hospital,Unassigned,wikipedia:072
+wikipedia,F-69103B95,Research Institute of Ophthalmology,Unassigned,wikipedia:203
+wikipedia,F-2B783DD9,Rowad Eye Hospital,Unassigned,wikipedia:201
+wikipedia,F-7D2AF9D8,Roxy Hospital,Unassigned,wikipedia:074
+wikipedia,F-8A7A0289,Saudi German Hospital SGH Cairo,Unassigned,wikipedia:075
+wikipedia,F-509DC993,Shaalan Surgi Center,Unassigned,wikipedia:076
+wikipedia,F-20A6A4F5,Zahraa University Hospital,Unassigned,wikipedia:081
