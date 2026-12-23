@@ -1,0 +1,19 @@
+﻿stage,step,column,rule,rows_affected,example_record,before_example,after_example
+clean,names,name,split mixed Arabic and English name,8,osm:node/5535757821,DFC مركز القدم السكري,مركز القدم السكري | DFC
+clean,phones,phone,convert to +20 international format,113,osm:node/3966621670,+202 23801142; 16332; 01000020211,+20223801142;+201000020211;16332
+clean,phones,phone,drop a number that cannot be valid,5,osm:way/28828990,+2022616255 (10 digits),
+clean,dates,survey_date,explicit format converted to UTC,34,osm:node/2550066152,2026-08-01,2026-07-31T21:00:00Z
+clean,specialties,specialty,map Arabic and English words to the vocabulary,304,osm:node/2624645240,diagnostic_radiology,radiology
+clean,districts,district,standard district from address_tag,44,osm:node/6595817693,البساتين;تقسيم اللاسلكي;المعادى الجديده,Basatin
+clean,districts,district,standard district from nearest_center,578,osm:node/14345648260,الجيزة,Haram
+clean,districts,district,standard district from none,138,osm:node/13952524688,مدينة حدائق العاصمة,Unassigned
+clean,duplicates,record,duplicate_same_phone,11,osm:node/14134444068,osm:node/14203043845,osm:node/14134444068
+clean,duplicates,record,duplicate_similar_name_nearby,35,osm:node/14213763299,osm:node/14324476410,osm:node/14213763299
+clean,dates,updated,explicit format converted to UTC,311,geonames:408691,1997-08-11,1997-08-11T00:00:00Z
+clean,city,city,disease section: take the city from the entry text,76,wikipedia:194,Cairo,Cairo
+integrate,integration,record,OSM + GeoNames match,32,osm:node/3214300154,geonames:7929023,osm:node/3214300154
+integrate,integration,record,Map data + Wikipedia match,21,osm:node/12895489801,wikipedia:002,osm:node/12895489801
+clean,names,name_en,fill English name from the general name,336,osm:node/2624645240,,Al Ahram Scan
+clean,names,name_ar,fill Arabic name from the general name,96,osm:node/8676620117,,المركز الطبى
+clean,districts,district,standard district from text_after_name,15,wikipedia:004,,Abbasia
+clean,districts,district,standard district from words_in_name,21,wikipedia:006,,Agouza
