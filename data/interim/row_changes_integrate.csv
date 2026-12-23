@@ -1,0 +1,54 @@
+﻿stage,step,column,rule,record_id,before,after
+integrate,integration,record,OSM + GeoNames match,osm:node/3214300154,geonames:7929023,osm:node/3214300154
+integrate,integration,record,OSM + GeoNames match,osm:node/366500797,geonames:7929135,osm:node/366500797
+integrate,integration,record,OSM + GeoNames match,osm:node/411676470,geonames:7912448,osm:node/411676470
+integrate,integration,record,OSM + GeoNames match,osm:node/411895460,geonames:7911464,osm:node/411895460
+integrate,integration,record,OSM + GeoNames match,osm:node/4302150189,geonames:7911638,osm:node/4302150189
+integrate,integration,record,OSM + GeoNames match,osm:node/662158924,geonames:7914145,osm:node/662158924
+integrate,integration,record,OSM + GeoNames match,osm:node/663080305,geonames:7922798,osm:node/663080305
+integrate,integration,record,OSM + GeoNames match,osm:node/665450260,geonames:7911628,osm:node/665450260
+integrate,integration,record,OSM + GeoNames match,osm:node/741702670,geonames:8025201,osm:node/741702670
+integrate,integration,record,OSM + GeoNames match,osm:node/903481454,geonames:7928994,osm:node/903481454
+integrate,integration,record,OSM + GeoNames match,osm:relation/21888387,geonames:7912258,osm:relation/21888387
+integrate,integration,record,OSM + GeoNames match,osm:way/1121913268,geonames:7929030,osm:way/1121913268
+integrate,integration,record,OSM + GeoNames match,osm:way/169326443,geonames:7921138,osm:way/169326443
+integrate,integration,record,OSM + GeoNames match,osm:way/200440153,geonames:7924310,osm:way/200440153
+integrate,integration,record,OSM + GeoNames match,osm:way/28661710,geonames:8026212,osm:way/28661710
+integrate,integration,record,OSM + GeoNames match,osm:way/28848108,geonames:7914705,osm:way/28848108
+integrate,integration,record,OSM + GeoNames match,osm:way/29419802,geonames:7921909,osm:way/29419802
+integrate,integration,record,OSM + GeoNames match,osm:way/29990917,geonames:7912267,osm:way/29990917
+integrate,integration,record,OSM + GeoNames match,osm:way/29990924,geonames:7912266,osm:way/29990924
+integrate,integration,record,OSM + GeoNames match,osm:way/30065029,geonames:7927187,osm:way/30065029
+integrate,integration,record,OSM + GeoNames match,osm:way/414001473,geonames:7929041,osm:way/414001473
+integrate,integration,record,OSM + GeoNames match,osm:way/47975460,geonames:8018152,osm:way/47975460
+integrate,integration,record,OSM + GeoNames match,osm:way/48980479,geonames:7929040,osm:way/48980479
+integrate,integration,record,OSM + GeoNames match,osm:way/620531300,geonames:7911493,osm:way/620531300
+integrate,integration,record,OSM + GeoNames match,osm:way/769927141,geonames:7929129,osm:way/769927141
+integrate,integration,record,OSM + GeoNames match,osm:way/769970922,geonames:8025193,osm:way/769970922
+integrate,integration,record,OSM + GeoNames match,osm:way/769990230,geonames:7929033,osm:way/769990230
+integrate,integration,record,OSM + GeoNames match,osm:way/773724802,geonames:8025049,osm:way/773724802
+integrate,integration,record,OSM + GeoNames match,osm:way/774871347,geonames:7921922,osm:way/774871347
+integrate,integration,record,OSM + GeoNames match,osm:way/952642438,geonames:7912259,osm:way/952642438
+integrate,integration,record,OSM + GeoNames match,osm:way/97199911,geonames:7922219,osm:way/97199911
+integrate,integration,record,OSM + GeoNames match,osm:way/97716314,geonames:7911792,osm:way/97716314
+integrate,integration,record,Map data + Wikipedia match,osm:node/12895489801,wikipedia:002,osm:node/12895489801
+integrate,integration,record,Map data + Wikipedia match,osm:node/4615939994,wikipedia:261,osm:node/4615939994
+integrate,integration,record,Map data + Wikipedia match,osm:node/5032097923,wikipedia:199,osm:node/5032097923
+integrate,integration,record,Map data + Wikipedia match,osm:node/678457937,wikipedia:043,osm:node/678457937
+integrate,integration,record,Map data + Wikipedia match,osm:relation/21888387,wikipedia:030,osm:relation/21888387
+integrate,integration,record,Map data + Wikipedia match,osm:way/1230107731,wikipedia:070,osm:way/1230107731
+integrate,integration,record,Map data + Wikipedia match,osm:way/53330987,wikipedia:082,osm:way/53330987
+integrate,integration,record,Map data + Wikipedia match,osm:way/59622137,wikipedia:024,osm:way/59622137
+integrate,integration,record,Map data + Wikipedia match,osm:way/768007963,wikipedia:197,osm:way/768007963
+integrate,integration,record,Map data + Wikipedia match,osm:way/769928693,wikipedia:007,osm:way/769928693
+integrate,integration,record,Map data + Wikipedia match,osm:way/769939477,wikipedia:013,osm:way/769939477
+integrate,integration,record,Map data + Wikipedia match,osm:way/769964777,wikipedia:071,osm:way/769964777
+integrate,integration,record,Map data + Wikipedia match,osm:way/769986409,wikipedia:049,osm:way/769986409
+integrate,integration,record,Map data + Wikipedia match,osm:way/771243782,wikipedia:078,osm:way/771243782
+integrate,integration,record,Map data + Wikipedia match,osm:way/772368672,wikipedia:080,osm:way/772368672
+integrate,integration,record,Map data + Wikipedia match,osm:way/773724802,wikipedia:213,osm:way/773724802
+integrate,integration,record,Map data + Wikipedia match,osm:way/774871347,wikipedia:022,osm:way/774871347
+integrate,integration,record,Map data + Wikipedia match,osm:way/952642438,wikipedia:029,osm:way/952642438
+integrate,integration,record,Map data + Wikipedia match,osm:way/97199911,wikipedia:073,osm:way/97199911
+integrate,integration,record,Map data + Wikipedia match,osm:way/97252486,wikipedia:279,osm:way/97252486
+integrate,integration,record,Map data + Wikipedia match,geonames:7929155,wikipedia:042,geonames:7929155
