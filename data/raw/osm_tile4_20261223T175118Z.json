@@ -1,0 +1,4086 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-23T17:54:34Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 411891407,
+  "lat": 30.0914309,
+  "lon": 31.3136014,
+  "timestamp": "2022-12-28T23:52:07Z",
+  "version": 9,
+  "changeset": 130622478,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "عيادة دكتور رفيق سليمان"
+  }
+},
+{
+  "type": "node",
+  "id": 411895460,
+  "lat": 30.0945129,
+  "lon": 31.3176170,
+  "timestamp": "2022-04-07T08:33:19Z",
+  "version": 6,
+  "changeset": 119418795,
+  "user": "mego_map",
+  "uid": 9516243,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "مصر الجديده",
+    "addr:district:en": "Heliopolis",
+    "addr:housenumber": "4",
+    "addr:postcode": "11737",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع ابو عبيد البكرى",
+    "addr:street:en": "Abou Abaid Al Bakry Street",
+    "addr:subdistrict": "المنتزه",
+    "addr:subdistrict:en": "Al Muntazah",
+    "alt_name": "مركز القاهرة الطبي",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفي القاهرة التخصصى",
+    "name:ar": "مستشفى القاهرة التخصصي",
+    "name:en": "Cairo Specialized Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 443368255,
+  "lat": 30.0642054,
+  "lon": 31.3455818,
+  "timestamp": "2022-12-22T18:10:34Z",
+  "version": 7,
+  "changeset": 130387140,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مركز الإيمان الطبي",
+    "name:ar": "مركز الإيمان الطبي",
+    "name:en": "El Eman Medical Center",
+    "note": "correct arabic tag"
+  }
+},
+{
+  "type": "node",
+  "id": 452376256,
+  "lat": 30.1058829,
+  "lon": 31.3661322,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 6,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "addr:city": "القاهرة",
+    "addr:street": "شارع كمال الدين حسين",
+    "alt_name": "النزهة الدولي",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "النزهة الدولي",
+    "name:ar": "النزهة الدولي",
+    "name:en": "Al-Nozha Al-Dawly"
+  }
+},
+{
+  "type": "node",
+  "id": 523254716,
+  "lat": 30.0626870,
+  "lon": 31.3270141,
+  "timestamp": "2009-10-06T20:05:49Z",
+  "version": 1,
+  "changeset": 2764522,
+  "user": "estr4ng3d",
+  "uid": 31102,
+  "tags": {
+    "amenity": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 570069182,
+  "lat": 30.2936590,
+  "lon": 31.7307662,
+  "timestamp": "2025-06-23T03:40:51Z",
+  "version": 4,
+  "changeset": 167982191,
+  "user": "Ahmed GEMY",
+  "uid": 23029328,
+  "tags": {
+    "amenity": "hospital",
+    "name:ar": "مستشفى ابن سينا"
+  }
+},
+{
+  "type": "node",
+  "id": 570069186,
+  "lat": 30.2890918,
+  "lon": 31.7314033,
+  "timestamp": "2021-11-18T14:24:04Z",
+  "version": 3,
+  "changeset": 113947050,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "ميتشفى شرف",
+    "name:ar": "ميتشفى شرف"
+  }
+},
+{
+  "type": "node",
+  "id": 570069286,
+  "lat": 30.2863681,
+  "lon": 31.7492561,
+  "timestamp": "2021-11-18T14:24:04Z",
+  "version": 4,
+  "changeset": 113947050,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "addr:street": "Abou Bakr El Sedeek",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital",
+    "name:ar": "مستشفى التأمين الصحي"
+  }
+},
+{
+  "type": "node",
+  "id": 678457937,
+  "lat": 30.0815072,
+  "lon": 31.3317412,
+  "timestamp": "2022-12-22T15:25:53Z",
+  "version": 5,
+  "changeset": 130381468,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "alt_name": "الميرغني",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى الميرغنى",
+    "name:ar": "مستشفى الميرغنى",
+    "name:en": "El Merghany hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 741702670,
+  "lat": 30.0918480,
+  "lon": 31.3489159,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 3,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:street": "أبو بكر الصديق",
+    "alt_name": "مستشفى مصر للطيران",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى مصر للطيران",
+    "name:ar": "مستشفى مصر للطيران",
+    "name:en": "Egypt Air Hospital",
+    "note": "tag name --> arabic",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 2268006755,
+  "lat": 30.1269386,
+  "lon": 31.3077521,
+  "timestamp": "2013-05-18T20:24:49Z",
+  "version": 2,
+  "changeset": 16185521,
+  "user": "FidelCastro",
+  "uid": 342822,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى النور المحمدى",
+    "name:ar": "مستشفى النور المحمدى",
+    "name:en": "Al-Nour Al-Mohammady Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 2268006756,
+  "lat": 30.1333088,
+  "lon": 31.3139962,
+  "timestamp": "2013-05-18T20:24:48Z",
+  "version": 2,
+  "changeset": 16185521,
+  "user": "FidelCastro",
+  "uid": 342822,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى الحق",
+    "name:ar": "مستشفى الحق",
+    "name:en": "Al-Haqq Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 2524330848,
+  "lat": 30.3023768,
+  "lon": 31.7703995,
+  "timestamp": "2021-11-18T14:24:04Z",
+  "version": 2,
+  "changeset": 113947050,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 2524331007,
+  "lat": 30.2917256,
+  "lon": 31.7566488,
+  "timestamp": "2021-11-18T14:24:04Z",
+  "version": 3,
+  "changeset": 113947050,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى خميس التخصصي",
+    "name:ar": "مستشفى خميس التخصصي"
+  }
+},
+{
+  "type": "node",
+  "id": 2621106542,
+  "lat": 30.1459715,
+  "lon": 31.3955566,
+  "timestamp": "2015-01-02T20:57:24Z",
+  "version": 2,
+  "changeset": 27873316,
+  "user": "FidelCastro",
+  "uid": 342822,
+  "tags": {
+    "amenity": "hospital",
+    "name": "Gohar Hospital",
+    "name:ar": "مستشفى جوهار",
+    "name:en": "Gohar Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 3157884695,
+  "lat": 30.1042297,
+  "lon": 31.3385230,
+  "timestamp": "2022-12-22T18:50:48Z",
+  "version": 5,
+  "changeset": 130388451,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفي الدعاة",
+    "name:ar": "مستشفي الدعاة"
+  }
+},
+{
+  "type": "node",
+  "id": 3395906136,
+  "lat": 30.0039967,
+  "lon": 31.4224834,
+  "timestamp": "2026-10-23T19:47:34Z",
+  "version": 4,
+  "changeset": 190944116,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "AlTabib Medical Center"
+  }
+},
+{
+  "type": "node",
+  "id": 3841179277,
+  "lat": 30.1184005,
+  "lon": 31.3888576,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 3,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "مركز الفحص الطبى لادارة الطيران الأمريكية FAA",
+    "name:ar": "مركز الفحص الطبى لادارة الطيران الأمريكية FAA",
+    "name:en": "FAA certified Medical Checkup Center"
+  }
+},
+{
+  "type": "node",
+  "id": 3841179278,
+  "lat": 30.1183228,
+  "lon": 31.3889072,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 3,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "مركز الفحص الطبى للطيران المدنى ICAO",
+    "name:ar": "مركز الفحص الطبى للطيران المدنى ICAO",
+    "name:en": "ICAO Medical Checkup Center"
+  }
+},
+{
+  "type": "node",
+  "id": 3966612431,
+  "lat": 30.0464585,
+  "lon": 31.3392842,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:housenumber": "52",
+    "amenity": "clinic",
+    "name": "عيادة د. احمد العساف",
+    "name:ar": "عيادة د. احمد العساف"
+  }
+},
+{
+  "type": "node",
+  "id": 3966621289,
+  "lat": 30.1863270,
+  "lon": 31.3415884,
+  "timestamp": "2020-11-26T04:07:52Z",
+  "version": 2,
+  "changeset": 94809726,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "amenity": "clinic",
+    "name": "سجن المرج العمومي",
+    "name:ar": "سجن المرج العمومي"
+  }
+},
+{
+  "type": "node",
+  "id": 3966621673,
+  "lat": 30.1183131,
+  "lon": 31.3887808,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 3,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مجلس طبي وزارة الطيران المدنى",
+    "name:ar": "مجلس طبي وزارة الطيران المدنى"
+  }
+},
+{
+  "type": "node",
+  "id": 3966622220,
+  "lat": 30.1053970,
+  "lon": 31.3386349,
+  "timestamp": "2022-12-22T18:50:48Z",
+  "version": 4,
+  "changeset": 130388451,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "د. فتحي فوزي",
+    "name:ar": "د. فتحي فوزي"
+  }
+},
+{
+  "type": "node",
+  "id": 3966622817,
+  "lat": 30.2561237,
+  "lon": 31.4744552,
+  "timestamp": "2020-11-26T04:07:52Z",
+  "version": 2,
+  "changeset": 94809726,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "amenity": "hospital",
+    "name": "عيادة التامين الصحي بالعبور (القليوبية)",
+    "name:ar": "عيادة التامين الصحي بالعبور (القليوبية)"
+  }
+},
+{
+  "type": "node",
+  "id": 4302150189,
+  "lat": 30.0917446,
+  "lon": 31.3065805,
+  "timestamp": "2022-09-18T11:24:48Z",
+  "version": 3,
+  "changeset": 126327045,
+  "user": "mego_map",
+  "uid": 9516243,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "مصر الجديده",
+    "addr:district:en": "Heliopolis",
+    "addr:housenumber": "13",
+    "addr:postcode": "11774",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع جسر السويس",
+    "addr:street:en": "Gesr Al Suez Street",
+    "addr:subdistrict": "منشيه البكرى",
+    "addr:subdistrict:en": "Mansheyet El Bakry",
+    "amenity": "hospital",
+    "name": "مستشفى منشية البكرى العام",
+    "name:ar": "مستشفى منشية البكرى العام",
+    "name:en": "Manshiet El Bakry General Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4362086147,
+  "lat": 30.0646977,
+  "lon": 31.3465042,
+  "timestamp": "2022-12-22T18:10:34Z",
+  "version": 5,
+  "changeset": 130387140,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى العاملين بقطاع البترول",
+    "name:ar": "مستشفى العاملين بقطاع البترول",
+    "name:en": "Petroleum Hospital",
+    "name_1": "مستشفى البترول"
+  }
+},
+{
+  "type": "node",
+  "id": 4385997189,
+  "lat": 30.1576507,
+  "lon": 31.6071115,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 3,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "amenity": "clinic",
+    "name": "عيادة د ابراهيم زهران",
+    "name:ar": "عيادة د ابراهيم زهران"
+  }
+},
+{
+  "type": "node",
+  "id": 4391293992,
+  "lat": 30.1007825,
+  "lon": 31.3497998,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 2,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "مركز عيون د. حسين شاكر المرقبي",
+    "name:ar": "مركز عيون د. حسين شاكر المرقبي",
+    "name:en": "Dr. Hussein Shaker El-Marqaby"
+  }
+},
+{
+  "type": "node",
+  "id": 4469632892,
+  "lat": 30.0724682,
+  "lon": 31.3238183,
+  "timestamp": "2018-08-26T12:20:32Z",
+  "version": 4,
+  "changeset": 62005494,
+  "user": "Mamdouh Labib",
+  "uid": 4250416,
+  "tags": {
+    "addr:housenumber": "107",
+    "addr:postcode": "11371",
+    "addr:street": "الطيران",
+    "amenity": "clinic",
+    "email": "dr.labib@link.net",
+    "internet_access": "wlan",
+    "name": "د. ممدوح لبيب",
+    "name:ar": "د. ممدوح لبيب",
+    "name:en": "Offshore Medical Dr. Labib",
+    "opening_hours": "Su-We 09:00-17:00; Th 09:00-14:00",
+    "operator": "Dr. Mamdouh Labib",
+    "phone": "+201222128203",
+    "website": "http://www.OffshoreMedical-eg.com"
+  }
+},
+{
+  "type": "node",
+  "id": 4473286389,
+  "lat": 30.2961609,
+  "lon": 31.7329556,
+  "timestamp": "2021-11-18T14:24:04Z",
+  "version": 2,
+  "changeset": 113947050,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name:en": "مركز النيل لجراحات التجميل و الليزر و الاسنان"
+  }
+},
+{
+  "type": "node",
+  "id": 4557847093,
+  "lat": 30.0941921,
+  "lon": 31.3352883,
+  "timestamp": "2022-11-14T20:09:10Z",
+  "version": 3,
+  "changeset": 128907913,
+  "user": "imamapperguy",
+  "uid": 11583057,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى شاكر",
+    "name:ar": "مستشفى شاكر",
+    "name:en": "Shaker Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4558229689,
+  "lat": 30.0536604,
+  "lon": 31.3279802,
+  "timestamp": "2016-12-17T09:47:27Z",
+  "version": 1,
+  "changeset": 44465511,
+  "user": "Mamdouh Labib",
+  "uid": 4250416,
+  "tags": {
+    "amenity": "clinic",
+    "name:en": "fit life - Dr Sameh Mohsen"
+  }
+},
+{
+  "type": "node",
+  "id": 4561090493,
+  "lat": 30.0555682,
+  "lon": 31.3311456,
+  "timestamp": "2026-08-20T17:19:17Z",
+  "version": 3,
+  "changeset": 187756513,
+  "user": "OmarSherif",
+  "uid": 24440952,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفي جمال ابو العزايم",
+    "name:ar": "مستشفي جمال ابو العزايم"
+  }
+},
+{
+  "type": "node",
+  "id": 4567262789,
+  "lat": 30.1045019,
+  "lon": 31.3492988,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 2,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "عياده بيرفيكت دينتال",
+    "name:ar": "عياده بيرفيكت دينتال",
+    "name:en": "Perfect dental clinic",
+    "opening_hours": "Sa-We 16:00-20:00",
+    "operator": "Dr.ayman galal el_demeery",
+    "phone": "+201020343099"
+  }
+},
+{
+  "type": "node",
+  "id": 4615939994,
+  "lat": 30.0593917,
+  "lon": 31.4918090,
+  "timestamp": "2026-10-20T20:52:40Z",
+  "version": 6,
+  "changeset": 190808883,
+  "user": "MohammedSamirMahmood",
+  "uid": 23996645,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Medical Center Al-Rehab",
+    "name:en": "المركز الطبي ٢"
+  }
+},
+{
+  "type": "node",
+  "id": 4643156891,
+  "lat": 30.1130399,
+  "lon": 31.3181568,
+  "timestamp": "2017-01-30T00:56:13Z",
+  "version": 1,
+  "changeset": 45636175,
+  "user": "Medhat Aly",
+  "uid": 4502011,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفي الحلمية العسكري",
+    "name:ar": "مستشفي الحلمية العسكري",
+    "name:en": "El helmya hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4684958289,
+  "lat": 30.0962148,
+  "lon": 31.3062460,
+  "timestamp": "2021-11-18T08:00:15Z",
+  "version": 4,
+  "changeset": 113932186,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "عيادة الدكتور سامح السيد سالم",
+    "name:ar": "عيادة الدكتور سامح السيد سالم",
+    "name:en": "Dr. Sameh Salem Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4733980424,
+  "lat": 30.0930561,
+  "lon": 31.3826141,
+  "timestamp": "2021-11-28T18:14:22Z",
+  "version": 4,
+  "changeset": 114308052,
+  "user": "wheelmap_visitor",
+  "uid": 290680,
+  "tags": {
+    "addr:street": "طريق النصر",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مركز طبي مساكن شيراتون",
+    "name:ar": "مركز طبي مساكن شيراتون",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 4760434421,
+  "lat": 30.0906739,
+  "lon": 31.3282192,
+  "timestamp": "2022-11-14T20:09:10Z",
+  "version": 3,
+  "changeset": 128907913,
+  "user": "imamapperguy",
+  "uid": 11583057,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name:en": "Cutis clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 4924166623,
+  "lat": 30.1046866,
+  "lon": 31.3334341,
+  "timestamp": "2019-06-30T16:06:13Z",
+  "version": 2,
+  "changeset": 71759626,
+  "user": "emo_sami",
+  "uid": 9945417,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفي بتروجاس",
+    "name:ar": "مستشفي بتروجاس",
+    "name:en": "Petrogas Hispital"
+  }
+},
+{
+  "type": "node",
+  "id": 4927950621,
+  "lat": 30.1035980,
+  "lon": 31.3311765,
+  "timestamp": "2020-02-25T12:32:07Z",
+  "version": 3,
+  "changeset": 81454908,
+  "user": "Mohamed_Gamal",
+  "uid": 9945390,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفي بتروجاس - قطاع البترول",
+    "name:ar": "مستشفي بتروجاس - قطاع البترول",
+    "name:en": "Petrogas Hospital - Petrol Section"
+  }
+},
+{
+  "type": "node",
+  "id": 5122232721,
+  "lat": 30.0648509,
+  "lon": 31.3469450,
+  "timestamp": "2022-12-22T18:02:10Z",
+  "version": 3,
+  "changeset": 130386884,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى الكبد د يس عبد الغفار الخيرية",
+    "name:ar": "مستشفى الكبد د يس عبد الغفار الخيرية",
+    "name:en": "Yassin Abdulghaffar Hepatology Center"
+  }
+},
+{
+  "type": "node",
+  "id": 5134665947,
+  "lat": 30.0561602,
+  "lon": 31.3577400,
+  "timestamp": "2020-09-24T10:05:04Z",
+  "version": 2,
+  "changeset": 91425229,
+  "user": "mego_map",
+  "uid": 9516243,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مركز طبي الحى الثامن",
+    "name:ar": "مركز طبي الحى الثامن"
+  }
+},
+{
+  "type": "node",
+  "id": 5134666024,
+  "lat": 30.0597161,
+  "lon": 31.3603878,
+  "timestamp": "2017-09-28T08:22:50Z",
+  "version": 1,
+  "changeset": 52435464,
+  "user": "Osama alasi",
+  "uid": 5238484,
+  "tags": {
+    "amenity": "hospital",
+    "name": "ايجيكير",
+    "name:ar": "ايجيكير"
+  }
+},
+{
+  "type": "node",
+  "id": 5134666532,
+  "lat": 30.0553351,
+  "lon": 31.3576391,
+  "timestamp": "2017-09-28T08:22:58Z",
+  "version": 1,
+  "changeset": 52435464,
+  "user": "Osama alasi",
+  "uid": 5238484,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مركز طبي الحى الثامن",
+    "name:ar": "مركز طبي الحى الثامن"
+  }
+},
+{
+  "type": "node",
+  "id": 5147555621,
+  "lat": 30.0991342,
+  "lon": 31.3453964,
+  "timestamp": "2019-07-19T21:10:42Z",
+  "version": 2,
+  "changeset": 72446438,
+  "user": "kaemo42",
+  "uid": 10127966,
+  "tags": {
+    "addr:district:en": "Heliopolis",
+    "addr:housenumber": "67",
+    "addr:street:ar": "شارع نخله المطيعي",
+    "addr:street:en": "Nakhla Al Matei",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name:ar": "مستشفى المستقبل التخصصي",
+    "name:en": "Future Specialist Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820040,
+  "lat": 30.1139539,
+  "lon": 31.3492447,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 4,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:housenumber": "211",
+    "addr:street": "شارع الحجاز",
+    "addr:street:en": "Al Hegaz Street",
+    "amenity": "clinic",
+    "name": "المستشفى الوطنى للعيون",
+    "name:ar": "المستشفى الوطنى للعيون"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820042,
+  "lat": 30.0927628,
+  "lon": 31.3198716,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 4,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:housenumber": "12",
+    "addr:street": "بطرس غالي",
+    "amenity": "clinic",
+    "name": "مجمع اطباء بطرس غالى",
+    "name:ar": "مجمع اطباء بطرس غالى"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820045,
+  "lat": 30.1094700,
+  "lon": 31.3346683,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "شارع عبد العزيز فهمى",
+    "amenity": "clinic",
+    "name": "عيادة هليوبوليس للعيون",
+    "name:ar": "عيادة هليوبوليس للعيون"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820046,
+  "lat": 30.0985908,
+  "lon": 31.3227981,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 3,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "الحجاز",
+    "amenity": "clinic",
+    "name": "عيادات ايجيبت ميديكال التخصصية",
+    "name:ar": "عيادات ايجيبت ميديكال التخصصية"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820047,
+  "lat": 30.0966748,
+  "lon": 31.3281267,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 4,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "هارون الرشيد",
+    "amenity": "clinic",
+    "name": "مجمع جمال الدين الافغاني",
+    "name:ar": "مجمع جمال الدين الافغاني"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820371,
+  "lat": 30.1104717,
+  "lon": 31.3443183,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "elhegaz",
+    "amenity": "clinic",
+    "name": "عيادة دكتور محمد مغازى",
+    "name:ar": "عيادة دكتور محمد مغازى"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820374,
+  "lat": 30.1057899,
+  "lon": 31.3327900,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "الحجاز",
+    "amenity": "clinic",
+    "name": "مجمع اطباء 2",
+    "name:ar": "مجمع اطباء 2"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820424,
+  "lat": 30.0850693,
+  "lon": 31.3309778,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 3,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "الميرغنى",
+    "amenity": "hospital",
+    "name": "المشرق للعيون",
+    "name:ar": "المشرق للعيون"
+  }
+},
+{
+  "type": "node",
+  "id": 5314820724,
+  "lat": 30.1026758,
+  "lon": 31.3266103,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 3,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "الحجاز",
+    "amenity": "hospital",
+    "name": "مركز الدكتور محمد حامد للعيون",
+    "name:ar": "مركز الدكتور محمد حامد للعيون"
+  }
+},
+{
+  "type": "node",
+  "id": 5359156224,
+  "lat": 30.0815455,
+  "lon": 31.5019310,
+  "timestamp": "2024-01-08T06:33:21Z",
+  "version": 2,
+  "changeset": 146016150,
+  "user": "Amany_Osama",
+  "uid": 18031142,
+  "tags": {
+    "amenity": "clinic",
+    "name": "family park"
+  }
+},
+{
+  "type": "node",
+  "id": 5383243322,
+  "lat": 30.0790385,
+  "lon": 31.3372636,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "amenity": "clinic",
+    "name": "الجولف ميموريال",
+    "name:ar": "الجولف ميموريال",
+    "name:en": "Golf Memorial Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5383244422,
+  "lat": 30.0790241,
+  "lon": 31.3372837,
+  "timestamp": "2018-02-03T15:25:05Z",
+  "version": 1,
+  "changeset": 56031760,
+  "user": "Amoun Boutros",
+  "uid": 7567513,
+  "tags": {
+    "amenity": "hospital",
+    "name:en": "Golf Memorial Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5417944724,
+  "lat": 30.1497180,
+  "lon": 31.6579092,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "gamal Abd elnaser",
+    "amenity": "hospital",
+    "name": "مركز 73 متر",
+    "name:ar": "مركز 73 متر",
+    "opening_hours": "Sa-Th 09:00-17:00"
+  }
+},
+{
+  "type": "node",
+  "id": 5572455024,
+  "lat": 30.4221577,
+  "lon": 31.5719934,
+  "timestamp": "2026-02-12T18:09:14Z",
+  "version": 4,
+  "changeset": 178470177,
+  "user": "Taya_S",
+  "uid": 15944521,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى الغندور بلبيس",
+    "name:ar": "مستشفى الغندور بلبيس",
+    "name:en": "Ghandour hospital Belbis"
+  }
+},
+{
+  "type": "node",
+  "id": 5628663421,
+  "lat": 30.0905778,
+  "lon": 31.3079294,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "شارع المقريزى",
+    "amenity": "hospital",
+    "name": "برج الأطباء",
+    "name:ar": "برج الأطباء"
+  }
+},
+{
+  "type": "node",
+  "id": 5643087934,
+  "lat": 30.0909668,
+  "lon": 31.3283729,
+  "timestamp": "2023-07-11T13:57:16Z",
+  "version": 4,
+  "changeset": 138382202,
+  "user": "Gurusraouta",
+  "uid": 18913526,
+  "tags": {
+    "addr:city": "القاهرة",
+    "addr:city:ar": "القاهرة",
+    "addr:city:fr": "Le Caire",
+    "addr:housenumber": "2",
+    "addr:postcode": "11341",
+    "addr:street": "شارع الفيوم",
+    "addr:street:ar": "شارع الفيوم",
+    "addr:street:fr": "Rue Al Fayoum",
+    "amenity": "clinic",
+    "description": "Premier centre specialising in neurology and sleep medicine.",
+    "description:fr": "Premier centre spécialisé en neurologie et médecine du sommeil.",
+    "email": "info@neuromedclinics.com",
+    "healthcare": "clinic",
+    "healthcare:speciality": "neurology;sleep",
+    "name": "NEUROMED - Centre de neurochirurgie intégré",
+    "name:ar": "نوروميد - المركز المتكامل لطب المخ والأعصاب",
+    "name:fr": "NEUROMED - Centre de neurochirurgie intégré",
+    "opening_hours": "24/7",
+    "operator": "NEUROMED",
+    "operator:ar": "نوروميد",
+    "operator:fr": "NEUROMED",
+    "phone": "+20222915000",
+    "website": "https://www.neuromedclinics.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 5817986010,
+  "lat": 30.0147462,
+  "lon": 31.4181409,
+  "timestamp": "2026-09-24T02:38:13Z",
+  "version": 5,
+  "changeset": 189475099,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Tabarak Hospital",
+    "name:en": "Tabarak Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5938245285,
+  "lat": 30.3119824,
+  "lon": 31.3107816,
+  "timestamp": "2026-03-16T02:58:39Z",
+  "version": 3,
+  "changeset": 179924313,
+  "user": "AhmedHussien",
+  "uid": 23909643,
+  "tags": {
+    "addr:street": "شارع مكة المكرمة",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "منزل الدكتور احمد اسماعيل غنية",
+    "name:ar": "منزل الدكتور احمد اسماعيل غنية",
+    "name:en": "Dr Ahmad Ismail home",
+    "phone": "01029393003"
+  }
+},
+{
+  "type": "node",
+  "id": 6176570230,
+  "lat": 30.1033833,
+  "lon": 31.3779264,
+  "timestamp": "2019-01-01T14:30:37Z",
+  "version": 1,
+  "changeset": 65933687,
+  "user": "Mohammad Hefny",
+  "uid": 4904806,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "American Hospotal",
+    "name:ar": "المستشفى الأمريكى"
+  }
+},
+{
+  "type": "node",
+  "id": 6341456685,
+  "lat": 30.0952401,
+  "lon": 31.3042252,
+  "timestamp": "2021-11-18T08:00:15Z",
+  "version": 4,
+  "changeset": 113932186,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "clinic",
+    "email": "drmahmoudnagyclinic@gmail.com",
+    "healthcare": "clinic",
+    "internet_access": "wlan",
+    "name": "دكتور محمود ناجي استشاري جراحة العظام و المفاصل",
+    "name:ar": "دكتور محمود ناجي استشاري جراحة العظام و المفاصل",
+    "name:en": "Dr. Mahmoud Nagy, MRCS. Consultant Orthopedic Surgery",
+    "opening_hours": "Tu-We, Sa-Su 15:00-18:00",
+    "operator": "Dr. Mahmoud Nagy",
+    "phone": "01060147122"
+  }
+},
+{
+  "type": "node",
+  "id": 6341456985,
+  "lat": 30.0878755,
+  "lon": 31.3015455,
+  "timestamp": "2021-11-18T08:00:15Z",
+  "version": 3,
+  "changeset": 113932186,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "addr:housenumber": "17",
+    "addr:street": "شارع المقريزى",
+    "amenity": "clinic",
+    "email": "DrMahmoudNagyClinic@gmail.com",
+    "healthcare": "clinic",
+    "name": "دكتور محمود ناجي استشاري جراحة العظام و المفاصل",
+    "name:ar": "دكتور محمود ناجي استشاري جراحة العظام و المفاصل",
+    "name:en": "Dr. Mahmoud Nagy , Orthopedics & Arthroplasty Clinic",
+    "opening_hours": "Mo, Sa 14:30-16:30; We 17:30-19:30",
+    "operator": "Dr. Mahmoud Nagy Elsayed NASSEF",
+    "phone": "01019001886",
+    "website": "https://www.facebook.com/pages/category/Orthopedist/Dr.MahmoudNagyClinic/about/"
+  }
+},
+{
+  "type": "node",
+  "id": 6548637385,
+  "lat": 30.0508411,
+  "lon": 31.3286219,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "الرازى",
+    "amenity": "clinic",
+    "internet_access": "wlan",
+    "name": "مركز نيروكير",
+    "name:ar": "مركز نيروكير",
+    "name:en": "Neurocare"
+  }
+},
+{
+  "type": "node",
+  "id": 6575069741,
+  "lat": 30.0891875,
+  "lon": 31.3418608,
+  "timestamp": "2023-09-10T13:17:58Z",
+  "version": 6,
+  "changeset": 141062761,
+  "user": "Mateusz Konieczny - bot account",
+  "uid": 3199858,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "مصر الجديده",
+    "addr:district:en": "Heliopolis",
+    "addr:housenumber": "75",
+    "addr:postcode": "11736",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع النزهه",
+    "addr:street:en": "Al Nozha Street",
+    "addr:subdistrict": "الماظه",
+    "addr:subdistrict:en": "Almaza",
+    "air_conditioning": "yes",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "plastic_surgery;dental;dermatology",
+    "name": "Touches Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 6644423452,
+  "lat": 30.4176040,
+  "lon": 31.6355301,
+  "timestamp": "2019-07-24T17:31:38Z",
+  "version": 1,
+  "changeset": 72613155,
+  "user": "SiAvL",
+  "uid": 10176229,
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "name": "Sekem Medical Centre",
+    "operator": "Sekem Development Foundation",
+    "operator:type": "private_non_profit"
+  }
+},
+{
+  "type": "node",
+  "id": 6743975794,
+  "lat": 30.1273310,
+  "lon": 31.3274532,
+  "timestamp": "2021-05-27T11:19:16Z",
+  "version": 3,
+  "changeset": 105400873,
+  "user": "wheelmap_visitor",
+  "uid": 290680,
+  "tags": {
+    "addr:city": "cairo",
+    "addr:housenumber": "76",
+    "addr:street": "شارع احمد عصمت",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Elsalam Hospital مستشفى السلام",
+    "name:ar": "Elsalam Hospital مستشفى السلام",
+    "wheelchair": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 6795952385,
+  "lat": 30.0983618,
+  "lon": 31.3312422,
+  "timestamp": "2022-11-14T20:09:10Z",
+  "version": 3,
+  "changeset": 128907913,
+  "user": "imamapperguy",
+  "uid": 11583057,
+  "tags": {
+    "addr:street": "شارع الإسكندرية",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستش",
+    "name:ar": "مستشفى الرحمة التخصصي",
+    "name:en": "Al Rahma specialized Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 6968250185,
+  "lat": 30.0869770,
+  "lon": 31.3025062,
+  "timestamp": "2026-05-14T15:07:40Z",
+  "version": 4,
+  "changeset": 182654831,
+  "user": "moftasa",
+  "uid": 354835,
+  "tags": {
+    "addr:housenumber": "8",
+    "addr:street": "شارع الخليفه المأمون",
+    "air_conditioning": "yes",
+    "amenity": "clinic",
+    "check_date": "2026-05-14",
+    "healthcare": "clinic",
+    "healthcare:speciality": "diagnostic_radiology;radiology",
+    "name": "مركز مصر للأشعة",
+    "name:ar": "مركز مصر للأشعة",
+    "name:en": "Misr Radiology Center",
+    "operator:type": "private",
+    "phone": "19773",
+    "website": "https://www.misrradiologycenter.com",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6970489318,
+  "lat": 30.1292933,
+  "lon": 31.3207353,
+  "timestamp": "2019-11-13T01:34:01Z",
+  "version": 1,
+  "changeset": 76987733,
+  "user": "Ayahsalama",
+  "uid": 10461078,
+  "tags": {
+    "addr:city": "حي عين شمس",
+    "addr:housenumber": "7",
+    "addr:postcode": "11782",
+    "addr:street": "شارع احمد عصمت",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "healthcare:speciality": "dentist",
+    "name": "Bright dental center",
+    "operator": "Dr/Amal Khalil",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 7070042735,
+  "lat": 30.4238256,
+  "lon": 31.5649364,
+  "timestamp": "2023-02-21T20:43:47Z",
+  "version": 2,
+  "changeset": 132852946,
+  "user": "Elkoptan Es",
+  "uid": 18530481,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "مركز بلبيس",
+    "addr:district:en": "Markaz Belbes",
+    "addr:housenumber": "6",
+    "addr:postcode": "44621",
+    "addr:province": "الشرقية",
+    "addr:province:en": "Al Sharqia",
+    "addr:street": "شارع المتاجر الشعبية",
+    "addr:street:en": "Al Mansheya Street",
+    "addr:subdistrict": "مدينه بلبيس",
+    "addr:subdistrict:en": "Belbes City",
+    "amenity": "clinic",
+    "name": "د / احمد شلبي",
+    "name:en": "DR/ Ahmed Shalaby"
+  }
+},
+{
+  "type": "node",
+  "id": 7266633050,
+  "lat": 30.0798217,
+  "lon": 31.3417916,
+  "timestamp": "2022-12-22T15:02:05Z",
+  "version": 3,
+  "changeset": 130380585,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "دكتورة جميلة محمد نصر، القلب و الأوعية الدموية",
+    "name:ar": "دكتورة جميلة محمد نصر، القلب و الأوعية الدموية",
+    "name:en": "Gamila Mohamed Nasr ,Cardiology",
+    "opening_hours": "Mo-We, Sa 19:00-21:00",
+    "phone": "24180293"
+  }
+},
+{
+  "type": "node",
+  "id": 7271343185,
+  "lat": 30.3175479,
+  "lon": 31.3087414,
+  "timestamp": "2026-03-16T02:22:11Z",
+  "version": 3,
+  "changeset": 179923755,
+  "user": "AhmedHussien",
+  "uid": 23909643,
+  "tags": {
+    "addr:street": "طريق طوخ",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "مستشفي الشاملة شبين القناطر",
+    "name:ar": "مستشفي الشاملة شبين القناطر",
+    "opening_hours": "24/7"
+  }
+},
+{
+  "type": "node",
+  "id": 7973148688,
+  "lat": 30.0754592,
+  "lon": 31.3396330,
+  "timestamp": "2023-09-10T13:18:03Z",
+  "version": 3,
+  "changeset": 141062761,
+  "user": "Mateusz Konieczny - bot account",
+  "uid": 3199858,
+  "tags": {
+    "addr:city": "القاهرة",
+    "addr:housenumber": "6",
+    "addr:postcode": "11765",
+    "addr:street": "شارع النزهه",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "عيادات سيمويا الايطالية للتجميل SIMOE Italian Beauty Clinics",
+    "name:ar": "عيادات سيمويا الايطالية للتجميل SIMOE Italian Beauty Clinics"
+  }
+},
+{
+  "type": "node",
+  "id": 8435463580,
+  "lat": 30.0947798,
+  "lon": 31.3319027,
+  "timestamp": "2022-11-14T20:09:10Z",
+  "version": 6,
+  "changeset": 128907913,
+  "user": "imamapperguy",
+  "uid": 11583057,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "diagnostic_radiology",
+    "name": "تكنو سكان",
+    "name:ar": "تكنو سكان",
+    "name:en": "Techno Scan",
+    "phone": "+20 19989",
+    "website": "https://www.technoholding.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 8496848667,
+  "lat": 30.1218731,
+  "lon": 31.3664536,
+  "timestamp": "2022-12-07T00:23:29Z",
+  "version": 4,
+  "changeset": 129802269,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "الهايكستب",
+    "addr:district:en": "El Haykesteb",
+    "addr:housenumber": "5",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع احمد عبد النبى",
+    "addr:street:en": "Ahmed Abd Al Naby Street",
+    "addr:subdistrict": "النزهه الجديدة",
+    "addr:subdistrict:en": "New Al Nozha",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى دكتور عادل صادق لعلاج الامراض النفسية و الإدمان",
+    "name:en": "Doctor Adel Sadek Hospital for the treatment of mental illnesses and addictions"
+  }
+},
+{
+  "type": "node",
+  "id": 8501558934,
+  "lat": 30.0283455,
+  "lon": 31.4861358,
+  "timestamp": "2024-02-16T05:35:48Z",
+  "version": 2,
+  "changeset": 147516286,
+  "user": "Gurusraouta",
+  "uid": 18913526,
+  "tags": {
+    "amenity": "clinic",
+    "contact:instagram": "https://www.instagram.com/dr.amrswaidan/",
+    "healthcare": "clinic",
+    "name": "عيادة الدكتور عمرو سويدان",
+    "name:ar": "عيادة الدكتور عمرو سويدان",
+    "name:en": "Dr. Amr Swidan Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 8842480762,
+  "lat": 30.1430443,
+  "lon": 31.3232768,
+  "timestamp": "2021-06-17T16:42:54Z",
+  "version": 1,
+  "changeset": 106542607,
+  "user": "RoseArrow",
+  "uid": 12781260,
+  "tags": {
+    "amenity": "clinic",
+    "name": "عيادة الدكتور كيرلس كمال رزق",
+    "name:ar": "عيادة الدكتور كيرلس كمال رزق",
+    "name:en": "Dr. Cyrlis Kamal Rizk Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 8893396233,
+  "lat": 30.0990398,
+  "lon": 31.3500451,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 2,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "مستشفی الجلاء العسكري"
+  }
+},
+{
+  "type": "node",
+  "id": 9100036719,
+  "lat": 30.0796287,
+  "lon": 31.3736285,
+  "timestamp": "2021-09-17T07:16:41Z",
+  "version": 1,
+  "changeset": 111322727,
+  "user": "ahmedsaied23288",
+  "uid": 12715693,
+  "tags": {
+    "amenity": "clinic",
+    "name": "مستشفى الكهرباء بألماظة",
+    "name:en": "Electricity Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9165743652,
+  "lat": 30.0556972,
+  "lon": 31.3525490,
+  "timestamp": "2021-10-11T19:38:59Z",
+  "version": 1,
+  "changeset": 112389668,
+  "user": "Msalmanq",
+  "uid": 10368595,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare:speciality": "orthopaedics",
+    "name": "د. ملك نادر",
+    "name:ar": "د. ملك نادر",
+    "name:en": "Dr. Malak Nader"
+  }
+},
+{
+  "type": "node",
+  "id": 9612404216,
+  "lat": 30.1017279,
+  "lon": 31.3237646,
+  "timestamp": "2022-03-28T07:42:02Z",
+  "version": 1,
+  "changeset": 119008320,
+  "user": "mego_map",
+  "uid": 9516243,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "مصر الجديده",
+    "addr:district:en": "Heliopolis",
+    "addr:housename": "Al Khalifa Al Rashideen Specialized Hospital",
+    "addr:housenumber": "1",
+    "addr:postcode": "11757",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع السباق",
+    "addr:street:en": "Al Sebaq Street",
+    "addr:subdistrict": "البستان",
+    "addr:subdistrict:en": "El Bostan",
+    "amenity": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9750285595,
+  "lat": 30.1636403,
+  "lon": 31.5533044,
+  "timestamp": "2022-05-17T22:39:16Z",
+  "version": 1,
+  "changeset": 121120284,
+  "user": "Hani Allawy",
+  "uid": 15995090,
+  "tags": {
+    "addr:city": "Future City, Cairo",
+    "addr:street": "28th U",
+    "amenity": "hospital",
+    "emergency": "no",
+    "healthcare": "hospital",
+    "healthcare:speciality": "obstetrics;gynaecology;fertility",
+    "name": "Dr. Hani Allawy Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 9764636806,
+  "lat": 30.0965609,
+  "lon": 31.3284172,
+  "timestamp": "2022-11-14T20:09:10Z",
+  "version": 2,
+  "changeset": 128907913,
+  "user": "imamapperguy",
+  "uid": 11583057,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "مصر الجديده",
+    "addr:district:en": "Heliopolis",
+    "addr:housenumber": "2",
+    "addr:postcode": "11757",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "ميدان الجامع",
+    "addr:street:en": "The Mosque Square",
+    "addr:subdistrict": "البستان",
+    "addr:subdistrict:en": "El Bostan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفي جمال الدين الافغاني",
+    "name:ar": "مستشفي جمال الدين الافغاني",
+    "name:en": "Jamal Al Din Afghani Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9850700146,
+  "lat": 30.0939160,
+  "lon": 31.3269916,
+  "timestamp": "2026-05-07T06:10:16Z",
+  "version": 4,
+  "changeset": 182322645,
+  "user": "Princess_Aurora",
+  "uid": 9515514,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "مصر الجديده",
+    "addr:district:en": "Heliopolis",
+    "addr:housenumber": "1",
+    "addr:postcode": "11757",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع عثمان بن عفان",
+    "addr:street:en": "Othman Ibn Affan Street",
+    "addr:subdistrict": "البستان",
+    "addr:subdistrict:en": "El Bostan",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفي سانت ريتا",
+    "name:en": "Sant Rita Hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 9974961422,
+  "lat": 30.1139213,
+  "lon": 31.3182019,
+  "timestamp": "2022-08-24T13:31:43Z",
+  "version": 1,
+  "changeset": 125317058,
+  "user": "Eslam Elgamasy",
+  "uid": 16886899,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى الحلميه العسكرى"
+  }
+},
+{
+  "type": "node",
+  "id": 10033391517,
+  "lat": 30.0763826,
+  "lon": 31.3077718,
+  "timestamp": "2022-12-19T08:47:19Z",
+  "version": 2,
+  "changeset": 130238428,
+  "user": "miroslavuzice87",
+  "uid": 4611642,
+  "tags": {
+    "addr:housenumber": "17 b",
+    "addr:postcode": "11153",
+    "addr:street": "عمارات حدائق العبور",
+    "amenity": "clinic",
+    "name": "عيادة جراحة اورام العظام اد/ محمد عبدالرحمن مصطفى الننى",
+    "name:en": "Musculoskeletal oncology clinic professor Dr / Mohamed Abdel Rahman Mostafa Elniny",
+    "opening_hours": "Mo, We, Sa 18:30-21:00",
+    "phone": "01126299935",
+    "website": "http://www.bonetumorsclinic.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10033391518,
+  "lat": 30.0758972,
+  "lon": 31.3079170,
+  "timestamp": "2022-09-18T11:34:09Z",
+  "version": 1,
+  "changeset": 126327396,
+  "user": "Mohamed Abdel Rahman Mohamed Elniny",
+  "uid": 17120613,
+  "tags": {
+    "addr:housenumber": "17 b",
+    "addr:postcode": "11153",
+    "addr:street": "عمارات حدائق العبور",
+    "amenity": "clinic",
+    "name": "عيادة جراحة اورام العظام اد/ محمد عبدالرحمن مصطفى الننى",
+    "name:en": "Musculoskeletal Oncology Clinic Prof DR / Mohamed Abdel Rahman Mostafa Elniny",
+    "opening_hours": "Mo, We, Sa 18:30-21:00"
+  }
+},
+{
+  "type": "node",
+  "id": 10033391519,
+  "lat": 30.1932457,
+  "lon": 31.6582147,
+  "timestamp": "2022-09-18T11:34:10Z",
+  "version": 1,
+  "changeset": 126327396,
+  "user": "Mohamed Abdel Rahman Mohamed Elniny",
+  "uid": 17120613,
+  "tags": {
+    "addr:housenumber": "42 km",
+    "addr:street": "طريق القاهرة, الاسماعيليه الصحراوي",
+    "amenity": "hospital",
+    "name": "المركز الطبى العالمى",
+    "name:en": "International Medical Center"
+  }
+},
+{
+  "type": "node",
+  "id": 10207020117,
+  "lat": 30.2221383,
+  "lon": 31.4826926,
+  "timestamp": "2022-11-21T10:17:53Z",
+  "version": 1,
+  "changeset": 129189579,
+  "user": "Peter Zaghloul",
+  "uid": 17745855,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى فريد حبيب"
+  }
+},
+{
+  "type": "node",
+  "id": 10280525304,
+  "lat": 30.0807161,
+  "lon": 31.3326320,
+  "timestamp": "2022-12-22T15:29:31Z",
+  "version": 1,
+  "changeset": 130381602,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مركز الدرة التخصصي للعيون",
+    "name:en": "Durrah Eye Center",
+    "operator": "مركز الدرة التخصصي للعيون",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "node",
+  "id": 10310788409,
+  "lat": 30.1451471,
+  "lon": 31.7233948,
+  "timestamp": "2023-01-06T12:22:50Z",
+  "version": 1,
+  "changeset": 130945382,
+  "user": "علي بن محمد",
+  "uid": 18192647,
+  "tags": {
+    "amenity": "hospital",
+    "email": "badr_hospital@outlook.com",
+    "name": "مستشفي بدر الجامعي - جامعة حلوان",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11027293553,
+  "lat": 30.1223025,
+  "lon": 31.3724291,
+  "timestamp": "2025-06-04T18:02:19Z",
+  "version": 2,
+  "changeset": 167190770,
+  "user": "creativeboy",
+  "uid": 194823,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "الهايكستب",
+    "addr:district:en": "El Haykesteb",
+    "addr:housenumber": "16",
+    "addr:postcode": "11843",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع النصر",
+    "addr:street:en": "Al Nasr Street",
+    "addr:subdistrict": "النزهه الجديدة",
+    "addr:subdistrict:en": "New Al Nozha",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى عين الحياة"
+  }
+},
+{
+  "type": "node",
+  "id": 11210315591,
+  "lat": 30.3238623,
+  "lon": 31.7320924,
+  "timestamp": "2026-08-09T03:48:04Z",
+  "version": 6,
+  "changeset": 187160185,
+  "user": "mr_shawrma",
+  "uid": 23343647,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "University Hospital",
+    "name:ar": "مستشفي الجامعة"
+  }
+},
+{
+  "type": "node",
+  "id": 11216238083,
+  "lat": 30.0551955,
+  "lon": 31.3465126,
+  "timestamp": "2026-04-17T18:22:48Z",
+  "version": 2,
+  "changeset": 181471879,
+  "user": "nuts2001",
+  "uid": 2647319,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Honesta Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 11278273768,
+  "lat": 30.0116999,
+  "lon": 31.3031698,
+  "timestamp": "2023-10-22T07:38:19Z",
+  "version": 2,
+  "changeset": 142955613,
+  "user": "mego_map",
+  "uid": 9516243,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "المقطم",
+    "addr:district:en": "El Mukkatam",
+    "addr:housenumber": "1",
+    "addr:postcode": "11571",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع جامع القدس",
+    "addr:street:en": "Al Qods Mosque Street",
+    "addr:subdistrict": "الشرق للتأمين",
+    "addr:subdistrict:en": "East Insurance",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;ophthalmology;dentist;dermatology;osteopathy;physiotherapy",
+    "name": "9th Street Clinic",
+    "name:ar": "عيادات شارع 9"
+  }
+},
+{
+  "type": "node",
+  "id": 11886593370,
+  "lat": 30.0925570,
+  "lon": 31.3203773,
+  "timestamp": "2024-05-07T13:05:10Z",
+  "version": 2,
+  "changeset": 151010152,
+  "user": "7azem3mad",
+  "uid": 21441585,
+  "tags": {
+    "addr:housenumber": "56",
+    "addr:postcode": "11341",
+    "addr:street": "٥٦ شارع رمسيس روكسي مصر الجديدة",
+    "amenity": "clinic",
+    "internet_access": "wlan",
+    "name": "عيادة الدكتور طارق مأمون استشاري العيون والرمد",
+    "name:en": "Dr Tarek Mamoun Ophthalmology Clinic",
+    "phone": "01005110020"
+  }
+},
+{
+  "type": "node",
+  "id": 12403250301,
+  "lat": 30.0886265,
+  "lon": 31.3073849,
+  "timestamp": "2024-12-07T19:41:44Z",
+  "version": 1,
+  "changeset": 160037767,
+  "user": "Mohamedrefaie",
+  "uid": 22267611,
+  "tags": {
+    "addr:street": "شارع الجبرتي",
+    "amenity": "clinic",
+    "contact:facebook": "KimitClinic",
+    "contact:instagram": "kimitclinic",
+    "email": "kimitclinic@gmail.com",
+    "internet_access": "wlan",
+    "name": "عيادات كيميت",
+    "phone": "+201011589762"
+  }
+},
+{
+  "type": "node",
+  "id": 12543690310,
+  "lat": 30.0012223,
+  "lon": 31.5066992,
+  "timestamp": "2025-01-30T13:10:56Z",
+  "version": 1,
+  "changeset": 161937008,
+  "user": "Hazem Soliman",
+  "uid": 22442270,
+  "tags": {
+    "addr:city": "القاهرة الجديدة",
+    "addr:postcode": "11835",
+    "addr:street": "شارع النصر",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "plastic_surgery;laser_hair_removal;dental_oral_maxillo_facial_surgery;orthodontics;physiatry;physiotherapy",
+    "name": "101 Clinics",
+    "opening_hours": "Sa-Thu 14:00-22:00",
+    "website": "https://101clinics.com/"
+  }
+},
+{
+  "type": "node",
+  "id": 12887250139,
+  "lat": 30.1219136,
+  "lon": 31.3721061,
+  "timestamp": "2025-06-09T08:39:51Z",
+  "version": 8,
+  "changeset": 167384496,
+  "user": "creativeboy",
+  "uid": 194823,
+  "tags": {
+    "addr:district:ar": "النزهة الجديدة",
+    "addr:housenumber": "38",
+    "addr:street": "شارع جوزيف تيتو",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مركز طبي النزهة الجديدة",
+    "name:ar": "مركز طبي النزهة الجديدة"
+  }
+},
+{
+  "type": "node",
+  "id": 12895489801,
+  "lat": 30.0784848,
+  "lon": 31.3444783,
+  "timestamp": "2025-06-07T18:34:39Z",
+  "version": 1,
+  "changeset": 167323052,
+  "user": "A good lad",
+  "uid": 22820996,
+  "tags": {
+    "addr:street": "شارع حسن افلاطون",
+    "amenity": "hospital",
+    "name": "مستشفى عبدالقادر فهمي",
+    "name:en": "Abd Al-Kader Fahmy hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 13463043998,
+  "lat": 30.1628074,
+  "lon": 31.3157684,
+  "timestamp": "2026-05-18T01:09:34Z",
+  "version": 2,
+  "changeset": 182807916,
+  "user": "asabea",
+  "uid": 22216075,
+  "tags": {
+    "addr:street": "1 ش الورشه ناصية ش الخصوص العمومي عمارة البرج الدور الثالث",
+    "amenity": "hospital",
+    "description": "استشاري أول الجلدية والتجميل",
+    "name": "د. حنان نعيم",
+    "phone": "01018428778"
+  }
+},
+{
+  "type": "node",
+  "id": 13651155552,
+  "lat": 30.3151472,
+  "lon": 31.3131299,
+  "timestamp": "2026-03-16T02:58:39Z",
+  "version": 1,
+  "changeset": 179924313,
+  "user": "AhmedHussien",
+  "uid": 23909643,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفي الشاملة الجديدة"
+  }
+},
+{
+  "type": "node",
+  "id": 13732205305,
+  "lat": 30.1501218,
+  "lon": 31.7009632,
+  "timestamp": "2026-04-15T12:35:34Z",
+  "version": 1,
+  "changeset": 181364932,
+  "user": "MostafaMaghrabi",
+  "uid": 24043342,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مركز بدر الطبي"
+  }
+},
+{
+  "type": "node",
+  "id": 13901950594,
+  "lat": 30.1982578,
+  "lon": 31.6553532,
+  "timestamp": "2026-06-01T15:47:06Z",
+  "version": 1,
+  "changeset": 183506473,
+  "user": "moftasa",
+  "uid": 354835,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-06-01",
+    "email": "reception@almashfa.com.eg",
+    "healthcare": "hospital",
+    "healthcare:speciality": "psychiatry",
+    "name": "مستشفى المشفى",
+    "name:ar": "مستشفى المشفى",
+    "name:en": "Al Mashfa Hospital",
+    "operator:type": "private",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+20 554400922; +20 10 06422220; +20 10 00083561; +20 12 00000603",
+    "website": "https://almashfa.com.eg/"
+  }
+},
+{
+  "type": "node",
+  "id": 13907229826,
+  "lat": 30.2238415,
+  "lon": 31.3685000,
+  "timestamp": "2026-06-03T13:12:52Z",
+  "version": 1,
+  "changeset": 183593734,
+  "user": "moftasa",
+  "uid": 354835,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-06-03",
+    "email": "khankaaa854@gmail.com",
+    "healthcare": "hospital",
+    "healthcare:speciality": "psychiatry;child_psychiatry",
+    "name": "مستشفى الخانكة",
+    "name:ar": "مستشفى الخانكة للصحة النفسية وعلاج الإدمان",
+    "name:en": "Al-khanka Hospital for Mental Health",
+    "operator:type": "public",
+    "phone": "+20 244698816",
+    "start_date": "1912"
+  }
+},
+{
+  "type": "node",
+  "id": 13907321984,
+  "lat": 30.1216524,
+  "lon": 31.3959786,
+  "timestamp": "2026-06-03T13:54:36Z",
+  "version": 1,
+  "changeset": 183595894,
+  "user": "moftasa",
+  "uid": 354835,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-06-03",
+    "email": "mattar1@gmail.com",
+    "healthcare": "hospital",
+    "healthcare:speciality": "psychiatry",
+    "name": "مستسفى المطار للصحة النفسية وعلاج الإدمان",
+    "name:ar": "مستشفى مصر الجديدة للصحة النفسية وعلاج الإدمان",
+    "name:en": "Misr-Elgadeda Hospital for Mental Health",
+    "operator:type": "public",
+    "phone": "+20 224196276",
+    "website": "https://mentalhealth.mohp.gov.eg/mental/web/ar/hospital/mstshfy-msr-aljdydt-llsht-alnfsyt"
+  }
+},
+{
+  "type": "node",
+  "id": 13952524688,
+  "lat": 30.1548610,
+  "lon": 31.8111620,
+  "timestamp": "2026-06-23T17:58:40Z",
+  "version": 3,
+  "changeset": 184487868,
+  "user": "Tarek55454",
+  "uid": 24232091,
+  "tags": {
+    "addr:city": "مدينة حدائق العاصمة",
+    "addr:street": "شارع احمد زويل",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "المركز الطبى حدائق العاصمة",
+    "operator": "وزاره الصحه"
+  }
+},
+{
+  "type": "node",
+  "id": 13952571989,
+  "lat": 30.1633669,
+  "lon": 31.8099678,
+  "timestamp": "2026-06-23T17:58:40Z",
+  "version": 3,
+  "changeset": 184487868,
+  "user": "Tarek55454",
+  "uid": 24232091,
+  "tags": {
+    "addr:city": "مدينة حدائق العاصمة",
+    "addr:street": "شارع مارية القبطية",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "العيادات الطبية"
+  }
+},
+{
+  "type": "node",
+  "id": 14277904933,
+  "lat": 30.0600814,
+  "lon": 31.4956348,
+  "timestamp": "2026-10-12T19:03:07Z",
+  "version": 1,
+  "changeset": 190418691,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "عيادات الرحاب"
+  }
+},
+{
+  "type": "node",
+  "id": 14302543296,
+  "lat": 30.0537493,
+  "lon": 31.4920791,
+  "timestamp": "2026-10-20T15:31:15Z",
+  "version": 2,
+  "changeset": 190796175,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Medical Park Elite"
+  }
+},
+{
+  "type": "node",
+  "id": 14302547706,
+  "lat": 30.0530506,
+  "lon": 31.4880488,
+  "timestamp": "2026-10-20T10:42:13Z",
+  "version": 1,
+  "changeset": 190782340,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Bella Clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 14303484767,
+  "lat": 30.0540054,
+  "lon": 31.4910632,
+  "timestamp": "2026-10-20T15:26:52Z",
+  "version": 1,
+  "changeset": 190795968,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Nasaaem Medical"
+  }
+},
+{
+  "type": "node",
+  "id": 14409080079,
+  "lat": 30.0098402,
+  "lon": 31.4366595,
+  "timestamp": "2026-11-23T10:56:30Z",
+  "version": 1,
+  "changeset": 192348552,
+  "user": "Diaa osama",
+  "uid": 24795832,
+  "tags": {
+    "addr:city": "New Cairo",
+    "addr:country": "EG",
+    "addr:housenumber": "14-15",
+    "addr:postcode": "11835",
+    "addr:street": "Street 53",
+    "addr:suburb": "Second District",
+    "amenity": "hospital",
+    "beds": "50",
+    "contact:facebook": "https://www.facebook.com/TownHospitalEG",
+    "contact:instagram": "townhospital",
+    "email": "info@townhospitaleg.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "cardiology;neurosurgery;orthopaedics;paediatrics;urology;gastroenterology",
+    "name": "Town Hospital",
+    "name:ar": "مستشفى تاون",
+    "name:en": "Town Hospital",
+    "opening_hours": "24/7",
+    "operator": "Town Hospital",
+    "operator:type": "private",
+    "phone": "+20 2 25650297",
+    "website": "https://townhospitaleg.com",
+    "wikidata": "Q140170928"
+  }
+},
+{
+  "type": "node",
+  "id": 14427537385,
+  "lat": 30.0522231,
+  "lon": 31.3785387,
+  "timestamp": "2026-11-28T19:20:06Z",
+  "version": 1,
+  "changeset": 192592907,
+  "user": "TaybaNasrClinics",
+  "uid": 24814739,
+  "tags": {
+    "addr:city": "مدينة نصر",
+    "addr:housenumber": "26",
+    "addr:street": "ش ايهاب عزت ب",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "عيادات طيبه النصر التخصصيه",
+    "opening_hours": "24/7",
+    "phone": "+20 1515267852"
+  }
+},
+{
+  "type": "way",
+  "id": 28661710,
+  "timestamp": "2022-12-22T18:50:48Z",
+  "version": 11,
+  "changeset": 130388451,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "center": {
+    "lat": 30.1065140,
+    "lon": 31.3370821
+  },
+  "nodes": [
+    314995198,
+    7199724972,
+    314995199,
+    7199727531,
+    7199727530,
+    7199727532,
+    7199727533,
+    6584417605,
+    7199727534,
+    7199727535,
+    7199727536,
+    7199727537,
+    7199727538,
+    7199727539,
+    314995201,
+    7199727541,
+    7199727540,
+    7199727542,
+    314995198
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى هليوبولس",
+    "name:ar": "مستشفى هليوبولس",
+    "name:en": "Heliopolis hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 28828990,
+  "timestamp": "2026-06-03T13:03:47Z",
+  "version": 13,
+  "changeset": 183593308,
+  "user": "moftasa",
+  "uid": 354835,
+  "center": {
+    "lat": 30.0680958,
+    "lon": 31.2965076
+  },
+  "nodes": [
+    316952926,
+    7241492951,
+    7241492946,
+    7241492950,
+    316952928,
+    7241492949,
+    316952935,
+    316952939,
+    316952940,
+    279232259,
+    7239623364,
+    7241492947,
+    7241492948,
+    316952942,
+    316952943,
+    7241492955,
+    7241492954,
+    7241492953,
+    7241492952,
+    316952945,
+    290680433,
+    290680432,
+    316952962,
+    32538148,
+    7241492945,
+    316952926
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-06-03",
+    "email": "abbasssya@gmail.com",
+    "healthcare": "hospital",
+    "healthcare:speciality": "psychiatry;child_psychiatry",
+    "image": "https://mentalhealth.mohp.gov.eg/mental/web/sites/default/files/2022-01/056f6af7-cb9d-4a8a-b433-da742d404c5d.jpg",
+    "name": "مستشفى العباسية للصحة النفسية",
+    "name:ar": "مستشفى العباسية للصحة النفسية",
+    "name:en": "Abbasseya Mental Health Hospital",
+    "opening_hours": "24/7",
+    "operator:type": "public",
+    "phone": "+2022616255",
+    "start_date": "1883",
+    "website": "https://mentalhealth.mohp.gov.eg/mental/web/ar/hospital/mstshfy-albasyt-llsht-alnfsyt",
+    "wikidata": "Q64744346",
+    "wikipedia": "ar:مستشفى العباسية للصحة النفسية"
+  }
+},
+{
+  "type": "way",
+  "id": 31820663,
+  "timestamp": "2022-12-22T11:47:26Z",
+  "version": 15,
+  "changeset": 130371886,
+  "user": "mego_map",
+  "uid": 9516243,
+  "center": {
+    "lat": 30.0667281,
+    "lon": 31.3340800
+  },
+  "nodes": [
+    6570090959,
+    356270103,
+    356270104,
+    356270106,
+    6570090959
+  ],
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "اول مدينة نصر",
+    "addr:district:en": "First Nasr City",
+    "addr:housenumber": "24",
+    "addr:postcode": "11765",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع الدكتور انور المفتي",
+    "addr:street:en": "Al Doctor Anwar Al Mofty Street",
+    "addr:subdistrict": "منطقة 1",
+    "addr:subdistrict:en": "Area 1",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى تبارك للولادة والأطفال",
+    "name:ar": "مستشفى تبارك للولادة والأطفال",
+    "name:en": "Tabarak for Children"
+  }
+},
+{
+  "type": "way",
+  "id": 32694180,
+  "timestamp": "2022-12-22T18:02:10Z",
+  "version": 8,
+  "changeset": 130386884,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "center": {
+    "lat": 30.0646367,
+    "lon": 31.3465194
+  },
+  "nodes": [
+    367903601,
+    367903602,
+    367903603,
+    367903604,
+    367903601
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى العاملين بقطاع البترول",
+    "name:ar": "مستشفى العاملين بقطاع البترول",
+    "name:en": "Petrolium Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 32694193,
+  "timestamp": "2022-12-22T18:10:34Z",
+  "version": 9,
+  "changeset": 130387140,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "center": {
+    "lat": 30.0644952,
+    "lon": 31.3467426
+  },
+  "nodes": [
+    367903688,
+    367903690,
+    367903691,
+    367903692,
+    367903694,
+    367903695,
+    367903688
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "د. يس غبد الغقار لأمراض الكبد",
+    "name:ar": "مركز د. ياسين عبد الغفار",
+    "name:en": "Dr. Yassin Abdel Ghafar for kidney"
+  }
+},
+{
+  "type": "way",
+  "id": 37789099,
+  "timestamp": "2020-11-03T23:01:29Z",
+  "version": 6,
+  "changeset": 93506161,
+  "user": "MohamedT",
+  "uid": 12110725,
+  "center": {
+    "lat": 30.0681280,
+    "lon": 31.3491603
+  },
+  "nodes": [
+    443265262,
+    8079304138,
+    443265263,
+    443265264,
+    443265265,
+    443265262
+  ],
+  "tags": {
+    "addr:city": "cairo",
+    "addr:housenumber": "6",
+    "addr:street": "Ahmed Fakhry, Al Manteqah as Sadesah, Nasr City, Cairo Governorate",
+    "amenity": "hospital",
+    "building": "yes",
+    "email": "hassabo@hih.com.eg",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "حسبو الدولي",
+    "name:ar": "حسبو الدولي",
+    "name:en": "Hasabo International"
+  }
+},
+{
+  "type": "way",
+  "id": 38071251,
+  "timestamp": "2023-12-13T10:13:42Z",
+  "version": 8,
+  "changeset": 145068998,
+  "user": "Eslam_Elsayed",
+  "uid": 14014476,
+  "center": {
+    "lat": 30.0665350,
+    "lon": 31.3260463
+  },
+  "nodes": [
+    447791076,
+    11351302142,
+    447791071,
+    11351302120,
+    11351302119,
+    11351302141,
+    10279017634,
+    11351302118,
+    11361439329,
+    11353713017,
+    11355715060,
+    11355715059,
+    11351302149,
+    11361439328,
+    11351302156,
+    11351302159,
+    11351302158,
+    11351302162,
+    11351302161,
+    11351302146,
+    11351302145,
+    11351302122,
+    11351302144,
+    11351302143,
+    447791076
+  ],
+  "tags": {
+    "alt_name": "مستشفى رابعة العدوية",
+    "alt_name:en": "Rabaa Al Adaweya Hospital",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى مدينة نصر التخصصى",
+    "name:ar": "مستشفى مدينة نصر التخصصى",
+    "name:en": "Nasr City Specialized Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 40580630,
+  "timestamp": "2026-12-22T17:52:08Z",
+  "version": 3,
+  "changeset": 193652450,
+  "user": "yassin_metro",
+  "uid": 23227782,
+  "center": {
+    "lat": 30.0612044,
+    "lon": 31.3576301
+  },
+  "nodes": [
+    492592755,
+    492592756,
+    492592759,
+    492592760,
+    492592755
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى بدايات",
+    "name:ar": "مستشفى بدايات",
+    "name:en": "Bedayat Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 47975460,
+  "timestamp": "2026-02-03T12:12:43Z",
+  "version": 9,
+  "changeset": 178047823,
+  "user": "salma_z",
+  "uid": 9945354,
+  "center": {
+    "lat": 30.1365063,
+    "lon": 31.4235454
+  },
+  "nodes": [
+    5340835376,
+    1491687820,
+    13521589918,
+    13521589919,
+    610218813,
+    7172261074,
+    610218815,
+    5340835376
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "landuse": "military",
+    "name": "مستشفى أحمد جلال العسكرى",
+    "name:ar": "مستشفى أحمد جلال العسكرى",
+    "name:en": "Ahmed Gala Military Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 51799433,
+  "timestamp": "2022-12-08T11:17:19Z",
+  "version": 5,
+  "changeset": 129856814,
+  "user": "Andrew915",
+  "uid": 17863666,
+  "center": {
+    "lat": 30.0603801,
+    "lon": 31.3316957
+  },
+  "nodes": [
+    660901292,
+    660901293,
+    660901295,
+    660901294,
+    660901292
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "الزهراء",
+    "name:ar": "الزهراء",
+    "name:en": "El-Zahraa"
+  }
+},
+{
+  "type": "way",
+  "id": 59622137,
+  "timestamp": "2022-12-22T14:39:28Z",
+  "version": 3,
+  "changeset": 130379555,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "center": {
+    "lat": 30.0658436,
+    "lon": 31.3380511
+  },
+  "nodes": [
+    739607368,
+    739607624,
+    7231814918,
+    7231814917,
+    739607763,
+    739607328,
+    739607368
+  ],
+  "tags": {
+    "addr:housenumber": "10",
+    "addr:street": "حسنين هيكل",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفي دار الحكمة",
+    "name:ar": "مستشفي دار الحكمة",
+    "name:en": "Dar Al-Hekma Hospital",
+    "website": "http://www.daralhekma-hospital.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 81564324,
+  "timestamp": "2012-08-12T07:45:29Z",
+  "version": 3,
+  "changeset": 12698478,
+  "user": "FidelCastro",
+  "uid": 342822,
+  "center": {
+    "lat": 30.0837012,
+    "lon": 31.3359335
+  },
+  "nodes": [
+    950733271,
+    950731864,
+    950732202,
+    950733527,
+    950733271
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "name": "مستشفى صفوة الجولف",
+    "name:ar": "مستشفى صفوة الجولف",
+    "name:en": "Safwat Al-Golf Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 81564563,
+  "timestamp": "2012-08-09T21:12:47Z",
+  "version": 3,
+  "changeset": 12673948,
+  "user": "FidelCastro",
+  "uid": 342822,
+  "center": {
+    "lat": 30.0822412,
+    "lon": 31.3338771
+  },
+  "nodes": [
+    950731874,
+    950732485,
+    950732790,
+    950732068,
+    950731874
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "name": "ام النور",
+    "name:ar": "ام النور",
+    "name:en": "Um Al-Nour"
+  }
+},
+{
+  "type": "way",
+  "id": 94507198,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 5,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "center": {
+    "lat": 30.1274497,
+    "lon": 31.4046041
+  },
+  "nodes": [
+    1097799498,
+    1097799508,
+    5285776547,
+    5285776548,
+    5285776552,
+    5285776553,
+    5285776554,
+    5285776551,
+    5285776550,
+    5285776549,
+    1097799481,
+    5285776555,
+    5285776556,
+    1097799539,
+    1097799458,
+    1097799482,
+    1097799470,
+    1097799478,
+    1097799498
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "Egyptair Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 97252486,
+  "timestamp": "2026-06-03T16:31:53Z",
+  "version": 7,
+  "changeset": 183603553,
+  "user": "moftasa",
+  "uid": 354835,
+  "center": {
+    "lat": 30.1941847,
+    "lon": 31.6566636
+  },
+  "nodes": [
+    1126527888,
+    8497005217,
+    1126527781,
+    7202113026,
+    7202113027,
+    7202113037,
+    7202113036,
+    7202113035,
+    7202113034,
+    7202113033,
+    7202113032,
+    7202113031,
+    7202113030,
+    7202113029,
+    7202113028,
+    7205030716,
+    1126528005,
+    1126527979,
+    7202113025,
+    1126527888
+  ],
+  "tags": {
+    "addr:housenumber": "42 km",
+    "addr:street": "طريق القاهرة, الاسماعيليه الصحراوي",
+    "amenity": "hospital",
+    "check_date": "2026-06-03",
+    "name": "المركز الطبى العالمى",
+    "name:ar": "المركز الطبى العالمى",
+    "name:en": "International Medical Centre",
+    "opening_hours": "24/7",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "16221",
+    "website": "https://www.imc.org.eg",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 108126059,
+  "timestamp": "2024-11-27T15:09:22Z",
+  "version": 19,
+  "changeset": 159664708,
+  "user": "salma_ayman",
+  "uid": 18031055,
+  "center": {
+    "lat": 30.0548130,
+    "lon": 31.3142765
+  },
+  "nodes": [
+    1241014649,
+    7221785333,
+    7221785332,
+    7191543270,
+    11343135983,
+    7221785331,
+    7221785334,
+    11379754831,
+    1241014640,
+    12379028994,
+    12379029049,
+    1241014638,
+    12361381761,
+    11377432922,
+    11377432919,
+    11377432923,
+    12369329987,
+    12369329986,
+    11379198694,
+    11379198699,
+    11379198698,
+    11379198701,
+    1241014646,
+    12369589706,
+    11379198858,
+    11377432965,
+    11377432966,
+    7221785319,
+    7221785322,
+    7221785323,
+    7191545589,
+    7221785324,
+    12373424251,
+    7221785326,
+    12373424253,
+    7221785327,
+    7221785325,
+    7221785328,
+    1241014653,
+    7221785320,
+    1241014634,
+    7221785330,
+    11379525805,
+    1241014644,
+    11377432962,
+    11379525807,
+    11379525810,
+    11379525811,
+    1241014649
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "barrier": "fence",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى جامعة الأزهر التخصصى",
+    "name:ar": "مستشفى جامعة الأزهر التخصصى",
+    "name:en": "Al-Azhar University Specialized Hospital",
+    "operator": "جامعة الأزهر"
+  }
+},
+{
+  "type": "way",
+  "id": 230770945,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 7,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "center": {
+    "lat": 30.0377848,
+    "lon": 31.3306065
+  },
+  "nodes": [
+    2392226674,
+    7199377621,
+    2392226665,
+    2392226660,
+    7199377622,
+    3731704505,
+    7199377626,
+    7199377625,
+    7199377624,
+    2392226674
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى الشرطة",
+    "name:ar": "مستشفى الشرطة",
+    "name:en": "Police Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 240709776,
+  "timestamp": "2022-12-28T23:09:13Z",
+  "version": 4,
+  "changeset": 130621699,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "center": {
+    "lat": 30.1145252,
+    "lon": 31.3328908
+  },
+  "nodes": [
+    2484177701,
+    2484177705,
+    2484177699,
+    2484177696,
+    2484177701
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى مصر الجديدة العسكرى",
+    "name:ar": "مستشفى مصر الجديدة العسكرى",
+    "name:en": "Masr El Gedida Military Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 355428539,
+  "timestamp": "2026-02-12T18:09:14Z",
+  "version": 5,
+  "changeset": 178470177,
+  "user": "Taya_S",
+  "uid": 15944521,
+  "center": {
+    "lat": 30.0399533,
+    "lon": 31.4677101
+  },
+  "nodes": [
+    3610418770,
+    3610418771,
+    3610418772,
+    3610418773,
+    3610418770
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "المنتجع الصحى للطب النفسى أ.د أحمد عكاشة",
+    "name:ar": "المنتجع الصحى للطب النفسى أ.د أحمد عكاشة",
+    "name:en": "Psychological Health Resort of Prof Dr Ahmed Okasha"
+  }
+},
+{
+  "type": "way",
+  "id": 376827235,
+  "timestamp": "2023-11-14T07:38:16Z",
+  "version": 6,
+  "changeset": 143998221,
+  "user": "user_5359",
+  "uid": 5359,
+  "center": {
+    "lat": 30.0958488,
+    "lon": 31.3311474
+  },
+  "nodes": [
+    3802101459,
+    3802101663,
+    3802101665,
+    3802101662,
+    3802101664,
+    3802101661,
+    3802089460,
+    3802101666,
+    3802101667,
+    3802089464,
+    3802089465,
+    3802101559,
+    3802089466,
+    3802089467,
+    3802101669,
+    3802089463,
+    3802101558,
+    3802101668,
+    3802089462,
+    3802089461,
+    3802101459
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Capital Hospital",
+    "name:en": "Capital Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 397057595,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 5,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "center": {
+    "lat": 30.0492931,
+    "lon": 31.3783536
+  },
+  "nodes": [
+    3998837857,
+    3998837858,
+    3998837859,
+    3998837860,
+    3998837857
+  ],
+  "tags": {
+    "addr:housenumber": "2",
+    "addr:street": "احمد الزمر",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "fixme": "please use ascii w/o blanks for tags: مواعيد العمل = 11.0 - 8.30 ص",
+    "name": "برج معمل الفا لاب الطبى",
+    "name:ar": "برج معمل الفا لاب الطبى",
+    "operator": "معمل الفا +اشعة ورنين مغناطيسى +عيادات لنخبة من الاساتذة والاستشاريين",
+    "phone": "012227449556",
+    "لحجز الزيارات المنزلية": "16191"
+  }
+},
+{
+  "type": "way",
+  "id": 455452669,
+  "timestamp": "2023-11-30T06:44:52Z",
+  "version": 9,
+  "changeset": 144612887,
+  "user": "Eslam_Elsayed",
+  "uid": 14014476,
+  "center": {
+    "lat": 30.0657092,
+    "lon": 31.3196199
+  },
+  "nodes": [
+    7207301155,
+    4518564198,
+    7207301154,
+    7207301156,
+    11366159881,
+    295566438,
+    11366159879,
+    11385027512,
+    11385027509,
+    11353524044,
+    11353524043,
+    2265604184,
+    1642458609,
+    11353524050,
+    11353524054,
+    11364333830,
+    7207301152,
+    11385027535,
+    11353524046,
+    7207301150,
+    7207301149,
+    11366159871,
+    11366159874,
+    8244647725,
+    8244647726,
+    11366159875,
+    11366159878,
+    11385027515,
+    11364333824,
+    11364333827,
+    8244647724,
+    7207301155
+  ],
+  "tags": {
+    "addr:city": "مدينة نصر",
+    "addr:street": "يوسف عباس",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى دار الفؤاد",
+    "name:ar": "مستشفى دار الفؤاد",
+    "name:en": "Dar Al Fouad Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 497855286,
+  "timestamp": "2026-09-19T18:08:51Z",
+  "version": 4,
+  "changeset": 189266183,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "center": {
+    "lat": 30.0495344,
+    "lon": 31.4963472
+  },
+  "nodes": [
+    4893587923,
+    4893587931,
+    4893587924,
+    4893836186,
+    4893587925,
+    4893836187,
+    4893836185,
+    4893587926,
+    4893587927,
+    4893587923
+  ],
+  "tags": {
+    "amenity": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 620531300,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "center": {
+    "lat": 30.0597191,
+    "lon": 31.3249588
+  },
+  "nodes": [
+    5862631272,
+    5862631273,
+    5862631274,
+    5862631275,
+    5862631276,
+    5862631277,
+    5862631278,
+    5862631279,
+    5862631272
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "مستشفى التأمين الصحى",
+    "name:ar": "مستشفى التأمين الصحى"
+  }
+},
+{
+  "type": "way",
+  "id": 699081142,
+  "timestamp": "2021-03-27T22:08:16Z",
+  "version": 3,
+  "changeset": 101855838,
+  "user": "fr girgis",
+  "uid": 12899166,
+  "center": {
+    "lat": 30.1043930,
+    "lon": 31.3153309
+  },
+  "nodes": [
+    6564730929,
+    6564730928,
+    6564730926,
+    6564730927,
+    6564730929
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "denomination": "coptic_orthodox",
+    "healthcare": "hospital",
+    "name": "مستشفى العذراء الخيرى",
+    "name:ar": "القديسة مريم",
+    "name:en": "Saint Mary Shrine Al-Zeitoun"
+  }
+},
+{
+  "type": "way",
+  "id": 769942974,
+  "timestamp": "2026-09-24T01:42:23Z",
+  "version": 5,
+  "changeset": 189474148,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "center": {
+    "lat": 30.0075900,
+    "lon": 31.4281577
+  },
+  "nodes": [
+    7187768589,
+    11486641987,
+    11486641989,
+    11537016771,
+    11537015668,
+    7187768588,
+    7187768587,
+    7187768586,
+    7187768585,
+    7187742584,
+    7187742583,
+    7187742582,
+    11486642030,
+    11486642038,
+    11486641988,
+    7187768589
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "hospital": "hospital",
+    "layer": "4",
+    "name": "Al Salam International Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 769970922,
+  "timestamp": "2023-12-13T09:54:17Z",
+  "version": 8,
+  "changeset": 145068339,
+  "user": "Princess_Aurora",
+  "uid": 9515514,
+  "center": {
+    "lat": 30.0931494,
+    "lon": 31.3297409
+  },
+  "nodes": [
+    7188022793,
+    11350845422,
+    11350845417,
+    11350845419,
+    11350845416,
+    11350845405,
+    11350845413,
+    9220916243,
+    9220916242,
+    11350845410,
+    7188022790,
+    7188022791,
+    7188022792,
+    7188022793
+  ],
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "مصر الجديده",
+    "addr:district:en": "Heliopolis",
+    "addr:housenumber": "39;41",
+    "addr:postcode": "11736",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع كيلوباترا",
+    "addr:street:en": "Cleopatra Street",
+    "addr:subdistrict": "الماظه",
+    "addr:subdistrict:en": "Almaza",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى كيلوباترا",
+    "name:ar": "مستشفى كيلوباترا",
+    "name:en": "Cleopatra Hospital",
+    "operator": "مستشفيات كليوباترا"
+  }
+},
+{
+  "type": "way",
+  "id": 769992225,
+  "timestamp": "2023-12-13T06:53:38Z",
+  "version": 10,
+  "changeset": 145062486,
+  "user": "mego_map",
+  "uid": 9516243,
+  "center": {
+    "lat": 30.1331622,
+    "lon": 31.3842683
+  },
+  "nodes": [
+    7188190533,
+    11327634650,
+    11327634648,
+    7188190532,
+    11327554525,
+    7188190531,
+    7188190530,
+    11327554524,
+    7188190529,
+    7188190528,
+    7188190527,
+    7188190526,
+    7188190525,
+    9895157430,
+    11327637785,
+    7188190524,
+    7188190523,
+    9895157429,
+    11327554512,
+    11328813072,
+    11327554516,
+    7188190533
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "internet_access": "wlan",
+    "name": "المستشفى السعودي الألماني",
+    "name:ar": "المستشفى السعودي الألماني",
+    "name:en": "Saudi German Hospital",
+    "website": "https://sghcairo.net"
+  }
+},
+{
+  "type": "way",
+  "id": 772332951,
+  "timestamp": "2021-11-18T14:24:04Z",
+  "version": 2,
+  "changeset": 113947050,
+  "user": "MWind_",
+  "uid": 10417379,
+  "center": {
+    "lat": 30.3011407,
+    "lon": 31.7584960
+  },
+  "nodes": [
+    7210716567,
+    7210716566,
+    7210716565,
+    7210716564,
+    7210716563,
+    7210716562,
+    7210716567
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى الغندور",
+    "name:ar": "مستشفى الغندور"
+  }
+},
+{
+  "type": "way",
+  "id": 772368672,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "center": {
+    "lat": 30.0793722,
+    "lon": 31.3747756
+  },
+  "nodes": [
+    7211048891,
+    7211048890,
+    7211048889,
+    7211048888,
+    7211048891
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "name": "المستشفي الوطني للعيون",
+    "name:ar": "المستشفي الوطني للعيون",
+    "name:en": "Al Watany Eye Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 773024488,
+  "timestamp": "2024-12-30T11:44:58Z",
+  "version": 8,
+  "changeset": 160788212,
+  "user": "Amany_Ahmed",
+  "uid": 15567201,
+  "center": {
+    "lat": 30.0176227,
+    "lon": 31.4345662
+  },
+  "nodes": [
+    7217573648,
+    7217573646,
+    7217573177,
+    11323345252,
+    7217573645,
+    7217573644,
+    7217573643,
+    7217573642,
+    7217573641,
+    11323345151,
+    11323345418,
+    7217573640,
+    11323345146,
+    11323345152,
+    8251772567,
+    7217573638,
+    7217573637,
+    7217573634,
+    7217573633,
+    7217573632,
+    7217573631,
+    7217573630,
+    7217573629,
+    7217573628,
+    11379526108,
+    11379526107,
+    11323345388,
+    11323345422,
+    7217573626,
+    11323345409,
+    6398028474,
+    11323345415,
+    7217573624,
+    11323345420,
+    11323345421,
+    7217573623,
+    7217573622,
+    7217573621,
+    11323345419,
+    7217573620,
+    7217573619,
+    7217573603,
+    7217573618,
+    7217573617,
+    8251772569,
+    8251772568,
+    7217573616,
+    7217573615,
+    7217573613,
+    7217573612,
+    7217573611,
+    7217579640,
+    7217573610,
+    12462881861,
+    7217573609,
+    7217573607,
+    11323345217,
+    7217573606,
+    7217573605,
+    8251772570,
+    11323345234,
+    7217573604,
+    7217573648
+  ],
+  "tags": {
+    "addr:city": "القاهرة الجديدة",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "المستشفى الجوى التخصصى",
+    "name:ar": "المستشفى الجوى التخصصى",
+    "name:en": "Air Force Specialised Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 773724802,
+  "timestamp": "2022-12-22T15:09:56Z",
+  "version": 3,
+  "changeset": 130380866,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "center": {
+    "lat": 30.0848153,
+    "lon": 31.3391776
+  },
+  "nodes": [
+    7221985648,
+    7221985647,
+    7221985646,
+    7221985645,
+    7221985644,
+    7221985643,
+    7221985642,
+    7221985641,
+    7221985640,
+    7221985637,
+    7221985639,
+    7221985638,
+    7221985648
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى فلسطين",
+    "name:ar": "مستشفى فلسطين",
+    "name:en": "Palestine Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 776123200,
+  "timestamp": "2021-08-20T08:06:33Z",
+  "version": 3,
+  "changeset": 109971848,
+  "user": "MWind_",
+  "uid": 10417379,
+  "center": {
+    "lat": 30.1003109,
+    "lon": 31.3726354
+  },
+  "nodes": [
+    7241406627,
+    7241406626,
+    7241406625,
+    7241406624,
+    7241406627
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى النزهة الدولي",
+    "name:ar": "مستشفى النزهة الدولي",
+    "name:en": "Al Nozha International"
+  }
+},
+{
+  "type": "way",
+  "id": 922977537,
+  "timestamp": "2021-03-27T22:05:24Z",
+  "version": 1,
+  "changeset": 101855766,
+  "user": "fr girgis",
+  "uid": 12899166,
+  "center": {
+    "lat": 30.1046301,
+    "lon": 31.3121743
+  },
+  "nodes": [
+    8567999878,
+    8567999879,
+    8567999880,
+    8567999881,
+    8567999878
+  ],
+  "tags": {
+    "addr:postcode": "11734",
+    "addr:street": "شارع الشهيد احمد المنسى",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "مستشفى الاقباط"
+  }
+},
+{
+  "type": "way",
+  "id": 923552420,
+  "timestamp": "2021-03-29T21:51:00Z",
+  "version": 1,
+  "changeset": 101941878,
+  "user": "fr girgis",
+  "uid": 12899166,
+  "center": {
+    "lat": 30.0874514,
+    "lon": 31.3137281
+  },
+  "nodes": [
+    8573034651,
+    8573034652,
+    8573034653,
+    8573034654,
+    8573034651
+  ],
+  "tags": {
+    "addr:city": "cairo",
+    "addr:housenumber": "4",
+    "addr:postcode": "11774",
+    "addr:street": "شارع الادريسي",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "برج مينا الطبى"
+  }
+},
+{
+  "type": "way",
+  "id": 984855104,
+  "timestamp": "2022-12-19T08:01:46Z",
+  "version": 3,
+  "changeset": 130236533,
+  "user": "miroslavuzice87",
+  "uid": 4611642,
+  "center": {
+    "lat": 30.0641300,
+    "lon": 31.3317353
+  },
+  "nodes": [
+    6570089601,
+    9105172021,
+    9105172022,
+    9105172023,
+    6570089601
+  ],
+  "tags": {
+    "addr:city": "Cairo",
+    "addr:country": "EG",
+    "addr:district": "اول مدينة نصر",
+    "addr:district:en": "First Nasr City",
+    "addr:housenumber": "16",
+    "addr:postcode": "11765",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع تحسين فرغلي",
+    "addr:street:en": "Tahseen Farghali Street",
+    "addr:subdistrict": "منطقة 1",
+    "addr:subdistrict:en": "Area 1",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "شركة تطبيق حكيمة لخدمات التمريض المنزلي",
+    "operator": "شركة تطبيق حكيمة لخدمات التمريض المنزلي",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1004010472,
+  "timestamp": "2021-11-18T14:24:04Z",
+  "version": 1,
+  "changeset": 113947050,
+  "user": "MWind_",
+  "uid": 10417379,
+  "center": {
+    "lat": 30.2868289,
+    "lon": 31.7358240
+  },
+  "nodes": [
+    6567292414,
+    2524392687,
+    9264121041,
+    6567292412,
+    9264121042,
+    6567292413,
+    6567292414
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "الهلال الاخضر",
+    "name:ar": "الهلال الاخضر"
+  }
+},
+{
+  "type": "way",
+  "id": 1127997657,
+  "timestamp": "2026-08-21T14:19:25Z",
+  "version": 2,
+  "changeset": 187799092,
+  "user": "OmarSherif",
+  "uid": 24440952,
+  "center": {
+    "lat": 30.0555565,
+    "lon": 31.3311529
+  },
+  "nodes": [
+    10312940290,
+    10312940291,
+    10312940292,
+    10312940293,
+    10312940294,
+    10312940295,
+    10312940296,
+    10312940297,
+    10312940298,
+    10312940299,
+    10312940300,
+    10312940301,
+    10312940290
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1217194799,
+  "timestamp": "2023-10-22T07:38:19Z",
+  "version": 3,
+  "changeset": 142955613,
+  "user": "mego_map",
+  "uid": 9516243,
+  "center": {
+    "lat": 30.0116550,
+    "lon": 31.3033070
+  },
+  "nodes": [
+    11278293269,
+    11278336407,
+    11278293270,
+    11278293271,
+    11278293272,
+    11278293269
+  ],
+  "tags": {
+    "addr:city": "Mokattam",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general;dentistry;ophthalmology;orthodontics;intensive;dermatology;physiatry",
+    "name": "9th Street Clinics",
+    "name:ar": "عيادات شارع 9",
+    "operator": "Al Ofok Hospital",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 1428551185,
+  "timestamp": "2025-09-10T12:23:38Z",
+  "version": 1,
+  "changeset": 171733363,
+  "user": "Omar Hassan 995",
+  "uid": 22711502,
+  "center": {
+    "lat": 30.0532517,
+    "lon": 31.3791995
+  },
+  "nodes": [
+    6341456686,
+    13133123434,
+    13133123435,
+    13133123436,
+    6341456686
+  ],
+  "tags": {
+    "addr:block": "بلوك 26",
+    "addr:block:en": "Block 26",
+    "addr:country": "EG",
+    "addr:district": "اول مدينة نصر",
+    "addr:district:en": "First Nasr City",
+    "addr:housenumber": "26",
+    "addr:postcode": "11528",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع محمد متولي الشعراوي",
+    "addr:street:en": "Mohamed Metwali Al Shaarawy Street",
+    "addr:subdistrict": "منطقة 10",
+    "addr:subdistrict:en": "Area 10",
+    "amenity": "hospital",
+    "fax": "+202-2357-5161",
+    "healthcare": "hospital",
+    "mobile": "+20120-4477-059;+20114-1664-095",
+    "name": "مستشفي الماسة",
+    "name:ar": "مستشفي الماسة",
+    "name:en": "Al MASSA hospital",
+    "opening_hours": "24/7",
+    "phone": "+202-2357-5162;+202-2357-5163"
+  }
+},
+{
+  "type": "way",
+  "id": 1458329371,
+  "timestamp": "2026-09-28T04:13:41Z",
+  "version": 8,
+  "changeset": 189658013,
+  "user": "_John_Doe_",
+  "uid": 23550737,
+  "center": {
+    "lat": 30.0604549,
+    "lon": 31.4685970
+  },
+  "nodes": [
+    13374503320,
+    13374503321,
+    13374503322,
+    13374503323,
+    13374503320
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "الطب_النفسي;علاج_الإدمان",
+    "name": "مركز : علاج إدمان و طب نفسي"
+  }
+},
+{
+  "type": "way",
+  "id": 1559340217,
+  "timestamp": "2026-09-19T14:04:13Z",
+  "version": 2,
+  "changeset": 189254970,
+  "user": "sky scanner0",
+  "uid": 23194590,
+  "center": {
+    "lat": 30.1421932,
+    "lon": 31.3372480
+  },
+  "nodes": [
+    14185173959,
+    14185173960,
+    14185173961,
+    14185173962,
+    14185173963,
+    14185173964,
+    14185173959
+  ],
+  "tags": {
+    "addr:city": "Cairo",
+    "addr:street": "محور المرج",
+    "amenity": "hospital",
+    "contact:facebook": "https://www.facebook.com/p/61550351860574",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "emergency",
+    "name": "مستشفى جراحات اليوم الواحد",
+    "name:arz": "مستشفى اليوم الواحد المرج",
+    "name:en": "One Day Surgeries Hospital Al Marg Branch",
+    "operator": "Ministry of Health and Population",
+    "operator:type": "public",
+    "phone": "+20224398782",
+    "website": "https://www.smc.gov.eg"
+  }
+},
+{
+  "type": "way",
+  "id": 1563238673,
+  "timestamp": "2026-09-28T18:26:32Z",
+  "version": 1,
+  "changeset": 189693074,
+  "user": "sky scanner0",
+  "uid": 23194590,
+  "center": {
+    "lat": 30.0873162,
+    "lon": 31.3666513
+  },
+  "nodes": [
+    14228466250,
+    14228466251,
+    14228466252,
+    14228466253,
+    14228466250
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "contact:facebook": "https://www.facebook.com/zayedcentre/",
+    "healthcare": "hospital",
+    "mobile": "+201002198575",
+    "name": "مركز النسور لذوي الهمم ( زايد الطبي)",
+    "name:ar": "مركز النسور لذوى الهمم",
+    "name:en": "Eagles Medical Center for Disabled People",
+    "operator": "Egyptian Armed Forces",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1563588275,
+  "timestamp": "2026-09-29T16:21:01Z",
+  "version": 1,
+  "changeset": 189737001,
+  "user": "sky scanner0",
+  "uid": 23194590,
+  "center": {
+    "lat": 30.1324594,
+    "lon": 31.3556827
+  },
+  "nodes": [
+    14232244665,
+    14232244666,
+    14232244667,
+    14232244668,
+    14232244669,
+    14232244670,
+    14232244665
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى عين شمس العام",
+    "name:ar": "مستشفى عين شمس العام",
+    "name:en": "Ain Shams Public Hospital",
+    "operator": "Ministry Of Health And Population - وزارة الصحة والسكان",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1582467881,
+  "timestamp": "2026-11-20T19:12:43Z",
+  "version": 1,
+  "changeset": 192241389,
+  "user": "الوعي الجديد",
+  "uid": 23996677,
+  "center": {
+    "lat": 30.0523966,
+    "lon": 31.4864566
+  },
+  "nodes": [
+    14400292577,
+    14400292578,
+    14400292579,
+    14400292580,
+    14400292581,
+    14400292582,
+    14400292583,
+    14400292584,
+    14400292585,
+    14400292586,
+    14400292587,
+    14400292588,
+    14400292577
+  ],
+  "tags": {
+    "amenity": "clinic",
+    "building": "hospital",
+    "healthcare": "clinic",
+    "name": "Pukka Medical Center",
+    "phone": "01000027982"
+  }
+},
+{
+  "type": "relation",
+  "id": 10719660,
+  "timestamp": "2022-12-22T18:50:48Z",
+  "version": 2,
+  "changeset": 130388451,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "center": {
+    "lat": 30.1063110,
+    "lon": 31.3371579
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 773098727,
+      "role": "inner"
+    },
+    {
+      "type": "way",
+      "ref": 773098726,
+      "role": "inner"
+    },
+    {
+      "type": "way",
+      "ref": 773098725,
+      "role": "outer"
+    }
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 11767275,
+  "timestamp": "2020-10-18T10:51:46Z",
+  "version": 1,
+  "changeset": 92653085,
+  "user": "kaemo42",
+  "uid": 10127966,
+  "center": {
+    "lat": 30.0834404,
+    "lon": 31.6373598
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 536498743,
+      "role": "outer"
+    },
+    {
+      "type": "way",
+      "ref": 860327877,
+      "role": "inner"
+    }
+  ],
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 18411652,
+  "timestamp": "2024-12-12T12:48:33Z",
+  "version": 1,
+  "changeset": 160206769,
+  "user": "Aya Samir",
+  "uid": 15567285,
+  "center": {
+    "lat": 30.0012728,
+    "lon": 31.5323828
+  },
+  "members": [
+    {
+      "type": "way",
+      "ref": 1342099098,
+      "role": "inner"
+    },
+    {
+      "type": "way",
+      "ref": 1342099100,
+      "role": "inner"
+    },
+    {
+      "type": "way",
+      "ref": 1342099101,
+      "role": "inner"
+    },
+    {
+      "type": "way",
+      "ref": 1342099099,
+      "role": "inner"
+    },
+    {
+      "type": "way",
+      "ref": 1300979799,
+      "role": "outer"
+    }
+  ],
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Eterna Medical Park",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}
