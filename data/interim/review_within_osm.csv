@@ -1,0 +1,58 @@
+﻿stage,record_a,name_a,record_b,name_b,score,method,distance_m,reason,decision,decided_by
+within_osm,osm:node/14129219908,عيادات الهدى التخصصية جراحة عامة,osm:node/14134429614,عيادات بيت الحكمة التخصصية تحاليل طبية و اشعة,85.7,same_script,142,similar_name_nearby,pending,rule
+within_osm,osm:node/14134444068,DentaLight,osm:node/14134882566,دكتور احمد عبده الازهري جراحة اطفال,80.0,arabic_vs_latin,16,similar_name_nearby,pending,rule
+within_osm,osm:node/14134444068,DentaLight,osm:node/14134945439,دكتور عز الدين الورواري نساء وتوليد,76.9,arabic_vs_latin,22,similar_name_nearby,pending,rule
+within_osm,osm:node/14134444068,DentaLight,osm:node/14203248936,دكتورة الاء اسنان,78.3,same_script,6,similar_name_nearby,pending,rule
+within_osm,osm:node/14134696142,Natural Beauty,osm:node/14165082895,مستشفى ناصر التخصصي للولادة والجراحة,80.0,same_script,186,similar_name_nearby,pending,rule
+within_osm,osm:node/14134716823,دكتورة اية اسنان,osm:node/14203248936,دكتورة الاء اسنان,87.5,same_script,4,similar_name_nearby,pending,rule
+within_osm,osm:node/14164721092,مركز الرحمن الطبي الخيري,osm:node/14164737552,مركز الرحمن اشعة,71.4,arabic_vs_latin,16,duplicate_same_phone,accept,rule
+within_osm,osm:node/14170886724,دكتور محمود سعد الروبي تركيبات اسنان,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,79.2,same_script,110,similar_name_nearby,pending,rule
+within_osm,osm:node/14203043845,دكتور عمر عبد العزيز تقويم اسنان,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,49.0,same_script,4,duplicate_same_phone,accept,rule
+within_osm,osm:node/14203043845,دكتور عمر عبد العزيز تقويم اسنان,osm:node/14203094711,دكتورة شيماء صلاح اسنان,46.2,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,osm:node/14203094711,دكتورة شيماء صلاح اسنان,52.6,same_script,4,duplicate_same_phone,accept,rule
+within_osm,osm:node/14203059478,دكتور محمد بخيت تركيبات اسنان,osm:node/14205699030,مركز المروة تركيبات اسنان,79.2,same_script,112,similar_name_nearby,pending,rule
+within_osm,osm:node/14203094711,دكتورة شيماء صلاح اسنان,osm:node/14203248936,دكتورة الاء اسنان,75.0,same_script,9,similar_name_nearby,pending,rule
+within_osm,osm:node/14205609173,Mr. Tooth,osm:node/14205699030,مركز المروة تركيبات اسنان,85.7,same_script,22,similar_name_nearby,pending,rule
+within_osm,osm:node/14213763299,دكتور محمد عطا اسنان,osm:node/14324451828,دكتور محمد حاتم بيطري,83.3,same_script,92,similar_name_nearby,pending,rule
+within_osm,osm:node/14213763299,دكتور محمد عطا اسنان,osm:node/14324476410,All Pets,88.9,arabic_vs_latin,87,duplicate_similar_name_nearby,accept,rule
+within_osm,osm:node/14213785422,Shiny Smile,osm:node/14324451828,دكتور محمد حاتم بيطري,83.3,same_script,96,similar_name_nearby,pending,rule
+within_osm,osm:node/14213785422,Shiny Smile,osm:node/14324476410,All Pets,88.9,arabic_vs_latin,91,duplicate_similar_name_nearby,accept,rule
+within_osm,osm:node/14213789449,دكتور وليد مريود اسنان,osm:node/14322122233,دكتور والي اسنان,85.7,same_script,64,similar_name_nearby,pending,rule
+within_osm,osm:node/14230993689,دكتور محمود علام باطنة,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,82.4,arabic_vs_latin,88,similar_name_nearby,pending,rule
+within_osm,osm:node/14230993689,دكتور محمود علام باطنة,osm:node/14324476410,All Pets,82.4,arabic_vs_latin,86,similar_name_nearby,pending,rule
+within_osm,osm:node/14297884409,دكتور اسامة محمد اسنان,osm:node/14324476410,All Pets,80.0,arabic_vs_latin,181,similar_name_nearby,pending,rule
+within_osm,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,osm:node/14324451828,دكتور محمد حاتم بيطري,47.1,arabic_vs_latin,3,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,osm:node/14324468161,دكتورة ندى بيطري,46.7,same_script,3,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324423881,دكتور احمد عبد الحليم بيطري,osm:node/14324476563,دكتورة نسمة اكرم بيطري,52.6,arabic_vs_latin,5,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324451828,دكتور محمد حاتم بيطري,osm:node/14324468161,دكتورة ندى بيطري,58.3,same_script,4,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324451828,دكتور محمد حاتم بيطري,osm:node/14324476563,دكتورة نسمة اكرم بيطري,46.7,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14324468161,دكتورة ندى بيطري,osm:node/14324476563,دكتورة نسمة اكرم بيطري,73.7,same_script,4,duplicate_same_phone,accept,rule
+within_osm,osm:way/769964776,مستشفى السلام الدولى,osm:relation/19513748,مستشفى السلام;مستشفى السلام الدولى,86.4,same_script,31,similar_name_nearby,pending,rule
+within_osm,osm:node/3208430197,Finy hospital,osm:way/315327020,مستشفي فيني وحدة الغسيل الكلوي,88.9,same_script,7,duplicate_similar_name_nearby,accept,rule
+within_osm,osm:node/4548173996,مستشفي اطفال مصر- التأمين الصحي,osm:way/952653162,مستشفي اطفال مصر,80.0,same_script,158,similar_name_nearby,pending,rule
+within_osm,osm:node/12952190989,عيادة العلاج الطبيغى,osm:node/12952409493,عيادة العلاج الطبيعى,92.9,same_script,100,duplicate_similar_name_nearby,accept,rule
+within_osm,osm:node/14145126050,دكتور ابراهيم عبد العزيز ملش اورام,osm:node/14145145402,دكتور خالد عبد الحليم حفني جراحة اطفال,44.4,same_script,3,duplicate_same_phone,accept,rule
+within_osm,osm:node/14145175421,Marble Smile,osm:node/14145244653,All Smile,76.2,same_script,12,similar_name_nearby,pending,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,73.9,same_script,13,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,69.8,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,65.1,same_script,11,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,62.2,same_script,6,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,68.3,same_script,14,duplicate_same_phone,accept,rule
+within_osm,osm:node/14164743376,مركز نور الرحمن للولادة,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,68.2,same_script,6,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,68.1,same_script,6,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,68.1,same_script,11,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,69.4,same_script,10,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,62.2,same_script,8,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197819294,دكتور هاني السلاموني نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,70.8,same_script,10,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,68.2,same_script,11,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,69.6,same_script,5,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,85.7,same_script,10,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197848965,دكتور احمد السمين نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,75.6,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,65.2,same_script,14,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,66.7,same_script,7,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197854692,دكتور خالد الامير نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,71.1,same_script,5,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,68.2,same_script,15,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197876365,دكتور مصطفى العسيلي نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,89.4,same_script,10,duplicate_same_phone,accept,rule
+within_osm,osm:node/14197908625,دكتور حمدي احمد نساء وتوليد,osm:node/14197914500,دكتور مصطفى السمين نساء وتوليد,74.4,same_script,9,duplicate_same_phone,accept,rule
+within_osm,osm:way/28827053,مستشفي ابو الريش الجامعي للاطفال بالمنيرة,osm:way/52294846,أبو الريش للأطفال - الياباني,76.9,arabic_vs_latin,174,qualifier_words_differ,pending,rule
+within_osm,osm:node/5314820047,مجمع جمال الدين الافغاني,osm:node/9764636806,مستشفي جمال الدين الافغاني,88.4,same_script,31,duplicate_similar_name_nearby,accept,rule
