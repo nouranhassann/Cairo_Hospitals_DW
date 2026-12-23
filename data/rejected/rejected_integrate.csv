@@ -1,0 +1,87 @@
+﻿source,record_id,name,reject_reason,detail
+geonames,geonames:7929023,Mustashfá Sittat Uktūbar,merged_with_other_source,merged into osm:node/3214300154 (مستشفى 6 اكتوبر)
+geonames,geonames:7929135,Ma‘had al Qalb,merged_with_other_source,merged into osm:node/366500797 (معهد القلب)
+geonames,geonames:7912448,Mustashfá al Quwwāt al Jawwīyah,merged_with_other_source,merged into osm:node/411676470 (مستشفى القوات الجوية)
+geonames,geonames:7911464,Mustashfá al Qāhirah at Takhaşşuşī,merged_with_other_source,merged into osm:node/411895460 (مستشفي القاهرة التخصصى)
+geonames,geonames:7911638,Mustashfá Manshīyat al Bakrī al ‘Āmm,merged_with_other_source,merged into osm:node/4302150189 (مستشفى منشية البكرى العام)
+geonames,geonames:7914145,Mustashfá Ţalabat al Bu‘ūth,merged_with_other_source,merged into osm:node/662158924 (مستشفى طلبة البؤث)
+geonames,geonames:7922798,Mustashfá al Muqaţţam,merged_with_other_source,merged into osm:node/663080305 (مستشفى المقطم)
+geonames,geonames:7911628,Mustashfá Kūbrī al Qubbah al ‘Askarī,merged_with_other_source,merged into osm:node/665450260 (مستشفى كوبري القبة العسكري)
+geonames,geonames:8025201,Mustashfá Mişr liţ Ţayarān,merged_with_other_source,merged into osm:node/741702670 (مستشفى مصر للطيران)
+geonames,geonames:7928994,Mustashfá ar Ramad,merged_with_other_source,merged into osm:node/903481454 (مستشفى الرماد)
+geonames,geonames:7912258,Mustashfá ad Dimirdāsh,merged_with_other_source,merged into osm:relation/21888387 (مستشفى الدمرداش)
+geonames,geonames:7929030,Mustashfá ash Shabrāwīshī,merged_with_other_source,merged into osm:way/1121913268 (الشبراويشى)
+geonames,geonames:7921138,Mustashfá Ma‘had Nāşir,merged_with_other_source,merged into osm:way/169326443 (معهد ناصر)
+geonames,geonames:7924310,Mustashfá Umm al Mişrīyīn,merged_with_other_source,merged into osm:way/200440153 (مستشفى أم المصريين العام)
+geonames,geonames:8026212,Mustashfá Hiliyūbūlīs,merged_with_other_source,merged into osm:way/28661710 (مستشفى هليوبولس)
+geonames,geonames:7914705,Mustashfá Ghamrah al ‘Askarī,merged_with_other_source,merged into osm:way/28848108 (مستشفي غمرة العسكري ( الاسرائيلي سابقا) بالشرابية)
+geonames,geonames:7921909,Mustashfá Shubrā al ‘Āmm,merged_with_other_source,merged into osm:way/29419802 (مستشفى شبرة العام)
+geonames,geonames:7912267,Al Mustashfá al Yūnānī,merged_with_other_source,merged into osm:way/29990917 (المستشفى اليوناني)
+geonames,geonames:7912266,Al Mustashfá al Īţālī,merged_with_other_source,merged into osm:way/29990924 (المستشفى الإيطالي)
+geonames,geonames:7927187,Mustashfá Ḩummayāt Imbābah,merged_with_other_source,merged into osm:way/30065029 (مستشفى الهميات)
+geonames,geonames:7929041,Mustashfá ash Shurţah,merged_with_other_source,merged into osm:way/414001473 (مستشفى الشرطة)
+geonames,geonames:8018152,Mustashfá Aḩmad Jalāl al ‘Askarī,merged_with_other_source,merged into osm:way/47975460 (مستشفى أحمد جلال العسكرى)
+geonames,geonames:7929040,Mustashfá al ‘Ajūzah,merged_with_other_source,merged into osm:way/48980479 (مستشفى العجوزة)
+geonames,geonames:7911493,Mustashfá at Ta’mīn aş Şiḩḩī,merged_with_other_source,merged into osm:way/620531300 (مستشفى التأمين الصحى)
+geonames,geonames:7929129,Mustashfá ash Sharq,merged_with_other_source,merged into osm:way/769927141 (مستشفى الشروق)
+geonames,geonames:8025193,Mustashfá Kliyūbātrā,merged_with_other_source,merged into osm:way/769970922 (مستشفى كيلوباترا)
+geonames,geonames:7929033,Mustashfá Mişr ad Dawlī,merged_with_other_source,merged into osm:way/769990230 (مستشفي مصر الدولي)
+geonames,geonames:8025049,Mustashfá Filasţīn,merged_with_other_source,merged into osm:way/773724802 (مستشفى فلسطين)
+geonames,geonames:7921922,Al Mustashfá al Qibţī,merged_with_other_source,merged into osm:way/774871347 (المستشفى القبطي)
+geonames,geonames:7912259,Mustashfá Dār ash Shifā’,merged_with_other_source,merged into osm:way/952642438 (مستشفي دار الشفا)
+geonames,geonames:7922219,Mustashfá al Hilāl al Aḩmar,merged_with_other_source,merged into osm:way/97199911 (الهلال الاحمر المصرى)
+geonames,geonames:7911792,Mustashfá Wādī an Nīl,merged_with_other_source,merged into osm:way/97716314 (مُستشفى وادي النيل)
+wikipedia,wikipedia:002,Abdel Kader Fahmy Hospital,merged_with_other_source,merged into osm:node/12895489801 (مستشفى عبدالقادر فهمي)
+wikipedia,wikipedia:261,Rehab,merged_with_other_source,merged into osm:node/4615939994 (Medical Center Al-Rehab)
+wikipedia,wikipedia:199,Clear Vision Laser Center,merged_with_other_source,merged into osm:node/5032097923 (clean vision laser centre)
+wikipedia,wikipedia:043,El Merghany Hospital,merged_with_other_source,merged into osm:node/678457937 (مستشفى الميرغنى)
+wikipedia,wikipedia:030,Demerdash Hospital,merged_with_other_source,merged into osm:relation/21888387 (مستشفى الدمرداش)
+wikipedia,wikipedia:070,New Cairo Hospital,merged_with_other_source,merged into osm:way/1230107731 (مستشفى القاهرة الجديدة)
+wikipedia,wikipedia:082,Zohairy Hospital,merged_with_other_source,merged into osm:way/53330987 (مستشفى الزهيرى)
+wikipedia,wikipedia:024,Dar el Hekma Hospital,merged_with_other_source,merged into osm:way/59622137 (مستشفي دار الحكمة)
+wikipedia,wikipedia:197,International Eye Hospital,merged_with_other_source,merged into osm:way/768007963 (العيون الدولي)
+wikipedia,wikipedia:007,Al Salam Hospital,merged_with_other_source,merged into osm:way/769928693 (مستشفى السلام)
+wikipedia,wikipedia:013,Arab Contractors Medical Center,merged_with_other_source,merged into osm:way/769939477 (المركز الطبى المقاولون العرب)
+wikipedia,wikipedia:071,Nile Badrawi Hospital,merged_with_other_source,merged into osm:way/769964777 (مستشفى النيل بدراوى)
+wikipedia,wikipedia:049,El Safa Hospital,merged_with_other_source,merged into osm:way/769986409 (مستشفى الصفا)
+wikipedia,wikipedia:078,Sheikh Zayed specialized Hospital,merged_with_other_source,merged into osm:way/771243782 (مستشفى الشيخ زايد التخصصي)
+wikipedia,wikipedia:080,Watany Eye Hospitals,merged_with_other_source,merged into osm:way/772368672 (المستشفي الوطني للعيون)
+wikipedia,wikipedia:213,Palestine Hospital,merged_with_other_source,merged into osm:way/773724802 (مستشفى فلسطين)
+wikipedia,wikipedia:022,Coptic Hospital,merged_with_other_source,merged into osm:way/774871347 (المستشفى القبطي)
+wikipedia,wikipedia:029,Dar El Shefa Hospital,merged_with_other_source,merged into osm:way/952642438 (مستشفي دار الشفا)
+wikipedia,wikipedia:073,Red Crescent,merged_with_other_source,merged into osm:way/97199911 (الهلال الاحمر المصرى)
+wikipedia,wikipedia:279,Egypt International Center,merged_with_other_source,merged into osm:way/97252486 (المركز الطبى العالمى)
+wikipedia,wikipedia:042,El Madina Hospital,merged_with_other_source,merged into geonames:7929155 (Mustashfá al Madīnah)
+wikipedia,wikipedia:196,Helal Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:202,Dar el Oyoun Eye Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:204,Maghrabi Eye Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:206,National Institute for Eye Diseases and Surgery,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:207,Suzan Mubarak Center for Eye Tumor,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:210,Sharkia Eye Center,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:216,Al-Mataryia Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:218,Dar Al Fouad Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:223,Mehalla Cardiac Center,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:227,Cardioscan,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:230,Elborg Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:236,El Salam Hospital (kidney center),city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:237,Kidney stones disintegration centers - ElKatteb Center,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:238,The National Institute for kidney,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:239,The National Institute for Liver Diseases (Menofya),city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:240,International Center for Digestive System Diseases,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:241,Theodor Bilharz Research Institute,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:245,Abu El Reish Pediatrics Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:249,Behman Psychiatric Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:256,Psychological Medicine Hospital - Dr. Adel Sadek,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:257,Dr.Omar Shaheen Psychiatric Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:259,Al Mokkatum Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:260,Abu el-Azayem Psychiatric Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:262,Dr. Gamal Aboul Azayem Psychiatric Hospitals,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:263,Sleep Care Clinic,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:264,Al Mashfa Psychiatric Hospital and Resort,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:265,Agiad Psychiatric Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:268,Psychometrics - Behman Psychiatric Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:271,Al Mokkatum Psychiatric Hospital,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:276,Alfacure Oncology Center,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:278,Syzium Center Kasser el Eini,city_unknown_and_unmatched,no city on the page and no match on the map
+wikipedia,wikipedia:281,57357 Children's Cancer Hospital Foundation,city_unknown_and_unmatched,no city on the page and no match on the map
