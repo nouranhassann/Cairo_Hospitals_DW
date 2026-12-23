@@ -1,0 +1,31 @@
+specialty_code,label_en,label_ar,keywords_en,keywords_ar
+allergy_immunology,Allergy & Immunology,حساسية ومناعة,allergy|allergology|immunology,حساسيه|مناعه
+anaesthesia_icu,Anaesthesia & Intensive Care,تخدير وعناية مركزة,anaesthetics|anesthesia|anaesthesia|intensive|intensive care|critical care|icu,تخدير|عنايه مركزه|رعايه مركزه
+cardiology,Cardiology,قلب وأوعية,cardiology|cardiac|cardiothoracic surgery|cardiovascular|heart|vascular surgery,قلب|اوعيه دمويه
+chest,Chest & Respiratory,صدر,pulmonology|respiratory|chest|pneumology,صدر|صدريه|جهاز تنفسي
+dentistry,Dentistry,أسنان,dentistry|dental|dentist|dental oral maxillo facial surgery|orthodontics|teeth,اسنان
+dermatology,Dermatology,جلدية,dermatology|dermatological|dermatovenereology|venereology|skin,جلديه|جلد|امراض جلديه
+diagnostic_lab,Laboratory,تحاليل ومعامل,laboratory|lab|labs|pathology|biology|clinical pathology,تحاليل|معمل|معامل
+emergency,Emergency,طوارئ,emergency|accident and emergency|trauma|accidents|ambulance,طواري|حوادث|استقبال
+endocrinology,Endocrinology & Diabetes,غدد وسكر,endocrinology|diabetes|diabetology|endocrine,غدد|سكر|سكري
+ent,Ear Nose & Throat,أنف وأذن وحنجرة,ent|ear nose throat|ear nose and throat|otolaryngology,انف واذن|انف واذن وحنجره|حنجره
+fertility,Fertility & IVF,خصوبة وأطفال أنابيب,fertility|ivf|icsi|infertility|reproductive medicine|assisted reproduction,عقم|خصوبه|حقن مجهري|اطفال انابيب
+gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,gastroenterology|gastro|gastro hepatic|hepatic|hepatology|liver|digestive|endoscopy,كبد|جهاز هضمي|مناظير
+general_medicine,General Medicine,باطنة وممارسة عامة,general|general practice|general medicine|internal|internal medicine|family medicine|family doctor,باطنه|طب اسره|طب الاسره|ممارسه عامه
+general_surgery,General Surgery,جراحة عامة,surgery|surgical|surgi|general surgery|surgeries,جراحه|جراحات|جراحه عامه
+infectious_fever,Fevers & Infectious Diseases,حميات,fever|fevers|infectious diseases|tropical|tropical medicine|homeyat,حميات|امراض معديه
+nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,nephrology|kidney|renal|dialysis,كلي|غسيل كلوي
+neurology,Neurology & Neurosurgery,مخ وأعصاب,neurology|neurosurgery|neuro|neuromotor|neuropsychiatry|brain|stroke,مخ واعصاب|مخ|اعصاب
+nutrition,Nutrition,تغذية وسمنة,nutrition|dietetics|dietitian|obesity|bariatric,تغذيه|سمنه|نحافه
+obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,gynaecology|gynecology|obstetrics|maternity|women|women's health|womens health|gynaecology and obstetrics,نساء|توليد|ولاده|نسا
+oncology,Oncology,أورام,oncology|cancer|tumor|tumour|radiotherapy,اورام|سرطان
+ophthalmology,Ophthalmology,عيون,ophthalmology|eye|eyes|vision|ophthalmic|oyoun|lasik,عيون|رمد|رمدي|ليزك
+orthopaedics,Orthopaedics,عظام,orthopaedics|orthopedics|orthopaedic|orthopedic|bone|bones|spine|trauma and orthopaedics,عظام|عمود فقري
+paediatrics,Paediatrics,أطفال,paediatrics|pediatrics|pediatric|paediatric|children|childrens|child|kids|neonatology|nicu,اطفال|حديثي ولاده|مبتسرين
+physiotherapy_rehab,Physiotherapy & Rehabilitation,علاج طبيعي وتأهيل,physiotherapy|physical therapy|rehabilitation|physiatry|kinesitherapy,علاج طبيعي|تاهيل
+plastic_surgery,Plastic Surgery & Cosmetics,تجميل,plastic surgery|cosmetic|aesthetic|aesthetics|laser hair,تجميل
+psychiatry,Psychiatry & Addiction,نفسية وإدمان,psychiatry|psychiatric|mental health|psychology|addiction|addiction medicine|child psychiatry,نفسيه|نفسي|ادمان|صحه نفسيه
+radiology,Radiology,أشعة,radiology|diagnostic radiology|imaging|scan|x-ray|nuclear medicine,اشعه
+rheumatology,Rheumatology,روماتيزم,rheumatology,روماتيزم
+urology,Urology & Andrology,مسالك بولية,urology|andrology|urinary,مسالك|مسالك بوليه|ذكوره
+haematology,Haematology & Blood Bank,أمراض دم,haematology|hematology|blood bank|blood,امراض دم|بنك دم|نزيف
