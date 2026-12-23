@@ -1,0 +1,1291 @@
+{
+ "version": 0.6,
+ "elements": [
+  {
+   "type": "node",
+   "id": 900089,
+   "timestamp": "2019-09-19T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز زمرد الطبي النزهة",
+    "name:en": "Zomorod Medical Center El Nozha",
+    "phone": "02-20000089",
+    "healthcare:speciality": "internal;dermatology"
+   },
+   "lat": 30.10811612712965,
+   "lon": 31.35612155403954
+  },
+  {
+   "type": "way",
+   "id": 900090,
+   "timestamp": "2020-01-10T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى واحة للعيون البساتين",
+    "website": "https://facility90.example",
+    "check_date": "15/03/2024"
+   },
+   "center": {
+    "lat": 29.98997953987494,
+    "lon": 31.26727659543194
+   }
+  },
+  {
+   "type": "node",
+   "id": 900091,
+   "timestamp": "2021-02-11T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى شعاع التخصصي مدينة بدر",
+    "name:en": "Shoaa Specialized Hospital Badr City",
+    "phone": "20000091",
+    "healthcare:speciality": "general;surgery;cardiology"
+   },
+   "lat": 30.13741596327232,
+   "lon": 31.721697904488824
+  },
+  {
+   "type": "node",
+   "id": 900092,
+   "timestamp": "2022-03-12T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Karnak Hospital Gabal Akhdar",
+    "phone": "0020220000092",
+    "addr:suburb": "الجبل الأخضر"
+   },
+   "lat": 30.05800529569103,
+   "lon": 31.31278760025349
+  },
+  {
+   "type": "way",
+   "id": 900093,
+   "timestamp": "2023-04-13T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى بستان للأطفال السيدة زينب Bostan Children Hospital Sayeda Zeinab",
+    "healthcare:speciality": "paediatrics"
+   },
+   "center": {
+    "lat": 30.02503689340224,
+    "lon": 31.24934742019423
+   }
+  },
+  {
+   "type": "node",
+   "id": 900094,
+   "timestamp": "2024-05-14T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز ربوة للكلى مدينة 15 مايو",
+    "name:en": "Rabwa Kidney Center 15th of May City",
+    "contact:phone": "02 20000094 / 19904"
+   },
+   "lat": 29.86049920800285,
+   "lon": 31.388181263996923
+  },
+  {
+   "type": "node",
+   "id": 900095,
+   "timestamp": "2025-06-15T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة سندس للأسنان الدقي",
+    "phone": "02-20000",
+    "healthcare:speciality": "dentist"
+   },
+   "lat": 30.042174832466973,
+   "lon": 31.20500558090275
+  },
+  {
+   "type": "way",
+   "id": 900096,
+   "timestamp": "2018-07-16T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز صفصاف الطبي مصر القديمة",
+    "name:en": "Safsaf Medical Center Old Cairo",
+    "addr:suburb": "Old Cairo",
+    "website": "https://facility96.example"
+   },
+   "center": {
+    "lat": 29.998880017600737,
+    "lon": 31.235331578226983
+   }
+  },
+  {
+   "type": "node",
+   "id": 900097,
+   "timestamp": "2019-08-17T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Sanabel Eye Hospital Hawamdeya",
+    "phone": "02-20000097",
+    "healthcare:speciality": "ophthalmology"
+   },
+   "lat": 29.893994215690274,
+   "lon": 31.24816434026568
+  },
+  {
+   "type": "node",
+   "id": 900098,
+   "timestamp": "2020-09-18T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى ريحان التخصصي بولاق Rayhan Specialized Hospital Bulaq",
+    "contact:phone": "(٠٢) ٢٠٠٠٠٠٩٨"
+   },
+   "lat": 30.06181260748645,
+   "lon": 31.226925581052797
+  },
+  {
+   "type": "way",
+   "id": 900099,
+   "timestamp": "2021-01-19T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى مرسى المهندسين",
+    "name:en": "Marsa Hospital Mohandessin",
+    "check_date": "last year"
+   },
+   "center": {
+    "lat": 30.056827063819114,
+    "lon": 31.19284432300362
+   }
+  },
+  {
+   "type": "node",
+   "id": 900100,
+   "timestamp": "2022-02-10T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى لوتس التخصصي عين شمس",
+    "phone": "0020220000100",
+    "addr:suburb": "عين شمس"
+   },
+   "lat": 30.12834567361537,
+   "lon": 31.3263730373604
+  },
+  {
+   "type": "node",
+   "id": 900101,
+   "timestamp": "2023-03-11T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى فنار المطرية",
+    "name:en": "Fanar Hospital Matariya",
+    "contact:phone": "0220000101; 01000000101"
+   },
+   "lat": 30.12035733479128,
+   "lon": 31.321241671408337
+  },
+  {
+   "type": "way",
+   "id": 900102,
+   "timestamp": "2024-04-12T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Handasa Children Hospital Bulaq",
+    "website": "https://facility102.example"
+   },
+   "center": {
+    "lat": 30.052224689396063,
+    "lon": 31.228051000496873
+   }
+  },
+  {
+   "type": "node",
+   "id": 900103,
+   "timestamp": "2025-05-13T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز ياسمين للكلى دار السلام Yasmin Kidney Center Dar El Salam",
+    "contact:phone": "02-20000",
+    "healthcare:speciality": "nephrology"
+   },
+   "lat": 29.97921285559578,
+   "lon": 31.238448467144796
+  },
+  {
+   "type": "node",
+   "id": 900104,
+   "timestamp": "2018-06-14T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة كوكب للأسنان حلوان",
+    "name:en": "Kawkab Dental Clinic Helwan",
+    "contact:phone": "+20 2 20000104",
+    "addr:suburb": "Helwan"
+   },
+   "lat": 29.843672432129036,
+   "lon": 31.32792615583989
+  },
+  {
+   "type": "way",
+   "id": 900105,
+   "timestamp": "2019-07-15T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز بنفسج الطبي مدينتي",
+    "healthcare:speciality": "internal;dermatology"
+   },
+   "center": {
+    "lat": 30.107212684781512,
+    "lon": 31.64216331385769
+   }
+  },
+  {
+   "type": "node",
+   "id": 900106,
+   "timestamp": "2020-08-16T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى مرجان للعيون الخليفة",
+    "name:en": "Marjan Eye Hospital El Khalifa",
+    "phone": "(٠٢) ٢٠٠٠٠١٠٦"
+   },
+   "lat": 30.020842444643446,
+   "lon": 31.256156147020572
+  },
+  {
+   "type": "node",
+   "id": 900107,
+   "timestamp": "2021-09-17T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Nesma Specialized Hospital Zawya El Hamra",
+    "phone": "20000107",
+    "healthcare:speciality": "general;surgery;cardiology"
+   },
+   "lat": 30.102741093881168,
+   "lon": 31.27134095361363
+  },
+  {
+   "type": "way",
+   "id": 900108,
+   "timestamp": "2022-01-18T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى مرجانة مدينة نصر Morgana Hospital Nasr City",
+    "addr:suburb": "مدينة نصر",
+    "website": "https://facility108.example",
+    "check_date": "2025-04-25"
+   },
+   "center": {
+    "lat": 30.056892789347216,
+    "lon": 31.3430607874205
+   }
+  },
+  {
+   "type": "node",
+   "id": 900109,
+   "timestamp": "2023-02-19T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى زمرد للأطفال المطرية",
+    "name:en": "Zomorod Children Hospital Matariya",
+    "phone": "0220000109; 01000000109",
+    "healthcare:speciality": "paediatrics"
+   },
+   "lat": 30.126734850529065,
+   "lon": 31.31198595124676
+  },
+  {
+   "type": "node",
+   "id": 900110,
+   "timestamp": "2024-03-10T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز واحة للكلى مدينة السلام",
+    "phone": "02 20000110 / 19920"
+   },
+   "lat": 30.16742661796225,
+   "lon": 31.404419101497595
+  },
+  {
+   "type": "way",
+   "id": 900111,
+   "timestamp": "2025-04-11T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة شعاع للأسنان مصر القديمة",
+    "name:en": "Shoaa Dental Clinic Old Cairo",
+    "healthcare:speciality": "dentist"
+   },
+   "center": {
+    "lat": 30.00774858333516,
+    "lon": 31.23022276051716
+   }
+  },
+  {
+   "type": "node",
+   "id": 900112,
+   "timestamp": "2018-05-12T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Karnak Medical Center Mohandessin",
+    "contact:phone": "+20 2 20000112",
+    "addr:suburb": "Mohandessin"
+   },
+   "lat": 30.061207294799996,
+   "lon": 31.204371253034953
+  },
+  {
+   "type": "node",
+   "id": 900113,
+   "timestamp": "2019-06-13T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى بستان للعيون الزيتون Bostan Eye Hospital Zeitoun",
+    "contact:phone": "02-20000113",
+    "healthcare:speciality": "ophthalmology"
+   },
+   "lat": 30.1055092324203,
+   "lon": 31.302690246998043
+  },
+  {
+   "type": "way",
+   "id": 900114,
+   "timestamp": "2020-07-14T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى ربوة التخصصي التبين",
+    "name:en": "Rabwa Specialized Hospital Tebbin",
+    "website": "https://facility114.example"
+   },
+   "center": {
+    "lat": 29.788231195720922,
+    "lon": 31.307708601142373
+   }
+  },
+  {
+   "type": "node",
+   "id": 900115,
+   "timestamp": "2021-08-15T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى سندس الزيتون",
+    "contact:phone": "20000115"
+   },
+   "lat": 30.103654992419916,
+   "lon": 31.317373771257728
+  },
+  {
+   "type": "node",
+   "id": 900116,
+   "timestamp": "2022-09-16T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى صفصاف للأطفال التبين",
+    "name:en": "Safsaf Children Hospital Tebbin",
+    "contact:phone": "0020220000116",
+    "addr:suburb": "التبين"
+   },
+   "lat": 29.787265843028152,
+   "lon": 31.29706523009999
+  },
+  {
+   "type": "way",
+   "id": 900117,
+   "timestamp": "2023-01-17T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Sanabel Kidney Center Helwan",
+    "healthcare:speciality": "nephrology",
+    "check_date": "2024-13-40"
+   },
+   "center": {
+    "lat": 29.849322509533565,
+    "lon": 31.33677978150064
+   }
+  },
+  {
+   "type": "node",
+   "id": 900118,
+   "timestamp": "2024-02-18T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة ريحان للأسنان الشيخ زايد Rayhan Dental Clinic Sheikh Zayed City",
+    "phone": "02 20000118 / 19928"
+   },
+   "lat": 30.045350414401106,
+   "lon": 30.973082020593875
+  },
+  {
+   "type": "node",
+   "id": 900119,
+   "timestamp": "2025-03-19T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز مرسى الطبي إمبابة",
+    "name:en": "Marsa Medical Center Imbaba",
+    "phone": "02-20000",
+    "healthcare:speciality": "internal;dermatology"
+   },
+   "lat": 30.07954298079442,
+   "lon": 31.20204163790145
+  },
+  {
+   "type": "way",
+   "id": 900120,
+   "timestamp": "2018-04-10T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة لوتس للأسنان الهرم",
+    "addr:suburb": "Haram",
+    "website": "https://facility120.example"
+   },
+   "center": {
+    "lat": 29.99196427181023,
+    "lon": 31.15254876059026
+   }
+  },
+  {
+   "type": "node",
+   "id": 900121,
+   "timestamp": "2019-05-11T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز فنار الطبي مدينة بدر",
+    "name:en": "Fanar Medical Center Badr City",
+    "phone": "02-20000121",
+    "healthcare:speciality": "internal;dermatology"
+   },
+   "lat": 30.14667014237189,
+   "lon": 31.718568534843488
+  },
+  {
+   "type": "node",
+   "id": 900122,
+   "timestamp": "2020-06-12T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Handasa Eye Hospital Mokattam",
+    "contact:phone": "(٠٢) ٢٠٠٠٠١٢٢"
+   },
+   "lat": 30.020348933501992,
+   "lon": 31.300933193737983
+  },
+  {
+   "type": "way",
+   "id": 900123,
+   "timestamp": "2021-07-13T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى ياسمين التخصصي العباسية Yasmin Specialized Hospital Abbasia",
+    "healthcare:speciality": "general;surgery;cardiology"
+   },
+   "center": {
+    "lat": 30.071991805568533,
+    "lon": 31.287219091490535
+   }
+  },
+  {
+   "type": "node",
+   "id": 900124,
+   "timestamp": "2022-08-14T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى كوكب المطرية",
+    "name:en": "Kawkab Hospital Matariya",
+    "phone": "0020220000124",
+    "addr:suburb": "المطرية"
+   },
+   "lat": 30.124168633525418,
+   "lon": 31.309080470285515
+  },
+  {
+   "type": "node",
+   "id": 900125,
+   "timestamp": "2023-09-15T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى بنفسج للأطفال الجمالية",
+    "contact:phone": "0220000125; 01000000125",
+    "healthcare:speciality": "paediatrics"
+   },
+   "lat": 30.055413866923114,
+   "lon": 31.259490953786734
+  },
+  {
+   "type": "way",
+   "id": 900126,
+   "timestamp": "2024-01-16T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز مرجان للكلى باب الشعرية",
+    "name:en": "Marjan Kidney Center Bab El Sharia",
+    "website": "https://facility126.example",
+    "check_date": "15/03/2024"
+   },
+   "center": {
+    "lat": 30.060092478235177,
+    "lon": 31.25417451319554
+   }
+  },
+  {
+   "type": "node",
+   "id": 900127,
+   "timestamp": "2025-02-17T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "Nesma Dental Clinic Warraq",
+    "phone": "02-20000",
+    "healthcare:speciality": "dentist"
+   },
+   "lat": 30.111797215469828,
+   "lon": 31.20556275316828
+  },
+  {
+   "type": "node",
+   "id": 900128,
+   "timestamp": "2018-03-18T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز مرجانة الطبي حي الجيزة Morgana Medical Center Giza District",
+    "contact:phone": "+20 2 20000128",
+    "addr:suburb": "Giza District"
+   },
+   "lat": 30.011466235701818,
+   "lon": 31.202083109625747
+  },
+  {
+   "type": "way",
+   "id": 900129,
+   "timestamp": "2019-04-19T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى زمرد للعيون المرج",
+    "name:en": "Zomorod Eye Hospital El Marg",
+    "healthcare:speciality": "ophthalmology"
+   },
+   "center": {
+    "lat": 30.161667968863092,
+    "lon": 31.333348109357097
+   }
+  },
+  {
+   "type": "node",
+   "id": 900130,
+   "timestamp": "2020-05-10T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى واحة التخصصي السيدة زينب",
+    "contact:phone": "(٠٢) ٢٠٠٠٠١٣٠"
+   },
+   "lat": 30.025861434419642,
+   "lon": 31.23673287455642
+  },
+  {
+   "type": "node",
+   "id": 900131,
+   "timestamp": "2021-06-11T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى شعاع الزاوية الحمراء",
+    "name:en": "Shoaa Hospital Zawya El Hamra",
+    "contact:phone": "20000131"
+   },
+   "lat": 30.096966301481004,
+   "lon": 31.26578540940154
+  },
+  {
+   "type": "way",
+   "id": 900132,
+   "timestamp": "2022-07-12T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Karnak Children Hospital Tebbin",
+    "addr:suburb": "التبين",
+    "website": "https://facility132.example"
+   },
+   "center": {
+    "lat": 29.78475335900983,
+    "lon": 31.297689070742333
+   }
+  },
+  {
+   "type": "node",
+   "id": 900133,
+   "timestamp": "2023-08-13T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز بستان للكلى جاردن سيتي Bostan Kidney Center Garden City",
+    "phone": "0220000133; 01000000133",
+    "healthcare:speciality": "nephrology"
+   },
+   "lat": 30.03888712598007,
+   "lon": 31.23102417384357
+  },
+  {
+   "type": "node",
+   "id": 900134,
+   "timestamp": "2024-09-14T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة ربوة للأسنان المطرية",
+    "name:en": "Rabwa Dental Clinic Matariya",
+    "phone": "02 20000134 / 19944"
+   },
+   "lat": 30.117540828521165,
+   "lon": 31.308726626858025
+  },
+  {
+   "type": "way",
+   "id": 900135,
+   "timestamp": "2025-01-15T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز سندس الطبي العجوزة",
+    "healthcare:speciality": "internal;dermatology",
+    "check_date": "last year"
+   },
+   "center": {
+    "lat": 30.05268861799593,
+    "lon": 31.220853694330778
+   }
+  },
+  {
+   "type": "node",
+   "id": 900136,
+   "timestamp": "2018-02-16T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى صفصاف للعيون المقطم",
+    "name:en": "Safsaf Eye Hospital Mokattam",
+    "contact:phone": "+20 2 20000136",
+    "addr:suburb": "Mokattam"
+   },
+   "lat": 30.00758515630688,
+   "lon": 31.300685090073756
+  },
+  {
+   "type": "node",
+   "id": 900137,
+   "timestamp": "2019-03-17T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Sanabel Specialized Hospital Hadayek El Kobba",
+    "contact:phone": "02-20000137",
+    "healthcare:speciality": "general;surgery;cardiology"
+   },
+   "lat": 30.094273017407303,
+   "lon": 31.290323887565933
+  },
+  {
+   "type": "way",
+   "id": 900138,
+   "timestamp": "2020-04-18T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى ريحان روض الفرج Rayhan Hospital Rod El Farag",
+    "website": "https://facility138.example"
+   },
+   "center": {
+    "lat": 30.086388531191925,
+    "lon": 31.228359766414343
+   }
+  },
+  {
+   "type": "node",
+   "id": 900139,
+   "timestamp": "2021-05-19T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى مرسى للأطفال فيصل",
+    "name:en": "Marsa Children Hospital Faisal",
+    "phone": "20000139",
+    "healthcare:speciality": "paediatrics"
+   },
+   "lat": 30.014049451042055,
+   "lon": 31.175614295062633
+  },
+  {
+   "type": "node",
+   "id": 900140,
+   "timestamp": "2022-06-10T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى لوتس عين شمس",
+    "contact:phone": "0020220000140",
+    "addr:suburb": "عين شمس"
+   },
+   "lat": 30.121371060424313,
+   "lon": 31.336960552389478
+  },
+  {
+   "type": "way",
+   "id": 900141,
+   "timestamp": "2023-07-11T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى فنار للأطفال باب الشعرية",
+    "name:en": "Fanar Children Hospital Bab El Sharia",
+    "healthcare:speciality": "paediatrics"
+   },
+   "center": {
+    "lat": 30.05178000230335,
+    "lon": 31.258510480183983
+   }
+  },
+  {
+   "type": "node",
+   "id": 900142,
+   "timestamp": "2024-08-12T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Handasa Kidney Center El Marg",
+    "contact:phone": "02 20000142 / 19952"
+   },
+   "lat": 30.151628554758112,
+   "lon": 31.337992591449318
+  },
+  {
+   "type": "node",
+   "id": 900143,
+   "timestamp": "2025-09-13T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة ياسمين للأسنان المطرية Yasmin Dental Clinic Matariya",
+    "contact:phone": "02-20000",
+    "healthcare:speciality": "dentist"
+   },
+   "lat": 30.128565936893157,
+   "lon": 31.314818603743184
+  },
+  {
+   "type": "way",
+   "id": 900144,
+   "timestamp": "2018-01-14T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز كوكب الطبي الساحل",
+    "name:en": "Kawkab Medical Center El Sahel",
+    "addr:suburb": "El Sahel",
+    "website": "https://facility144.example",
+    "check_date": "2025-04-25"
+   },
+   "center": {
+    "lat": 30.089371130406953,
+    "lon": 31.248711111231756
+   }
+  },
+  {
+   "type": "node",
+   "id": 900145,
+   "timestamp": "2019-02-15T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى بنفسج للعيون الزاوية الحمراء",
+    "phone": "02-20000145",
+    "healthcare:speciality": "ophthalmology"
+   },
+   "lat": 30.10604789334106,
+   "lon": 31.26585487522885
+  },
+  {
+   "type": "node",
+   "id": 900146,
+   "timestamp": "2020-03-16T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى مرجان التخصصي مدينة نصر",
+    "name:en": "Marjan Specialized Hospital Nasr City",
+    "phone": "(٠٢) ٢٠٠٠٠١٤٦"
+   },
+   "lat": 30.061651293177675,
+   "lon": 31.340496834132594
+  },
+  {
+   "type": "way",
+   "id": 900147,
+   "timestamp": "2021-04-17T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Nesma Hospital Shubra"
+   },
+   "center": {
+    "lat": 30.087793899635457,
+    "lon": 31.250715975646067
+   }
+  },
+  {
+   "type": "node",
+   "id": 900148,
+   "timestamp": "2022-05-18T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى مرجانة للأطفال المعادي Morgana Children Hospital Maadi",
+    "phone": "0020220000148",
+    "addr:suburb": "المعادي"
+   },
+   "lat": 29.95872081923389,
+   "lon": 31.261185637033886
+  },
+  {
+   "type": "node",
+   "id": 900149,
+   "timestamp": "2023-06-19T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز زمرد للكلى القاهرة الجديدة",
+    "name:en": "Zomorod Kidney Center New Cairo",
+    "phone": "0220000149; 01000000149",
+    "healthcare:speciality": "nephrology"
+   },
+   "lat": 30.012454623480803,
+   "lon": 31.46947137276103
+  },
+  {
+   "type": "way",
+   "id": 900150,
+   "timestamp": "2024-07-10T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة واحة للأسنان الزيتون",
+    "website": "https://facility150.example"
+   },
+   "center": {
+    "lat": 30.098569719674266,
+    "lon": 31.30426633056156
+   }
+  },
+  {
+   "type": "node",
+   "id": 900151,
+   "timestamp": "2025-08-11T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز شعاع الطبي الزيتون",
+    "name:en": "Shoaa Medical Center Zeitoun",
+    "contact:phone": "02-20000",
+    "healthcare:speciality": "internal;dermatology"
+   },
+   "lat": 30.11034011177445,
+   "lon": 31.302354423334652
+  },
+  {
+   "type": "node",
+   "id": 900152,
+   "timestamp": "2018-09-12T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Karnak Eye Hospital Heliopolis",
+    "phone": "+20 2 20000152",
+    "addr:suburb": "Heliopolis"
+   },
+   "lat": 30.085473518998125,
+   "lon": 31.31666999472867
+  },
+  {
+   "type": "way",
+   "id": 900153,
+   "timestamp": "2019-01-13T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى بستان التخصصي المقطم Bostan Specialized Hospital Mokattam",
+    "healthcare:speciality": "general;surgery;cardiology",
+    "check_date": "2024-13-40"
+   },
+   "center": {
+    "lat": 30.01641781770818,
+    "lon": 31.302875025567218
+   }
+  },
+  {
+   "type": "node",
+   "id": 900154,
+   "timestamp": "2020-02-14T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى ربوة القاهرة الجديدة",
+    "name:en": "Rabwa Hospital New Cairo",
+    "contact:phone": "(٠٢) ٢٠٠٠٠١٥٤"
+   },
+   "lat": 30.0167431899727,
+   "lon": 31.467123734659204
+  },
+  {
+   "type": "node",
+   "id": 900155,
+   "timestamp": "2021-03-15T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى سندس للأطفال القاهرة الجديدة",
+    "contact:phone": "20000155",
+    "healthcare:speciality": "paediatrics"
+   },
+   "lat": 30.023166836897005,
+   "lon": 31.47155790684462
+  },
+  {
+   "type": "way",
+   "id": 900156,
+   "timestamp": "2022-04-16T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز صفصاف للكلى المرج",
+    "name:en": "Safsaf Kidney Center El Marg",
+    "addr:suburb": "المرج",
+    "website": "https://facility156.example"
+   },
+   "center": {
+    "lat": 30.149718133149413,
+    "lon": 31.340649649348588
+   }
+  },
+  {
+   "type": "node",
+   "id": 900157,
+   "timestamp": "2023-05-17T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "Sanabel Dental Clinic El Gamaliya",
+    "contact:phone": "0220000157; 01000000157",
+    "healthcare:speciality": "dentist"
+   },
+   "lat": 30.049775155988517,
+   "lon": 31.262995851572867
+  },
+  {
+   "type": "node",
+   "id": 900158,
+   "timestamp": "2024-06-18T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز ريحان الطبي البساتين Rayhan Medical Center Basatin",
+    "contact:phone": "02 20000158 / 19968"
+   },
+   "lat": 29.98629486312759,
+   "lon": 31.27578670653786
+  },
+  {
+   "type": "way",
+   "id": 900159,
+   "timestamp": "2025-07-19T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى مرسى للعيون النزهة",
+    "name:en": "Marsa Eye Hospital El Nozha",
+    "healthcare:speciality": "ophthalmology"
+   },
+   "center": {
+    "lat": 30.107080136535828,
+    "lon": 31.353674086163718
+   }
+  },
+  {
+   "type": "node",
+   "id": 900160,
+   "timestamp": "2018-08-10T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز لوتس الطبي المرج",
+    "phone": "+20 2 20000160",
+    "addr:suburb": "El Marg"
+   },
+   "lat": 30.16027091062572,
+   "lon": 31.34220757087866
+  },
+  {
+   "type": "node",
+   "id": 900161,
+   "timestamp": "2019-09-11T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى فنار للعيون التبين",
+    "name:en": "Fanar Eye Hospital Tebbin",
+    "contact:phone": "02-20000161",
+    "healthcare:speciality": "ophthalmology"
+   },
+   "lat": 29.784729749722523,
+   "lon": 31.29829943658353
+  },
+  {
+   "type": "way",
+   "id": 900162,
+   "timestamp": "2020-01-12T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Handasa Specialized Hospital Heliopolis",
+    "website": "https://facility162.example",
+    "check_date": "15/03/2024"
+   },
+   "center": {
+    "lat": 30.098382464313822,
+    "lon": 31.330457661383754
+   }
+  },
+  {
+   "type": "node",
+   "id": 900163,
+   "timestamp": "2021-02-13T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى ياسمين روض الفرج Yasmin Hospital Rod El Farag",
+    "phone": "20000163"
+   },
+   "lat": 30.07323948615687,
+   "lon": 31.240086296543627
+  },
+  {
+   "type": "node",
+   "id": 900164,
+   "timestamp": "2022-03-14T08:32:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى كوكب للأطفال شبرا",
+    "name:en": "Kawkab Children Hospital Shubra",
+    "phone": "0020220000164",
+    "addr:suburb": "شبرا"
+   },
+   "lat": 30.08969330778797,
+   "lon": 31.244816059956904
+  },
+  {
+   "type": "way",
+   "id": 900165,
+   "timestamp": "2023-04-15T08:33:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مركز بنفسج للكلى مصر الجديدة",
+    "healthcare:speciality": "nephrology"
+   },
+   "center": {
+    "lat": 30.093356833717166,
+    "lon": 31.318715498858605
+   }
+  },
+  {
+   "type": "node",
+   "id": 900166,
+   "timestamp": "2024-05-16T08:34:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "clinic",
+    "name": "عيادة مرجان للأسنان المطرية",
+    "name:en": "Marjan Dental Clinic Matariya",
+    "contact:phone": "02 20000166 / 19976"
+   },
+   "lat": 30.124253422565456,
+   "lon": 31.309052278004412
+  },
+  {
+   "type": "node",
+   "id": 900167,
+   "timestamp": "2025-06-17T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "Nesma Medical Center Bab El Sharia",
+    "contact:phone": "02-20000",
+    "healthcare:speciality": "internal;dermatology"
+   },
+   "lat": 30.053958413531042,
+   "lon": 31.251040551570807
+  },
+  {
+   "type": "way",
+   "id": 900168,
+   "timestamp": "2018-07-18T08:30:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى مرجانة للعيون مدينة السلام Morgana Eye Hospital El Salam City",
+    "addr:suburb": "El Salam City",
+    "website": "https://facility168.example"
+   },
+   "center": {
+    "lat": 30.171396771565732,
+    "lon": 31.4090773433354
+   }
+  },
+  {
+   "type": "node",
+   "id": 900169,
+   "timestamp": "2019-08-19T08:31:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى زمرد التخصصي مدينتي",
+    "name:en": "Zomorod Specialized Hospital Madinaty",
+    "phone": "02-20000169",
+    "healthcare:speciality": "general;surgery;cardiology"
+   },
+   "lat": 30.110834260293338,
+   "lon": 31.642517201405827
+  },
+  {
+   "type": "node",
+   "id": 990001,
+   "lat": 30.05,
+   "lon": 31.24,
+   "timestamp": "2024-05-05T10:00:00Z",
+   "tags": {
+    "amenity": "hospital",
+    "phone": "0220009001"
+   }
+  },
+  {
+   "type": "node",
+   "id": 990002,
+   "lat": 29.6,
+   "lon": 30.7,
+   "timestamp": "2024-05-05T10:00:00Z",
+   "tags": {
+    "amenity": "hospital",
+    "name": "Far Desert Hospital"
+   }
+  },
+  {
+   "type": "node",
+   "id": 990003,
+   "lat": 30.065513140021714,
+   "lon": 31.345177421960535,
+   "timestamp": "2024-05-05T10:00:00Z",
+   "tags": {
+    "amenity": "hospital",
+    "name": "Fanar Children Hospital Nasr City"
+   }
+  },
+  {
+   "type": "node",
+   "id": 990004,
+   "lat": 30.06,
+   "lon": 31.34,
+   "timestamp": "2024-05-05T10:00:00Z",
+   "tags": {
+    "amenity": "hospital",
+    "name": "Alpha Tower Clinic",
+    "phone": "0220009100"
+   }
+  },
+  {
+   "type": "node",
+   "id": 990005,
+   "lat": 30.0604,
+   "lon": 31.3404,
+   "timestamp": "2024-05-05T10:00:00Z",
+   "tags": {
+    "amenity": "hospital",
+    "name": "عيادة برج ألفا",
+    "phone": "٠٢٢٠٠٠٩١٠٠"
+   }
+  },
+  {
+   "type": "node",
+   "id": 990006,
+   "lat": 29.96,
+   "lon": 31.257,
+   "timestamp": "2024-05-05T10:00:00Z",
+   "tags": {
+    "amenity": "hospital",
+    "name": "Chain Branch Maadi",
+    "phone": "0220009200"
+   }
+  },
+  {
+   "type": "node",
+   "id": 990007,
+   "lat": 29.96,
+   "lon": 30.92,
+   "timestamp": "2024-05-05T10:00:00Z",
+   "tags": {
+    "amenity": "hospital",
+    "name": "Chain Branch October",
+    "phone": "0220009200"
+   }
+  },
+  {
+   "type": "node",
+   "id": 900005,
+   "timestamp": "2023-06-15T08:35:00Z",
+   "version": 1,
+   "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى بنفسج للعيون مدينة 15 مايو",
+    "contact:phone": "0220000005; 01000000005",
+    "healthcare:speciality": "ophthalmology"
+   },
+   "lat": 29.850849681813937,
+   "lon": 31.387801398531554
+  }
+ ]
+}
