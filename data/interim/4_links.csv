@@ -1,0 +1,363 @@
+﻿facility_id,specialty_code,label_en,label_ar,found_in
+F-015D2987,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,name
+F-016CE2E6,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,name
+F-016CE2E6,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,name
+F-02695E8E,dentistry,Dentistry,أسنان,tag
+F-034B81AC,anaesthesia_icu,Anaesthesia & Intensive Care,تخدير وعناية مركزة,tag
+F-034B81AC,cardiology,Cardiology,قلب وأوعية,tag
+F-034B81AC,emergency,Emergency,طوارئ,tag
+F-034B81AC,general_surgery,General Surgery,جراحة عامة,tag
+F-034B81AC,orthopaedics,Orthopaedics,عظام,tag
+F-034B81AC,physiotherapy_rehab,Physiotherapy & Rehabilitation,علاج طبيعي وتأهيل,tag
+F-0397EA96,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-05D382AB,orthopaedics,Orthopaedics,عظام,tag
+F-06427B6D,general_surgery,General Surgery,جراحة عامة,name
+F-06427B6D,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-075DF1AD,ophthalmology,Ophthalmology,عيون,tag
+F-090B99F3,ophthalmology,Ophthalmology,عيون,tag
+F-09F099FE,urology,Urology & Andrology,مسالك بولية,tag
+F-0AF7001A,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,name
+F-0BBB2D23,chest,Chest & Respiratory,صدر,tag
+F-0BFCA585,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,tag
+F-0BFCA585,urology,Urology & Andrology,مسالك بولية,tag
+F-0C93BFDE,cardiology,Cardiology,قلب وأوعية,tag
+F-0D597929,anaesthesia_icu,Anaesthesia & Intensive Care,تخدير وعناية مركزة,name
+F-0D6DA9E9,radiology,Radiology,أشعة,name
+F-0FF1B21A,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,name
+F-1044457A,neurology,Neurology & Neurosurgery,مخ وأعصاب,tag
+F-11A22A74,oncology,Oncology,أورام,name
+F-11A54EEF,general_surgery,General Surgery,جراحة عامة,name
+F-11CDA685,cardiology,Cardiology,قلب وأوعية,name
+F-14014A4A,general_surgery,General Surgery,جراحة عامة,name
+F-14B06621,psychiatry,Psychiatry & Addiction,نفسية وإدمان,heading
+F-15240DA4,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-158DD53F,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-158DD53F,general_surgery,General Surgery,جراحة عامة,name
+F-158DD53F,neurology,Neurology & Neurosurgery,مخ وأعصاب,name
+F-15F7D5DB,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-1615A7E6,cardiology,Cardiology,قلب وأوعية,name
+F-1615A7E6,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-1705F680,ent,Ear Nose & Throat,أنف وأذن وحنجرة,tag
+F-1710FF1A,oncology,Oncology,أورام,name
+F-17AE4707,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-17AE4707,haematology,Haematology & Blood Bank,أمراض دم,name
+F-17DD9F87,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,name
+F-18F5EBFC,cardiology,Cardiology,قلب وأوعية,heading
+F-18F5EBFC,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,heading
+F-18F5EBFC,orthopaedics,Orthopaedics,عظام,heading
+F-1918A644,orthopaedics,Orthopaedics,عظام,name
+F-1A2D2918,psychiatry,Psychiatry & Addiction,نفسية وإدمان,heading
+F-1A99E790,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,name
+F-1AC4238E,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,name
+F-1AC80712,cardiology,Cardiology,قلب وأوعية,tag
+F-1BD46AFE,orthopaedics,Orthopaedics,عظام,tag
+F-1DECBDAC,haematology,Haematology & Blood Bank,أمراض دم,tag
+F-1F75A7A0,paediatrics,Paediatrics,أطفال,name
+F-2130A376,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,name
+F-21CD8012,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-2274174B,psychiatry,Psychiatry & Addiction,نفسية وإدمان,tag
+F-23139737,dermatology,Dermatology,جلدية,tag
+F-23C0D0A0,emergency,Emergency,طوارئ,tag
+F-23C0D0A0,general_surgery,General Surgery,جراحة عامة,name
+F-247B997D,cardiology,Cardiology,قلب وأوعية,tag
+F-250DAB48,diagnostic_lab,Laboratory,تحاليل ومعامل,tag
+F-259EE994,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-25B47E32,oncology,Oncology,أورام,tag
+F-2638B77E,orthopaedics,Orthopaedics,عظام,tag
+F-264F004F,ophthalmology,Ophthalmology,عيون,name
+F-266F038C,chest,Chest & Respiratory,صدر,name
+F-27694BBC,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-27694BBC,general_surgery,General Surgery,جراحة عامة,tag
+F-27694BBC,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,tag
+F-27694BBC,paediatrics,Paediatrics,أطفال,tag
+F-27694BBC,urology,Urology & Andrology,مسالك بولية,tag
+F-28C533A7,psychiatry,Psychiatry & Addiction,نفسية وإدمان,name
+F-2A185078,dentistry,Dentistry,أسنان,tag
+F-2AD5D227,dentistry,Dentistry,أسنان,tag
+F-2B783DD9,ophthalmology,Ophthalmology,عيون,heading
+F-2C585888,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,tag
+F-2C8FEC40,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,tag
+F-2C8FEC40,urology,Urology & Andrology,مسالك بولية,tag
+F-34E1FD73,dentistry,Dentistry,أسنان,tag
+F-34E1FD73,physiotherapy_rehab,Physiotherapy & Rehabilitation,علاج طبيعي وتأهيل,tag
+F-34E1FD73,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,tag
+F-366284FF,general_surgery,General Surgery,جراحة عامة,tag
+F-366284FF,paediatrics,Paediatrics,أطفال,tag
+F-37EB24B9,infectious_fever,Fevers & Infectious Diseases,حميات,name
+F-3911C374,ophthalmology,Ophthalmology,عيون,name
+F-3B458332,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,tag
+F-3B458332,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-3D4D497D,radiology,Radiology,أشعة,name
+F-3DA7AA3D,ophthalmology,Ophthalmology,عيون,name
+F-3E5F4F48,dentistry,Dentistry,أسنان,tag
+F-3EA431E6,paediatrics,Paediatrics,أطفال,tag
+F-3EEBEAAB,nutrition,Nutrition,تغذية وسمنة,name
+F-415F056F,ophthalmology,Ophthalmology,عيون,tag
+F-419857B4,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,tag
+F-41F5D4AC,paediatrics,Paediatrics,أطفال,name
+F-42D2DD85,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,tag
+F-42D2DD85,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-4317DED9,cardiology,Cardiology,قلب وأوعية,tag
+F-4317DED9,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,tag
+F-4317DED9,neurology,Neurology & Neurosurgery,مخ وأعصاب,tag
+F-4317DED9,orthopaedics,Orthopaedics,عظام,tag
+F-4317DED9,paediatrics,Paediatrics,أطفال,tag
+F-4317DED9,urology,Urology & Andrology,مسالك بولية,tag
+F-45FB52FC,paediatrics,Paediatrics,أطفال,name
+F-465DB3B4,oncology,Oncology,أورام,name
+F-46711B4B,ophthalmology,Ophthalmology,عيون,name
+F-469EEBE8,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-49E86F6B,dentistry,Dentistry,أسنان,tag
+F-4A7D87C2,ophthalmology,Ophthalmology,عيون,name
+F-4C63FEB3,psychiatry,Psychiatry & Addiction,نفسية وإدمان,heading
+F-4E715DF6,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-509DC993,general_surgery,General Surgery,جراحة عامة,name
+F-51D4213E,orthopaedics,Orthopaedics,عظام,tag
+F-5283A77C,dentistry,Dentistry,أسنان,tag
+F-52B0CCC2,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-530A1886,ophthalmology,Ophthalmology,عيون,heading
+F-55BF061E,general_surgery,General Surgery,جراحة عامة,name
+F-55BF061E,orthopaedics,Orthopaedics,عظام,name
+F-59CB2626,ent,Ear Nose & Throat,أنف وأذن وحنجرة,tag
+F-5C9CEDEE,cardiology,Cardiology,قلب وأوعية,tag
+F-5EB27D19,psychiatry,Psychiatry & Addiction,نفسية وإدمان,tag
+F-61839A0C,radiology,Radiology,أشعة,tag
+F-61A4DC2D,general_surgery,General Surgery,جراحة عامة,name
+F-61A4DC2D,ophthalmology,Ophthalmology,عيون,name
+F-624AD9C0,general_surgery,General Surgery,جراحة عامة,name
+F-624AD9C0,orthopaedics,Orthopaedics,عظام,name
+F-63494407,radiology,Radiology,أشعة,tag
+F-63AD4928,cardiology,Cardiology,قلب وأوعية,name
+F-66F3E853,dentistry,Dentistry,أسنان,name
+F-66F3E853,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,name
+F-66F42CFE,cardiology,Cardiology,قلب وأوعية,tag
+F-683EF68B,oncology,Oncology,أورام,name
+F-69014955,oncology,Oncology,أورام,name
+F-69103B95,ophthalmology,Ophthalmology,عيون,heading
+F-694BA66C,diagnostic_lab,Laboratory,تحاليل ومعامل,name
+F-694BA66C,radiology,Radiology,أشعة,tag
+F-69A31248,cardiology,Cardiology,قلب وأوعية,name
+F-6B68F424,diagnostic_lab,Laboratory,تحاليل ومعامل,name
+F-6B7FF84F,ophthalmology,Ophthalmology,عيون,name
+F-6F0CA803,neurology,Neurology & Neurosurgery,مخ وأعصاب,name
+F-6F0CA803,orthopaedics,Orthopaedics,عظام,heading
+F-6F605651,anaesthesia_icu,Anaesthesia & Intensive Care,تخدير وعناية مركزة,tag
+F-6F605651,cardiology,Cardiology,قلب وأوعية,tag
+F-6F605651,general_surgery,General Surgery,جراحة عامة,name
+F-6F605651,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-6FB01C62,radiology,Radiology,أشعة,name
+F-6FD52D87,cardiology,Cardiology,قلب وأوعية,name
+F-71829021,paediatrics,Paediatrics,أطفال,tag
+F-721DFCF4,dentistry,Dentistry,أسنان,tag
+F-723B2684,paediatrics,Paediatrics,أطفال,name
+F-73A68E79,anaesthesia_icu,Anaesthesia & Intensive Care,تخدير وعناية مركزة,tag
+F-73A68E79,dentistry,Dentistry,أسنان,tag
+F-73A68E79,dermatology,Dermatology,جلدية,tag
+F-73A68E79,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-73A68E79,ophthalmology,Ophthalmology,عيون,tag
+F-73A68E79,physiotherapy_rehab,Physiotherapy & Rehabilitation,علاج طبيعي وتأهيل,tag
+F-73F1B9C4,cardiology,Cardiology,قلب وأوعية,heading
+F-7598D294,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-75B25DCC,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-75CE9340,cardiology,Cardiology,قلب وأوعية,heading
+F-7740FD83,general_surgery,General Surgery,جراحة عامة,tag
+F-7740FD83,haematology,Haematology & Blood Bank,أمراض دم,tag
+F-7740FD83,oncology,Oncology,أورام,tag
+F-7740FD83,paediatrics,Paediatrics,أطفال,tag
+F-7797099F,dermatology,Dermatology,جلدية,tag
+F-7797099F,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,tag
+F-77F8F890,ophthalmology,Ophthalmology,عيون,name
+F-7842CC5E,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-7B601C64,dentistry,Dentistry,أسنان,tag
+F-7CCEFAF3,ophthalmology,Ophthalmology,عيون,name
+F-7D9CC4B0,psychiatry,Psychiatry & Addiction,نفسية وإدمان,tag
+F-808B2BB2,dentistry,Dentistry,أسنان,tag
+F-808B2BB2,dermatology,Dermatology,جلدية,tag
+F-808B2BB2,nutrition,Nutrition,تغذية وسمنة,tag
+F-808B2BB2,physiotherapy_rehab,Physiotherapy & Rehabilitation,علاج طبيعي وتأهيل,tag
+F-808B2BB2,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,tag
+F-8090A166,orthopaedics,Orthopaedics,عظام,tag
+F-8259A0DA,neurology,Neurology & Neurosurgery,مخ وأعصاب,tag
+F-8259A0DA,orthopaedics,Orthopaedics,عظام,tag
+F-83602C48,ophthalmology,Ophthalmology,عيون,name
+F-83C6539E,dentistry,Dentistry,أسنان,tag
+F-84AC78A3,psychiatry,Psychiatry & Addiction,نفسية وإدمان,tag
+F-84C73717,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,name
+F-86CBFD1B,psychiatry,Psychiatry & Addiction,نفسية وإدمان,heading
+F-87097F71,general_surgery,General Surgery,جراحة عامة,name
+F-87097F71,oncology,Oncology,أورام,name
+F-87097F71,orthopaedics,Orthopaedics,عظام,name
+F-8774682D,chest,Chest & Respiratory,صدر,name
+F-8774682D,neurology,Neurology & Neurosurgery,مخ وأعصاب,tag
+F-8845CA1A,psychiatry,Psychiatry & Addiction,نفسية وإدمان,name
+F-88D88130,dentistry,Dentistry,أسنان,tag
+F-8B35A1A2,chest,Chest & Respiratory,صدر,name
+F-8CB15AF6,paediatrics,Paediatrics,أطفال,tag
+F-8E9D492F,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,name
+F-8F2B9F09,allergy_immunology,Allergy & Immunology,حساسية ومناعة,tag
+F-8F2B9F09,cardiology,Cardiology,قلب وأوعية,tag
+F-8F2B9F09,endocrinology,Endocrinology & Diabetes,غدد وسكر,tag
+F-8F2B9F09,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,tag
+F-8F2B9F09,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,tag
+F-8F2B9F09,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-8F2B9F09,haematology,Haematology & Blood Bank,أمراض دم,tag
+F-8F2B9F09,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,tag
+F-8F2B9F09,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-8F2B9F09,oncology,Oncology,أورام,tag
+F-8F2B9F09,urology,Urology & Andrology,مسالك بولية,tag
+F-8F805F3B,dentistry,Dentistry,أسنان,tag
+F-8FF1F25E,general_surgery,General Surgery,جراحة عامة,tag
+F-8FF1F25E,paediatrics,Paediatrics,أطفال,tag
+F-906E9698,ophthalmology,Ophthalmology,عيون,name
+F-9078FE8A,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,name
+F-917A4C11,psychiatry,Psychiatry & Addiction,نفسية وإدمان,heading
+F-9263F8C9,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-92D0C485,rheumatology,Rheumatology,روماتيزم,tag
+F-948108BE,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,name
+F-948108BE,paediatrics,Paediatrics,أطفال,name
+F-94C103BA,dentistry,Dentistry,أسنان,tag
+F-971FCA40,dentistry,Dentistry,أسنان,tag
+F-990FF8F6,infectious_fever,Fevers & Infectious Diseases,حميات,name
+F-9A69DC01,general_surgery,General Surgery,جراحة عامة,name
+F-9A8326E8,paediatrics,Paediatrics,أطفال,name
+F-9B68BD7E,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,name
+F-9CED527A,general_medicine,General Medicine,باطنة وممارسة عامة,name
+F-9D9211D6,dermatology,Dermatology,جلدية,name
+F-9DE90818,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-9E0DDB2F,psychiatry,Psychiatry & Addiction,نفسية وإدمان,tag
+F-9E6082B8,dentistry,Dentistry,أسنان,tag
+F-9E6082B8,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,tag
+F-9E81A173,neurology,Neurology & Neurosurgery,مخ وأعصاب,name
+F-A2ECBE36,ophthalmology,Ophthalmology,عيون,tag
+F-A327DC27,ophthalmology,Ophthalmology,عيون,tag
+F-A487B597,paediatrics,Paediatrics,أطفال,name
+F-A74C6EF9,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,name
+F-A7B71693,dentistry,Dentistry,أسنان,tag
+F-A9186837,paediatrics,Paediatrics,أطفال,name
+F-A922FF69,oncology,Oncology,أورام,name
+F-A922FF69,paediatrics,Paediatrics,أطفال,name
+F-AC7F1602,dentistry,Dentistry,أسنان,tag
+F-AD3F4B2E,orthopaedics,Orthopaedics,عظام,tag
+F-ADB93BAA,ophthalmology,Ophthalmology,عيون,name
+F-AF8D2284,psychiatry,Psychiatry & Addiction,نفسية وإدمان,name
+F-AF9C5D0A,paediatrics,Paediatrics,أطفال,tag
+F-B0BB71E3,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,tag
+F-B0BB71E3,urology,Urology & Andrology,مسالك بولية,tag
+F-B0DDDF09,chest,Chest & Respiratory,صدر,name
+F-B438D82E,diagnostic_lab,Laboratory,تحاليل ومعامل,tag
+F-B438D82E,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,tag
+F-B438D82E,haematology,Haematology & Blood Bank,أمراض دم,tag
+F-B4664F47,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,heading
+F-B561A8A1,urology,Urology & Andrology,مسالك بولية,tag
+F-B60EBE76,ophthalmology,Ophthalmology,عيون,name
+F-B71F5EA8,cardiology,Cardiology,قلب وأوعية,tag
+F-B71F5EA8,chest,Chest & Respiratory,صدر,tag
+F-B71F5EA8,emergency,Emergency,طوارئ,tag
+F-B71F5EA8,ent,Ear Nose & Throat,أنف وأذن وحنجرة,tag
+F-B71F5EA8,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,tag
+F-B71F5EA8,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-B71F5EA8,general_surgery,General Surgery,جراحة عامة,tag
+F-B71F5EA8,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,tag
+F-B71F5EA8,neurology,Neurology & Neurosurgery,مخ وأعصاب,tag
+F-B71F5EA8,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-B71F5EA8,ophthalmology,Ophthalmology,عيون,tag
+F-B71F5EA8,orthopaedics,Orthopaedics,عظام,tag
+F-B71F5EA8,physiotherapy_rehab,Physiotherapy & Rehabilitation,علاج طبيعي وتأهيل,tag
+F-B71F5EA8,urology,Urology & Andrology,مسالك بولية,tag
+F-B8571E28,dentistry,Dentistry,أسنان,tag
+F-B8ADA5B7,physiotherapy_rehab,Physiotherapy & Rehabilitation,علاج طبيعي وتأهيل,tag
+F-B9D11252,oncology,Oncology,أورام,name
+F-BE58F7B8,dentistry,Dentistry,أسنان,name
+F-BE826415,anaesthesia_icu,Anaesthesia & Intensive Care,تخدير وعناية مركزة,tag
+F-BE826415,emergency,Emergency,طوارئ,tag
+F-BE826415,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-C1645830,ophthalmology,Ophthalmology,عيون,tag
+F-C2AC1D2C,diagnostic_lab,Laboratory,تحاليل ومعامل,name
+F-C4DE5F9E,cardiology,Cardiology,قلب وأوعية,tag
+F-C4DE5F9E,dermatology,Dermatology,جلدية,tag
+F-C4DE5F9E,diagnostic_lab,Laboratory,تحاليل ومعامل,tag
+F-C4DE5F9E,endocrinology,Endocrinology & Diabetes,غدد وسكر,tag
+F-C4DE5F9E,ent,Ear Nose & Throat,أنف وأذن وحنجرة,tag
+F-C4DE5F9E,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,tag
+F-C4DE5F9E,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-C4DE5F9E,haematology,Haematology & Blood Bank,أمراض دم,tag
+F-C4DE5F9E,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,tag
+F-C4DE5F9E,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-C4DE5F9E,oncology,Oncology,أورام,tag
+F-C4DE5F9E,paediatrics,Paediatrics,أطفال,tag
+F-C50F2CED,cardiology,Cardiology,قلب وأوعية,name
+F-C5394703,radiology,Radiology,أشعة,tag
+F-C5858273,cardiology,Cardiology,قلب وأوعية,heading
+F-C8417F60,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-C8417F60,general_surgery,General Surgery,جراحة عامة,tag
+F-C8542A00,fertility,Fertility & IVF,خصوبة وأطفال أنابيب,name
+F-C9171A32,ophthalmology,Ophthalmology,عيون,name
+F-CA0333FB,anaesthesia_icu,Anaesthesia & Intensive Care,تخدير وعناية مركزة,name
+F-CA0333FB,cardiology,Cardiology,قلب وأوعية,tag
+F-CA0333FB,chest,Chest & Respiratory,صدر,tag
+F-CA0333FB,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,tag
+F-CA0333FB,nephrology_dialysis,Kidney & Dialysis,كلى وغسيل كلوي,tag
+F-CA0333FB,neurology,Neurology & Neurosurgery,مخ وأعصاب,tag
+F-CAA5095E,infectious_fever,Fevers & Infectious Diseases,حميات,name
+F-CBE9F322,dentistry,Dentistry,أسنان,tag
+F-CC4D701C,endocrinology,Endocrinology & Diabetes,غدد وسكر,name
+F-CD2B1081,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,name
+F-CE006875,dermatology,Dermatology,جلدية,tag
+F-CEDF1382,psychiatry,Psychiatry & Addiction,نفسية وإدمان,tag
+F-CEFEF1D2,oncology,Oncology,أورام,name
+F-CEFEF1D2,paediatrics,Paediatrics,أطفال,name
+F-D03FA002,paediatrics,Paediatrics,أطفال,tag
+F-D0A9499F,neurology,Neurology & Neurosurgery,مخ وأعصاب,name
+F-D0C5A232,general_surgery,General Surgery,جراحة عامة,name
+F-D0C5A232,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,tag
+F-D0C6DE3B,general_surgery,General Surgery,جراحة عامة,tag
+F-D3F2B003,general_surgery,General Surgery,جراحة عامة,tag
+F-D3F2B003,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,tag
+F-D47A167D,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,name
+F-D5489A78,dentistry,Dentistry,أسنان,tag
+F-D5489A78,dermatology,Dermatology,جلدية,tag
+F-D5489A78,ent,Ear Nose & Throat,أنف وأذن وحنجرة,tag
+F-D5489A78,general_medicine,General Medicine,باطنة وممارسة عامة,tag
+F-D5489A78,general_surgery,General Surgery,جراحة عامة,tag
+F-D5489A78,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-D5489A78,ophthalmology,Ophthalmology,عيون,tag
+F-D5489A78,orthopaedics,Orthopaedics,عظام,tag
+F-D5489A78,paediatrics,Paediatrics,أطفال,tag
+F-D5489A78,psychiatry,Psychiatry & Addiction,نفسية وإدمان,tag
+F-D5489A78,radiology,Radiology,أشعة,tag
+F-D5489A78,urology,Urology & Andrology,مسالك بولية,tag
+F-D55BB5DD,general_surgery,General Surgery,جراحة عامة,tag
+F-D5F82553,psychiatry,Psychiatry & Addiction,نفسية وإدمان,name
+F-D6FABD7C,psychiatry,Psychiatry & Addiction,نفسية وإدمان,heading
+F-D73A8DC8,ophthalmology,Ophthalmology,عيون,name
+F-DAD6EE84,cardiology,Cardiology,قلب وأوعية,heading
+F-DB470C42,dentistry,Dentistry,أسنان,tag
+F-DB470C42,dermatology,Dermatology,جلدية,tag
+F-DB470C42,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,tag
+F-DBDB0CD6,oncology,Oncology,أورام,name
+F-DBFDA1F8,dermatology,Dermatology,جلدية,tag
+F-DEFAA990,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,tag
+F-DF173F03,endocrinology,Endocrinology & Diabetes,غدد وسكر,tag
+F-DF173F03,nutrition,Nutrition,تغذية وسمنة,name
+F-E123CA08,cardiology,Cardiology,قلب وأوعية,heading
+F-E2273270,dentistry,Dentistry,أسنان,tag
+F-E2273270,plastic_surgery,Plastic Surgery & Cosmetics,تجميل,tag
+F-E2273270,radiology,Radiology,أشعة,tag
+F-E25B1FB2,dentistry,Dentistry,أسنان,tag
+F-E59DD62C,ophthalmology,Ophthalmology,عيون,name
+F-E68C9FC5,oncology,Oncology,أورام,name
+F-E68C9FC5,paediatrics,Paediatrics,أطفال,name
+F-E7A42E9D,oncology,Oncology,أورام,name
+F-E9C8E6B5,oncology,Oncology,أورام,tag
+F-E9E722CB,ophthalmology,Ophthalmology,عيون,name
+F-EABA360F,psychiatry,Psychiatry & Addiction,نفسية وإدمان,tag
+F-EB600FE6,ophthalmology,Ophthalmology,عيون,name
+F-EF1C8B15,ophthalmology,Ophthalmology,عيون,name
+F-EFF89C57,dermatology,Dermatology,جلدية,name
+F-F12985BA,obstetrics_gynaecology,Obstetrics & Gynaecology,نساء وتوليد,name
+F-F23F878C,orthopaedics,Orthopaedics,عظام,tag
+F-F7B3F0C8,gastro_hepatology,Gastroenterology & Hepatology,جهاز هضمي وكبد,tag
+F-F93DCD01,neurology,Neurology & Neurosurgery,مخ وأعصاب,tag
+F-F93DCD01,orthopaedics,Orthopaedics,عظام,name
+F-FDD03B38,ophthalmology,Ophthalmology,عيون,tag
+F-FE79F268,radiology,Radiology,أشعة,tag
