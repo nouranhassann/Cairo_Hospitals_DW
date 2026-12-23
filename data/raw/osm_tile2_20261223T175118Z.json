@@ -1,0 +1,702 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-28T02:16:18Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 653596105,
+  "lat": 29.8399443,
+  "lon": 31.3229757,
+  "timestamp": "2010-02-25T17:31:06Z",
+  "version": 1,
+  "changeset": 3973568,
+  "user": "sayedat",
+  "uid": 211391,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفي النصر",
+    "name:ar": "مستشفي النصر",
+    "name:en": "El nasr"
+  }
+},
+{
+  "type": "node",
+  "id": 3966621667,
+  "lat": 29.8599171,
+  "lon": 31.3213395,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفي الهلال الأحمر المصري",
+    "name:ar": "مستشفي الهلال الأحمر المصري"
+  }
+},
+{
+  "type": "node",
+  "id": 4328094091,
+  "lat": 29.8166988,
+  "lon": 31.3607490,
+  "timestamp": "2021-09-19T22:35:45Z",
+  "version": 3,
+  "changeset": 111426019,
+  "user": "y no life",
+  "uid": 13851163,
+  "tags": {
+    "addr:street": "١٥ مايو مجاورة ١٢",
+    "amenity": "hospital",
+    "name": "مستشفى التقوى",
+    "name:ar": "مستشفي التقوي",
+    "name:en": "Altaqwa hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 5350940121,
+  "lat": 29.9825257,
+  "lon": 31.3459590,
+  "timestamp": "2022-12-15T23:25:52Z",
+  "version": 3,
+  "changeset": 130134064,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "tags": {
+    "addr:street": "الطريق الدائرى",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى البنك الاهلي",
+    "name:ar": "مستشفى البنك الاهلي"
+  }
+},
+{
+  "type": "node",
+  "id": 6438108169,
+  "lat": 29.9903099,
+  "lon": 31.4228833,
+  "timestamp": "2024-12-24T07:25:40Z",
+  "version": 3,
+  "changeset": 160564657,
+  "user": "JamalekSkinCenter",
+  "uid": 22317228,
+  "tags": {
+    "addr:city": "القاهرة الجديدة",
+    "addr:city:en": "New Cairo",
+    "addr:country": "EG",
+    "addr:district": "التجمع الثالث",
+    "addr:district:en": "Third Settlement",
+    "addr:housenumber": "75",
+    "addr:postcode": "11835",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "محور جمال عبد الناصر الجانبى",
+    "addr:street:en": "Gamal Abd Al Naser Axis",
+    "addr:subdistrict": "غرب ارابيلا",
+    "addr:subdistrict:en": "West Arabella",
+    "amenity": "clinic",
+    "contact:facebook": "Jamalek.skin.center",
+    "contact:instagram": "Jamalekclinic",
+    "email": "jamalekskincenter@gmail.com",
+    "internet_access": "wlan",
+    "name": "Jamalek Skin Center Arabella west",
+    "opening_hours": "We, Sa 09:00-18:00",
+    "phone": "01272701030",
+    "website": "http://Instagram.com/jamalekclinic"
+  }
+},
+{
+  "type": "node",
+  "id": 6691724883,
+  "lat": 29.9623987,
+  "lon": 31.3164210,
+  "timestamp": "2024-10-06T22:32:57Z",
+  "version": 3,
+  "changeset": 157559594,
+  "user": "Menna777",
+  "uid": 22037102,
+  "tags": {
+    "addr:country": "EG",
+    "addr:district": "طره",
+    "addr:district:en": "Torah",
+    "addr:housenumber": "57",
+    "addr:neighbourhood": "زهراء المعادي منطقة 6",
+    "addr:neighbourhood:en": "Zahraa Al Maadi Area 6",
+    "addr:postcode": "11742",
+    "addr:province": "القاهرة",
+    "addr:province:en": "Cairo",
+    "addr:street": "شارع زهراء المعادي",
+    "addr:street:en": "Zahraa Al Maadi Street",
+    "addr:subdistrict": "الزهراء",
+    "addr:subdistrict:en": "Al Zahraa",
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 6810153717,
+  "lat": 29.8415666,
+  "lon": 31.3396221,
+  "timestamp": "2019-09-19T20:46:10Z",
+  "version": 1,
+  "changeset": 74695043,
+  "user": "Muhammad Kamal Fergany",
+  "uid": 10312033,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "node",
+  "id": 7345679685,
+  "lat": 29.8437594,
+  "lon": 31.3268199,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:street": "رايل",
+    "amenity": "clinic",
+    "name": "محمد حسن الفقي",
+    "name:ar": "محمد حسن الفقي",
+    "opening_hours": "Sa-Th 07:00-03:00"
+  }
+},
+{
+  "type": "node",
+  "id": 7367385103,
+  "lat": 29.9751122,
+  "lon": 31.3156638,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 2,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "tags": {
+    "addr:city": "القاهرة",
+    "addr:housenumber": "10058",
+    "addr:street": "شارع كارفور",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "children",
+    "name": "عيادة د.أشرف سيد كامل لطب الأطفال",
+    "name:ar": "عيادة د.أشرف سيد كامل لطب الأطفال",
+    "phone": "+20 114 290 0843"
+  }
+},
+{
+  "type": "node",
+  "id": 7635900880,
+  "lat": 29.9811655,
+  "lon": 31.3150310,
+  "timestamp": "2020-06-19T16:07:11Z",
+  "version": 1,
+  "changeset": 86885488,
+  "user": "MrGrognon",
+  "uid": 11372366,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Pharmancy"
+  }
+},
+{
+  "type": "node",
+  "id": 11366207025,
+  "lat": 29.9740094,
+  "lon": 31.3334192,
+  "timestamp": "2023-11-21T13:06:49Z",
+  "version": 1,
+  "changeset": 144286635,
+  "user": "akimapbuilder",
+  "uid": 20466116,
+  "tags": {
+    "addr:city": "cairo",
+    "addr:housenumber": "12",
+    "addr:street": "بيتشو أمريكان سيتى - زهراء المعادى - أمام تيجان كمباوند بوابة 1",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "general",
+    "name": "Pearl Hospitals"
+  }
+},
+{
+  "type": "node",
+  "id": 11498990369,
+  "lat": 29.8817535,
+  "lon": 31.3081906,
+  "timestamp": "2024-01-08T03:09:03Z",
+  "version": 1,
+  "changeset": 146012815,
+  "user": "Hussien alssyed",
+  "uid": 20644904,
+  "tags": {
+    "amenity": "hospital",
+    "name": "صيدليه ضحي"
+  }
+},
+{
+  "type": "node",
+  "id": 13135892861,
+  "lat": 29.8511443,
+  "lon": 31.3365605,
+  "timestamp": "2025-09-11T09:07:44Z",
+  "version": 1,
+  "changeset": 171772705,
+  "user": "moftasa",
+  "uid": 354835,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "مستشفى أمان"
+  }
+},
+{
+  "type": "node",
+  "id": 13294691865,
+  "lat": 29.8455082,
+  "lon": 31.3300214,
+  "timestamp": "2025-11-10T15:18:09Z",
+  "version": 1,
+  "changeset": 174468601,
+  "user": "EmadBeshara75",
+  "uid": 23490119,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 29222662,
+  "timestamp": "2020-11-25T23:45:16Z",
+  "version": 7,
+  "changeset": 94802322,
+  "user": "MustafaQasim",
+  "uid": 9535554,
+  "center": {
+    "lat": 29.8477635,
+    "lon": 31.3427109
+  },
+  "nodes": [
+    321418046,
+    321418047,
+    321418048,
+    321418049,
+    321418046
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى حلوان العام",
+    "name:ar": "مستشفى حلوان العام",
+    "name:en": "Helwan General Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 29222704,
+  "timestamp": "2026-06-03T13:26:19Z",
+  "version": 4,
+  "changeset": 183594392,
+  "user": "moftasa",
+  "uid": 354835,
+  "center": {
+    "lat": 29.8362639,
+    "lon": 31.3387308
+  },
+  "nodes": [
+    321418755,
+    321418756,
+    321418757,
+    321418758,
+    321418755
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2026-06-03",
+    "email": "hhelwan@gmail.com",
+    "emergency": "yes",
+    "healthcare:speciality": "psychiatry;child_psychiatry",
+    "name": "مستشفي حلوان للصحة النفسية",
+    "name:ar": "مستشفى حلوان للصحة النفسية وعلاج الإدمان",
+    "name:en": "Helwan Psychiatric Hospital",
+    "opening_hours": "24/7",
+    "operator:type": "public",
+    "start_date": "1981-06-07"
+  }
+},
+{
+  "type": "way",
+  "id": 51218980,
+  "timestamp": "2012-05-03T14:26:13Z",
+  "version": 4,
+  "changeset": 11489336,
+  "user": "Esperanza36",
+  "uid": 83557,
+  "center": {
+    "lat": 29.8400253,
+    "lon": 31.3234196
+  },
+  "nodes": [
+    653596106,
+    653596107,
+    653596108,
+    653596109,
+    653596106
+  ],
+  "tags": {
+    "amenity": "hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 167427173,
+  "timestamp": "2016-05-07T12:03:40Z",
+  "version": 2,
+  "changeset": 39162224,
+  "user": "Kostik",
+  "uid": 384084,
+  "center": {
+    "lat": 29.9806559,
+    "lon": 31.3144951
+  },
+  "nodes": [
+    1788243885,
+    1788243898,
+    1788243887,
+    1788243836,
+    1788243907,
+    1788243885
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "no",
+    "name": "Royal"
+  }
+},
+{
+  "type": "way",
+  "id": 188172618,
+  "timestamp": "2019-12-27T16:25:13Z",
+  "version": 3,
+  "changeset": 78933993,
+  "user": "Amr Ehab1666",
+  "uid": 10593651,
+  "center": {
+    "lat": 29.8516568,
+    "lon": 31.3418884
+  },
+  "nodes": [
+    1987980334,
+    1987980336,
+    1987980335,
+    1987980337,
+    1987980333,
+    1987980334
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "hospital",
+    "name": "مستشفى جامعة حلوان",
+    "name:ar": "مستشفى جامعة حلوان",
+    "name:en": "Helwan University Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 309088055,
+  "timestamp": "2022-12-15T23:31:27Z",
+  "version": 2,
+  "changeset": 130134147,
+  "user": "Captain Maper",
+  "uid": 17794936,
+  "center": {
+    "lat": 29.9824474,
+    "lon": 31.3459353
+  },
+  "nodes": [
+    3143950949,
+    3143950950,
+    3143950951,
+    3143950952,
+    3143950949
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "El Ahly Bank Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 774515756,
+  "timestamp": "2020-02-19T07:41:12Z",
+  "version": 2,
+  "changeset": 81207860,
+  "user": "SaikatM",
+  "uid": 9320815,
+  "center": {
+    "lat": 29.8525227,
+    "lon": 31.3392255
+  },
+  "nodes": [
+    7226529597,
+    7226529595,
+    7226529594,
+    7226529593,
+    7226529592,
+    7226529591,
+    7226529590,
+    7226479782,
+    7226479781,
+    7226479780,
+    7226479778,
+    7226479777,
+    7226479776,
+    7226479775,
+    7226479772,
+    7226529589,
+    7226529586,
+    7226529597
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "الانتاج الحربي",
+    "name:ar": "الانتاج الحربي",
+    "name:en": "Al-Entag Al-Harby",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 900302929,
+  "timestamp": "2025-09-26T08:33:04Z",
+  "version": 6,
+  "changeset": 172473409,
+  "user": "moftasa",
+  "uid": 354835,
+  "center": {
+    "lat": 29.8549887,
+    "lon": 31.3390935
+  },
+  "nodes": [
+    6694790719,
+    8363765053,
+    8363765054,
+    8363765055,
+    8363765056,
+    8363765057,
+    8363765058,
+    8363765059,
+    8363765060,
+    8363765061,
+    8363765062,
+    8363765063,
+    13105552192,
+    8363765064,
+    8363765065,
+    8363765066,
+    8363765067,
+    8363765068,
+    8363765069,
+    8363765070,
+    8363765071,
+    8363765072,
+    8363765073,
+    8363765074,
+    13105592073,
+    8363765075,
+    13105592072,
+    6694790776,
+    8363765077,
+    8366969095,
+    8366969108,
+    8366969098,
+    8366969109,
+    8366969097,
+    8366969099,
+    8363765078,
+    8363765079,
+    8363765080,
+    6694790719
+  ],
+  "tags": {
+    "addr:housenumber": "32",
+    "addr:street": "شارع المرصد",
+    "amenity": "hospital",
+    "barrier": "wall",
+    "check_date": "2025-09-26",
+    "description": "مستشفى نفسي خاص",
+    "email": "info@behman.com",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "psychiatry",
+    "internet_access": "wlan",
+    "name": "مستشفى بهمان",
+    "name:ar": "مستشفى بهمان",
+    "name:en": "The Behman Hospital",
+    "operator:type": "private",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "phone": "+20228166610; 16984",
+    "website": "https://behman.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 1039006171,
+  "timestamp": "2022-03-10T08:57:40Z",
+  "version": 1,
+  "changeset": 118311285,
+  "user": "Brilliant_J",
+  "uid": 14999599,
+  "center": {
+    "lat": 29.9317511,
+    "lon": 31.6144708
+  },
+  "nodes": [
+    9568046807,
+    9568046806,
+    9568046805,
+    9568046804,
+    9568046803,
+    9568046802,
+    9568046815,
+    9568046814,
+    9568046813,
+    9568046812,
+    9568046811,
+    9568046810,
+    9568046809,
+    9568046808,
+    9568046807
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "name": "مستشفى الياسمين العسكري",
+    "name:en": "Al Yasmeen Military Hospital"
+  }
+},
+{
+  "type": "way",
+  "id": 1230107731,
+  "timestamp": "2025-08-13T08:29:54Z",
+  "version": 7,
+  "changeset": 170376109,
+  "user": "khaled elgamil",
+  "uid": 22009518,
+  "center": {
+    "lat": 29.9789970,
+    "lon": 31.4362796
+  },
+  "nodes": [
+    11407551745,
+    11407551622,
+    13068215997,
+    13068215998,
+    13068215996,
+    11407551803,
+    11407551796,
+    11407551776,
+    11407551814,
+    11407551757,
+    11407551768,
+    11407551746,
+    11407551754,
+    11407551793,
+    11407551789,
+    11407551807,
+    11407551794,
+    11407551762,
+    11407551779,
+    11407551751,
+    11407551810,
+    13068215995,
+    11407551758,
+    11412190307,
+    11412190339,
+    11407551373,
+    11407424662,
+    8314247723,
+    11407551744,
+    11407551753,
+    11407551788,
+    11407551787,
+    11407551766,
+    11407551791,
+    11407551765,
+    11407551783,
+    11407551800,
+    11407551799,
+    11407551780,
+    11407551816,
+    8314247727,
+    11407551772,
+    11407551795,
+    11407551777,
+    11407551752,
+    11407551756,
+    11407551802,
+    11407551808,
+    11407551764,
+    11407551771,
+    11407551801,
+    11407551804,
+    11407551792,
+    8314247720,
+    8314233805,
+    11407551798,
+    11407551748,
+    11407551778,
+    11407551775,
+    11407551755,
+    11407551809,
+    11407551770,
+    11407551790,
+    11407551749,
+    11407551769,
+    11407551786,
+    11407551763,
+    11407551759,
+    11407551797,
+    11407551785,
+    11407551767,
+    11407551774,
+    11407551811,
+    11407551773,
+    11407551781,
+    11407551782,
+    11407551760,
+    11407551761,
+    11407551815,
+    11407551813,
+    11407551784,
+    11407551812,
+    11407551745
+  ],
+  "tags": {
+    "amenity": "hospital",
+    "barrier": "fence",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "مستشفى القاهرة الجديدة",
+    "name:ar": "مستشفى القاهرة الجديدة",
+    "name:en": "New Cairo Hospital"
+  }
+}
+
+  ]
+}
