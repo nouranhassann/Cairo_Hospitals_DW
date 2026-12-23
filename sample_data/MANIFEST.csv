@@ -1,0 +1,6 @@
+﻿file,source,source_url,retrieved_at_utc,sha256,rows,notes
+osm_tile1_sample.json,osm,invented,2026-12-01T09:00:00Z,d59c497010dbf77ac823d3d989b871b38f27b695f97943122bc1820d6b6d3c87,89,INVENTED DATA
+osm_tile2_sample.json,osm,invented,2026-12-01T09:00:00Z,8dc79eda10a39446d2456ea6cd86fc78e4c84cec47215c68898a2d7bd51a505c,89,INVENTED DATA
+geonames_EG_sample.zip,geonames,invented,2026-12-01T09:00:00Z,9d7d2885f46e992f141709d76bd7420ec979a82b17f8da2a54e9c00424ae6594,210,INVENTED DATA
+geonames_readme_sample.txt,geonames,invented,2026-12-01T09:00:00Z,303a97321301ca3d783507f5c67edd848a7daa4334b2bd15a73c93b930d5eafa,23,INVENTED DATA
+wikipedia_hospitals_sample.html,wikipedia,invented,2026-12-01T09:00:00Z,9abb746304d01aba1a51a0759eb2de5cdb2e20557927ba3dc7580a91baf7b1a5,43,INVENTED DATA
