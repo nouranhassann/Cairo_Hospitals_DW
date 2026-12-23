@@ -1,0 +1,61 @@
+# All settings live here. Nothing below is hard-coded in src/.
+
+contact_email: "mu20042006@gmail.com"   # REQUIRED before the first download (goes in the User-Agent)
+project_name: "GreaterCairoHospitalDirectory (university course project)"
+
+# ---------- Personal twist (given by the instructor) ----------
+# Leave the lists empty to keep all of Greater Cairo.
+twist:
+  governorates: []        # e.g. ["Giza"]
+  districts: []           # e.g. ["Maadi", "Nasr City"]
+
+# ---------- Areas: [south, west, north, east] in degrees ----------
+query_bbox: [29.55, 30.60, 30.45, 32.00]          # what we ask Overpass for (a bit too wide on purpose)
+greater_cairo_bbox: [29.70, 30.80, 30.35, 31.85]  # what we accept; the rest is rejected with a reason
+center: [30.0444, 31.2357]                        # Tahrir Square, for distance_to_center_km
+
+sources:
+  overpass:
+    endpoints:                       # tried in order
+      - https://overpass-api.de/api/interpreter
+      - https://overpass.private.coffee/api/interpreter
+    tiles: [2, 2]                    # rows x columns: Overpass has no pages, so we page by map tile
+    server_timeout_s: 120
+    wait_between_tiles_s: 5
+    wait_when_busy_s: 30             # Overpass asks clients to pause 30 s after a 429 or 406
+  geonames:
+    url: https://download.geonames.org/export/dump/EG.zip
+    readme_url: https://download.geonames.org/export/dump/readme.txt
+    member: EG.txt
+    hospital_codes: [HSP, HSPC, HSPD, HSPL]   # hospital, clinic, dispensary, leprosarium
+  wikipedia:
+    url: https://en.wikipedia.org/wiki/List_of_hospitals_in_Egypt
+    robots_url: https://en.wikipedia.org/robots.txt
+    delay_s: 2                       # at least 1 second between requests
+    greater_cairo_cities: [Cairo, Giza, 6th of October, Helwan]
+    stop_sections: [References, See also, External links, Notes, Further reading]
+
+http:
+  timeout_s: 180
+  max_retries: 4
+  backoff_s: 5
+
+dedupe:                              # inside one source
+  name_radius_m: 200                 # "very similar names within 200 metres"
+  name_accept: 88                    # 0-100 similarity: accept automatically
+  name_review: 75                    # between review and accept: a human decides
+  phone_max_distance_m: 1000         # same phone further apart than this = chain hotline, not a duplicate
+                                     # set to null to merge on every shared phone
+
+matching:                            # between sources
+  geo_radius_m: 1500                 # GeoNames points are often imprecise
+  accept: 88
+  review: 75
+  accept_without_coords: 92          # Wikipedia has no coordinates, so we are stricter
+  min_gap_to_second: 4               # best candidate must beat the second by this much
+
+districts:
+  nearest_center_max_km: 7           # further than this -> "Unassigned"
+
+dates:
+  local_timezone: Africa/Cairo       # OSM survey dates are typed in local time
