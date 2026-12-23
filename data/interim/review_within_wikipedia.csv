@@ -1,0 +1,53 @@
+﻿stage,record_a,name_a,record_b,name_b,score,method,distance_m,reason,decision,decided_by
+within_wikipedia,wikipedia:001,57357,wikipedia:281,57357 Children's Cancer Hospital Foundation,83.3,arabic_vs_latin,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:055,Hassabo International Hospital,82.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:060,International Medical Center Cairo,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:197,International Eye Hospital,80.0,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:205,International Eye Center,80.0,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:222,"International Medical Center (Cairo, Egypt)",81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:003,Adam International Hospital,wikipedia:279,Egypt International Center,83.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:010,As Salam International Hospital,wikipedia:047,El Nozha International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:010,As Salam International Hospital,wikipedia:065,Misr International,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:010,As Salam International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:019,Cairo Kidney Center,wikipedia:070,New Cairo Hospital,76.2,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:024,Dar el Hekma Hospital,wikipedia:029,Dar El Shefa Hospital,77.8,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:026,Dar el Oyoun Hospital,wikipedia:202,Dar el Oyoun Eye Hospital,81.8,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:034,El Borg Hospital,wikipedia:230,Elborg Hospital,80.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:045,El Monera General Hospital,wikipedia:067,Nasser General Hospital,78.6,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:065,Misr International,75.7,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:194,As Salam International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:219,As Salam International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:232,Al Salam International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:047,El Nozha International Hospital,wikipedia:280,As Salam International Hospital,78.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:055,Hassabo International Hospital,wikipedia:060,International Medical Center Cairo,80.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:055,Hassabo International Hospital,wikipedia:222,"International Medical Center (Cairo, Egypt)",80.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:055,Hassabo International Hospital,wikipedia:279,Egypt International Center,76.5,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:057,Heliopolis Cardiac Center,wikipedia:226,Heliopolis Heart Center,76.5,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:060,International Medical Center Cairo,wikipedia:197,International Eye Hospital,77.8,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:060,International Medical Center Cairo,wikipedia:205,International Eye Center,77.8,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:060,International Medical Center Cairo,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:194,As Salam International Hospital,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:219,As Salam International Hospital,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:232,Al Salam International Hospital,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:279,Egypt International Center,83.9,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:065,Misr International,wikipedia:280,As Salam International Hospital,81.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:068,National Cancer Institute Egypt,wikipedia:221,National Heart Institute (Egypt),85.7,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:194,As Salam International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:197,International Eye Hospital,wikipedia:222,"International Medical Center (Cairo, Egypt)",77.8,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:197,International Eye Hospital,wikipedia:279,Egypt International Center,86.7,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:205,International Eye Center,wikipedia:222,"International Medical Center (Cairo, Egypt)",77.8,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:205,International Eye Center,wikipedia:279,Egypt International Center,86.7,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:219,As Salam International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:221,National Heart Institute (Egypt),wikipedia:277,National Cancer Institute (Egypt),85.7,same_script,,qualifier_words_differ,pending,rule
+within_wikipedia,wikipedia:222,"International Medical Center (Cairo, Egypt)",wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:232,Al Salam International Hospital,wikipedia:279,Egypt International Center,81.2,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:248,"Abbassia Psychiatric Hospital, Ministry of Health",wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",76.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:248,"Abbassia Psychiatric Hospital, Ministry of Health",wikipedia:253,"Helwan Psychiatric Hospital, Ministry of Health",77.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:249,Behman Psychiatric Hospital,wikipedia:260,Abu el-Azayem Psychiatric Hospital,75.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",wikipedia:252,"Khanka Psychiatric Hospital, Ministry of Health",87.0,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",wikipedia:253,"Helwan Psychiatric Hospital, Ministry of Health",84.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:251,"Maamora Psychiatric Hospital, Ministry of Health",wikipedia:266,"Abbassia Psychiatric Hospital, Ministry of Health",76.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:253,"Helwan Psychiatric Hospital, Ministry of Health",wikipedia:266,"Abbassia Psychiatric Hospital, Ministry of Health",77.1,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:260,Abu el-Azayem Psychiatric Hospital,wikipedia:262,Dr. Gamal Aboul Azayem Psychiatric Hospitals,84.6,same_script,,similar_name_nearby,pending,rule
+within_wikipedia,wikipedia:279,Egypt International Center,wikipedia:280,As Salam International Hospital,81.2,same_script,,similar_name_nearby,pending,rule
