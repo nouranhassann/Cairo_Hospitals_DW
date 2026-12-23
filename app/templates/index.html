@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greater Cairo hospital directory</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/leaflet/leaflet.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+{% if demo %}<div class="demo">Sample mode: every facility and phone number here is invented.</div>{% endif %}
+<header>
+  <h1>Greater Cairo hospital directory</h1>
+  <nav id="nav" aria-label="Pages">
+    <button data-page="directory">Directory</button>
+    <button data-page="figures">Figures</button>
+    <button data-page="quality">Quality</button>
+    <button data-page="review">Review matches</button>
+    <button data-page="try">Try the rules</button>
+    <button data-page="run">Run pipeline</button>
+  </nav>
+</header>
+
+<main>
+<section id="directory" class="page">
+  <div class="filters">
+    <label class="grow">Search <input id="q" type="search" placeholder="Name, district or phone, in Arabic or English" dir="auto"></label>
+    <label>District <select id="f-district"><option value="">All</option></select></label>
+    <label>Specialty <select id="f-specialty"><option value="">All</option></select></label>
+    <label>Type <select id="f-type"><option value="">All</option><option value="hospital">Hospital</option><option value="clinic">Clinic</option></select></label>
+    <label>Source <select id="f-source"><option value="">All</option></select></label>
+    <label class="check"><input id="f-phone" type="checkbox"> Has a phone</label>
+    <button id="reset">Clear</button>
+  </div>
+  <div class="split">
+    <div class="results">
+      <div class="bar"><strong id="count"></strong><button id="export">Save this list (CSV)</button></div>
+      <ul id="list"></ul>
+      <button id="more" hidden>Show more</button>
+    </div>
+    <div class="map-wrap">
+      <div id="map" aria-label="Map of facilities"></div>
+      <div class="legend"><span class="dot hospital"></span>Hospital <span class="dot clinic"></span>Clinic <span id="unmapped"></span></div>
+    </div>
+  </div>
+</section>
+
+<section id="figures" class="page" hidden><div id="figure-list" class="figure-list"></div></section>
+
+<section id="quality" class="page" hidden>
+  <h2>Validation checks</h2><div id="q-checks"></div>
+  <h2>Where every raw row went</h2><div id="q-reconcile"></div>
+  <h2>Merges</h2><div id="q-merges"></div>
+  <h2>Why rows were rejected or merged</h2><div id="q-reasons"></div>
+  <h2>Cleaning change log</h2><div id="q-changelog"></div>
+  <h2>Rejected and merged rows</h2>
+  <p class="hint">First 500, without the GeoNames places that are not hospitals. The full files are in data/rejected.</p>
+  <div id="q-rejects"></div>
+</section>
+
+<section id="review" class="page" hidden>
+  <p class="lead">These pairs look alike but the rules were not sure. They stay separate until someone decides. Decisions take effect after you re-run from the clean stage.</p>
+  <div class="filters">
+    <label>Your name <input id="reviewer" autocomplete="name"></label>
+    <label>Show <select id="r-filter"><option value="pending">Waiting for a decision</option><option value="human">Decided by a person</option><option value="accept">Accepted by rule</option><option value="">All</option></select></label>
+    <button id="apply" class="primary">Apply decisions (re-run)</button>
+  </div>
+  <div id="review-list"></div>
+</section>
+
+<section id="try" class="page" hidden>
+  <p class="lead">Type anything and see what the pipeline's own code does with it.</p>
+  <div class="try-grid">
+    <div><label for="t-phone">Phone cell</label><input id="t-phone" dir="auto" value="٠٢-٢٠٠٠٠٠٠١ / 01000000002"><output id="o-phone"></output></div>
+    <div><label for="t-date">Date</label><input id="t-date" value="15/03/2024"><output id="o-date"></output></div>
+    <div><label for="t-text">Name or specialty text</label><input id="t-text" dir="auto" value="مستشفى النُّور للعيون والأطفال، مدينة نصر"><output id="o-text"></output></div>
+    <div><label for="t-a">Compare two names</label><input id="t-a" dir="auto" value="El Salam Eye Hospital"><input id="t-b" aria-label="Second name" dir="auto" value="مستشفى السلام للعيون"><output id="o-names"></output></div>
+  </div>
+</section>
+
+<section id="run" class="page" hidden>
+  <p class="lead" id="run-lead"></p>
+  <div class="filters">
+    <button id="run-download" class="primary">Download data and run</button>
+    <button id="run-all">Run from saved data</button>
+    <label>Start at <select id="run-stage"></select></label>
+    <button id="run-from">Re-run from this stage</button>
+  </div>
+  <p id="run-state" role="status"></p>
+  <pre id="log" tabindex="0">The log appears here when you start a run.</pre>
+  <h2>Published files</h2>
+  <p class="files"><a href="/files/hospital_directory.xlsx">Excel workbook</a><a href="/files/facilities.csv">Facilities</a><a href="/files/facility_specialty_links.csv">Specialty links</a><a href="/files/district_specialty_counts.csv">District counts</a><a href="/files/single_source_facilities.csv">Single-source facilities</a><a href="/files/data_dictionary.csv">Data dictionary</a></p>
+</section>
+</main>
+
+<dialog id="detail"><button id="close" aria-label="Close">Close</button><div id="detail-body"></div></dialog>
+<script src="/static/leaflet/leaflet.js"></script>
+<script src="/static/app.js"></script>
+</body>
+</html>
