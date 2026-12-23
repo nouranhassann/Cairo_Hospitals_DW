@@ -1,0 +1,4 @@
+﻿stage,record_a,name_a,record_b,name_b,score,method,distance_m,reason,decision,decided_by
+within_geonames,geonames:7912266,Al Mustashfá al Īţālī,geonames:7912267,Al Mustashfá al Yūnānī,82.4,arabic_vs_latin,138,similar_name_nearby,pending,rule
+within_geonames,geonames:7915434,Mustashfá ‘Īd Sālim at Takhaşşuşī,geonames:7916096,Mustashfá Muḩarram Şādiq at Takhaşşuşī,80.0,same_script,117,similar_name_nearby,pending,rule
+within_geonames,geonames:8020278,Mustashfá Aḩmad ad Durrah at Takhaşşuşī,geonames:8020279,Mustashfá Aḩmad al Kurdī at Takhaşşuşī,90.9,same_script,76,duplicate_similar_name_nearby,accept,rule
